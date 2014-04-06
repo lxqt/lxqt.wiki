@@ -1,1 +1,6 @@
-Welcome to the lxde-qt wiki!
+LXQt is the fusion of the LXDE-Qt and Razor-qt projects, as well as the continuation of the LXDE project.
+
+### Packaging
+
+* Arch Linux: The whole desktop is available in the AUR as the `lxqt-desktop-git` metapackage.
+* openSUSE: Git snapshots are available in `devel:cloverleaf:lxqt` for openSUSE:13.1 and openSUSE:Factory
