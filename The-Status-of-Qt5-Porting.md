@@ -1,14 +1,19 @@
+# Components with Qt5 support
 * libfm: not needed
 * liblxqt: yes (the XFitman part is X11 only)
-* liblxqt-mount: work in progress
 * libqtxdg: yes
-* libsysstat: work in progress
-* lximage-qt: no
 * lxmenu-data: not needed
 * lxqt-about: yes
 * lxqt-admin: yes
-* lxqt-appswitcher: no
 * lxqt-common: not needed
+* menu-cache: not needed
+* pcmanfm-qt: yes
+
+# Components without Qt5 support:
+* liblxqt-mount: work in progress
+* libsysstat: work in progress
+* lxqt-appswitcher: no
+* lximage-qt: no
 * lxqt-config: no
 * lxqt-config-randr: no
 * lxqt-globalkeys: no
@@ -21,6 +26,4 @@
 * lxqt-qtplugin: need to write a whole new Qt5 platform plugin
 * lxqt-runner: no
 * lxqt-session: no
-* menu-cache: not needed
 * obconf-qt: no
-* pcmanfm-qt: yes
