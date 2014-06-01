@@ -5,6 +5,7 @@
 * lxmenu-data: not needed
 * lxqt-about: yes
 * lxqt-admin: yes
+* lxqt-session: yes (the qt5 branch still need more testing)
 * lxqt-common: not needed
 * menu-cache: not needed
 * pcmanfm-qt: yes
@@ -25,5 +26,4 @@
 * lxqt-powermanagement: no
 * lxqt-qtplugin: need to write a whole new Qt5 platform plugin
 * lxqt-runner: no
-* lxqt-session: no
 * obconf-qt: no
