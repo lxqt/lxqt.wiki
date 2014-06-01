@@ -9,7 +9,8 @@
 * lxqt-common: not needed
 * menu-cache: not needed
 * pcmanfm-qt: yes
-* lxqt-openssh-askpass: yes
+* lxqt-openssh-askpass: yes (the qt5 branch still need more testing)
+* lxqt-policykit: yes (the qt5 branch still need more testing)
 
 # Components without Qt5 support:
 * liblxqt-mount: work in progress
@@ -22,7 +23,6 @@
 * lxqt-lightdm-greeter: no
 * lxqt-notificationd: no
 * lxqt-panel: work in progress (blocked by lxqt-globalkeys, libsysstat, and liblxqt-mount)
-* lxqt-policykit: no
 * lxqt-powermanagement: no
 * lxqt-qtplugin: need to write a whole new Qt5 platform plugin
 * lxqt-runner: no (blocked by lxqt-globalkeys)
