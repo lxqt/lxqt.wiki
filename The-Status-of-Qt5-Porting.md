@@ -10,9 +10,9 @@
 * menu-cache: not needed
 * pcmanfm-qt: yes
 * lxqt-openssh-askpass: yes (the qt5 branch still need more testing)
+* lxqt-policykit: partial (can be compiled but may crash at runtime because libpolkit-agent-qt does not support qt5 in some distros, such as ubuntu. So it does not work properly. We need to link to qt5 version of libpolkit-agent-qt, too.)
 
 # Components without Qt5 support:
-* lxqt-policykit: partial (can be compiled, but libpolkit-agent-qt does not support qt5, so it's not working. Maybe we need to use libpolkit-agent directly.)
 * liblxqt-mount: work in progress
 * libsysstat: work in progress
 * lxqt-globalkeys: no
