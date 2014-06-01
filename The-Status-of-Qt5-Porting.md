@@ -6,7 +6,7 @@
 * lximage-qt: no
 * lxmenu-data: not needed
 * lxqt-about: yes
-* lxqt-admin: no
+* lxqt-admin: yes
 * lxqt-appswitcher: no
 * lxqt-common: not needed
 * lxqt-config: no
