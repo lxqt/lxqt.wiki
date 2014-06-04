@@ -6,6 +6,7 @@
 * lxqt-about: yes
 * lxqt-admin: yes
 * lxqt-session: yes (the qt5 branch still need more testing)
+* lxqt-notificationd: yes (the qt5 branch still need more testing)
 * lxqt-common: not needed
 * menu-cache: not needed
 * pcmanfm-qt: yes
@@ -16,7 +17,6 @@
 * liblxqt-mount: work in progress
 * libsysstat: work in progress
 * lxqt-globalkeys: no
-* lxqt-notificationd: no
 * lxqt-powermanagement: no
 * lxqt-runner: no (blocked by lxqt-globalkeys)
 * lxqt-panel: work in progress (blocked by lxqt-globalkeys, libsysstat, and liblxqt-mount)
