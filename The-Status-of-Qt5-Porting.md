@@ -1,11 +1,11 @@
 # Components with Qt5 support
 * libfm: not needed
-* liblxqt: yes (the XFitman part is X11 only)
+* liblxqt: yes (the XFitman part is X11 only and still requires XLib)
 * libqtxdg: yes
 * lxmenu-data: not needed
 * lxqt-about: yes
 * lxqt-admin: yes
-* lxqt-session: yes (the qt5 branch still need more testing)
+* lxqt-session: yes
 * lxqt-notificationd: yes (the qt5 branch still need more testing)
 * lxqt-common: not needed
 * menu-cache: not needed
