@@ -6,7 +6,7 @@
 * lxqt-about: yes
 * lxqt-admin: yes
 * lxqt-session: yes
-* lxqt-notificationd: yes (the qt5 branch still need more testing)
+* lxqt-notificationd: yes
 * lxqt-common: not needed
 * menu-cache: not needed
 * pcmanfm-qt: yes
