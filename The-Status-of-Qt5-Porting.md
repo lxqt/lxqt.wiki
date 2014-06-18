@@ -2,6 +2,8 @@
 * libfm: not needed
 * liblxqt: yes (the XFitman part is X11 only and still requires XLib)
 * libqtxdg: yes
+* libsysstat: yes
+* lxqt-globalkeys: partial (lib and header names clash with qt4 version and require fix)
 * lxmenu-data: not needed
 * lxqt-about: yes
 * lxqt-admin: yes
@@ -15,8 +17,6 @@
 
 # Components without Qt5 support:
 * liblxqt-mount: work in progress
-* libsysstat: work in progress
-* lxqt-globalkeys: no
 * lxqt-powermanagement: no
 * lxqt-runner: no (blocked by lxqt-globalkeys)
 * lxqt-panel: work in progress (blocked by lxqt-globalkeys, libsysstat, and liblxqt-mount)
