@@ -3,6 +3,7 @@
 * liblxqt: yes (the XFitman part is X11 only and still requires XLib)
 * libqtxdg: yes
 * libsysstat: yes
+* liblxqt-mount: yes (still in qt5 branch, not yet merged)
 * lxqt-globalkeys: partial (lib and header names clash with qt4 version and require fix)
 * lxmenu-data: not needed
 * lxqt-about: yes
@@ -16,7 +17,6 @@
 * lxqt-policykit: partial (can be compiled but may crash at runtime because libpolkit-agent-qt does not support qt5 in some distros, such as ubuntu. So it does not work properly. We need to link to qt5 version of libpolkit-agent-qt, too.)
 
 # Components without Qt5 support:
-* liblxqt-mount: work in progress
 * lxqt-powermanagement: no
 * lxqt-runner: no (blocked by lxqt-globalkeys)
 * lxqt-panel: work in progress (blocked by lxqt-globalkeys, libsysstat, and liblxqt-mount)
