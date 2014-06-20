@@ -16,6 +16,7 @@
 * lxqt-openssh-askpass: yes (the qt5 branch still need more testing)
 * lxqt-policykit: partial (can be compiled but may crash at runtime because libpolkit-agent-qt does not support qt5 in some distros, such as ubuntu. So it does not work properly. We need to link to qt5 version of libpolkit-agent-qt, too.)
 * obconf-qt: yes
+* compton-conf: yes
 
 # Components without Qt5 support:
 * lxqt-powermanagement: no
@@ -26,5 +27,4 @@
 * lxqt-config-randr: no
 * lxqt-lightdm-greeter: no
 * lximage-qt: no
-* compton-conf: no
 * lxqt-appswitcher: no
