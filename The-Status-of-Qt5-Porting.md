@@ -23,7 +23,7 @@
 * lxqt-runner: no (blocked by lxqt-globalkeys)
 * lxqt-panel: work in progress (blocked by lxqt-globalkeys)
 * lxqt-qtplugin: need to write a whole new Qt5 platform plugin
-* lxqt-config: no
+* lxqt-config: no (blocked by lxqt-qtplugin since Qt5 deprecated Trolltech.conf file so we need a new platform plugin)
 * lxqt-config-randr: no
 * lximage-qt: no
 * lxqt-lightdm-greeter: no (lower priority)
