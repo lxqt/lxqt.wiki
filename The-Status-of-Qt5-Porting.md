@@ -21,10 +21,10 @@
 # Components without Qt5 support:
 * lxqt-powermanagement: no
 * lxqt-runner: no (blocked by lxqt-globalkeys)
-* lxqt-panel: work in progress (blocked by lxqt-globalkeys, libsysstat, and liblxqt-mount)
+* lxqt-panel: work in progress (blocked by lxqt-globalkeys)
 * lxqt-qtplugin: need to write a whole new Qt5 platform plugin
 * lxqt-config: no
 * lxqt-config-randr: no
-* lxqt-lightdm-greeter: no
 * lximage-qt: no
-* lxqt-appswitcher: no
+* lxqt-lightdm-greeter: no (lower priority)
+* lxqt-appswitcher: no (lower priority)
