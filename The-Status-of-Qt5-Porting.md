@@ -12,6 +12,7 @@
 * lxqt-notificationd: yes
 * lxqt-common: not needed
 * lxqt-runner: yes (the qt5 branch still need more testing)
+* lxqt-qtplugin: partial (need to support more Qt settings)
 * menu-cache: not needed
 * pcmanfm-qt: yes
 * lxqt-powermanagement: yes (the qt5 branch still need more testing)
@@ -22,9 +23,8 @@
 
 # Components without Qt5 support:
 * lxqt-panel: work in progress
-* lxqt-qtplugin: need to write a whole new Qt5 platform plugin (work in progress)
-* lxqt-config: no (blocked by lxqt-qtplugin since Qt5 deprecated Trolltech.conf file so we need a new platform plugin)
-* lxqt-config-randr: no
-* lximage-qt: no
+* lxqt-config: no (Qt5 deprecated Trolltech.conf file and this part need some re-design)
+* lxqt-config-randr: work in progress
+* lximage-qt: no (blocked by pcmanfm-qt, need to add libfm-qt5)
 * lxqt-lightdm-greeter: no (lower priority)
 * lxqt-appswitcher: no (lower priority)
