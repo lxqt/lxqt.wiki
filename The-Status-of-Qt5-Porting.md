@@ -4,7 +4,7 @@
 * libqtxdg: yes
 * libsysstat: yes
 * liblxqt-mount: yes (still in qt5 branch, not yet merged)
-* lxqt-globalkeys: partial (lib and header names clash with qt4 version and require fix)
+* lxqt-globalkeys: yes
 * lxmenu-data: not needed
 * lxqt-about: yes
 * lxqt-admin: yes
