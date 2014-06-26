@@ -3,8 +3,9 @@
 * liblxqt: yes (the XFitman part is X11 only and still requires XLib)
 * libqtxdg: yes
 * libsysstat: yes
-* liblxqt-mount: yes (still in qt5 branch, not yet merged)
+* liblxqt-mount: yes
 * lxqt-globalkeys: yes
+* lxqt-panel: yes (still in qt5 branch, not yet merged)
 * lxmenu-data: not needed
 * lxqt-about: yes
 * lxqt-admin: yes
@@ -22,7 +23,6 @@
 * compton-conf: yes
 
 # Components without Qt5 support:
-* lxqt-panel: 90% complete (systray and kbindicator does not work)
 * lxqt-config: no (Qt5 deprecated Trolltech.conf file and this part need some re-design)
 * lxqt-config-randr: work in progress
 * lximage-qt: no (blocked by pcmanfm-qt, need to add libfm-qt5)
