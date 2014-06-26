@@ -22,7 +22,7 @@
 * compton-conf: yes
 
 # Components without Qt5 support:
-* lxqt-panel: work in progress
+* lxqt-panel: 90% complete (systray and kbindicator does not work)
 * lxqt-config: no (Qt5 deprecated Trolltech.conf file and this part need some re-design)
 * lxqt-config-randr: work in progress
 * lximage-qt: no (blocked by pcmanfm-qt, need to add libfm-qt5)
