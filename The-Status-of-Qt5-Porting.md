@@ -23,7 +23,7 @@
 * compton-conf: yes
 
 # Components without Qt5 support:
-* lxqt-config: work in progress (Qt5 deprecated Trolltech.conf file and this part need some re-design)
+* lxqt-config: almost ready (Qt5 deprecated Trolltech.conf file and we moved the settings to lxqt.conf)
 * lxqt-config-randr: work in progress
 * lximage-qt: no (blocked by pcmanfm-qt, need to add libfm-qt5)
 * lxqt-lightdm-greeter: no (lower priority)
