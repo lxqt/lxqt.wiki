@@ -23,8 +23,12 @@
 * compton-conf: yes
 
 # Components without Qt5 support:
-* lxqt-config: no (Qt5 deprecated Trolltech.conf file and this part need some re-design)
+* lxqt-config: work in progress (Qt5 deprecated Trolltech.conf file and this part need some re-design)
 * lxqt-config-randr: work in progress
 * lximage-qt: no (blocked by pcmanfm-qt, need to add libfm-qt5)
 * lxqt-lightdm-greeter: no (lower priority)
 * lxqt-appswitcher: no (lower priority)
+
+# Unresolved problems
+* Qt 5 removed quite some X11 related features and provided NO replacement.
+* KDE developers documented several of them: https://community.kde.org/KWin/Qt5
