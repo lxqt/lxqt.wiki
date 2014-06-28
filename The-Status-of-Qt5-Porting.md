@@ -18,7 +18,7 @@
 * pcmanfm-qt: yes
 * lxqt-powermanagement: yes
 * lxqt-openssh-askpass: yes
-* lxqt-policykit: partial (can be compiled but may crash at runtime because libpolkit-agent-qt does not support qt5 in some distros, such as ubuntu. So it does not work properly. We need to link to qt5 version of libpolkit-agent-qt, too.)
+* lxqt-policykit: yes
 * lxqt-config: yes (Qt5 deprecated Trolltech.conf file and we moved the settings to lxqt.conf)
 * lxqt-config-randr: yes
 * obconf-qt: yes
