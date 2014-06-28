@@ -12,22 +12,22 @@
 * lxqt-session: yes
 * lxqt-notificationd: yes
 * lxqt-common: not needed
-* lxqt-runner: yes (the qt5 branch still need more testing)
+* lxqt-runner: yes
 * lxqt-qtplugin: partial (need to support more Qt settings)
 * menu-cache: not needed
 * pcmanfm-qt: yes
-* lxqt-powermanagement: yes (the qt5 branch still need more testing)
-* lxqt-openssh-askpass: yes (the qt5 branch still need more testing)
+* lxqt-powermanagement: yes
+* lxqt-openssh-askpass: yes
 * lxqt-policykit: partial (can be compiled but may crash at runtime because libpolkit-agent-qt does not support qt5 in some distros, such as ubuntu. So it does not work properly. We need to link to qt5 version of libpolkit-agent-qt, too.)
 * lxqt-config: yes (Qt5 deprecated Trolltech.conf file and we moved the settings to lxqt.conf)
-* lxqt-config-randr: yes (the qt5 branch still need more testing)
+* lxqt-config-randr: yes
 * obconf-qt: yes
 * compton-conf: yes
 * lximage-qt: yes
 
 # Components without Qt5 support:
-* lxqt-lightdm-greeter: no (lower priority)
-* lxqt-appswitcher: no (lower priority)
+* lxqt-lightdm-greeter: no (superseded by sddm, low priority)
+* lxqt-appswitcher: no (deprecated, low priority)
 
 # Unresolved problems
 * Qt 5 removed quite some X11 related features and provided NO replacement.
