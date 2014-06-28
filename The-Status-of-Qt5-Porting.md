@@ -22,10 +22,10 @@
 * lxqt-config: almost ready (Qt5 deprecated Trolltech.conf file and we moved the settings to lxqt.conf)
 * obconf-qt: yes
 * compton-conf: yes
+* lximage-qt: yes
 
 # Components without Qt5 support:
 * lxqt-config-randr: work in progress
-* lximage-qt: no (blocked by pcmanfm-qt, need to add libfm-qt5)
 * lxqt-lightdm-greeter: no (lower priority)
 * lxqt-appswitcher: no (lower priority)
 
