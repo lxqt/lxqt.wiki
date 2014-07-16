@@ -1,0 +1,12 @@
+- Get rid of planet.lxde.org
+- Arch: non-git packages
+- Sync translations
+- lists.lxde.org
+- https://lists.sourceforge.net/mbox/lxde-list
+- https://sourceforge.net/p/lxde/admin/mailman/lxde-list/subscribers/display
+- *.lxde.org ssl setup
+- gh-pages for lxqt.org
+- New hosting: digitalocean?
+- domains on gandi.net?
+- new lxde.org
+- consolidate some services (blog and wiki can probably be run on the same server; git.lxde.org and pootle.lxde.org should probably be on the same server)
