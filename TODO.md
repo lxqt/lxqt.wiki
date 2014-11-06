@@ -1,5 +1,4 @@
 - Arch: non-git packages
-- Sync translations
 - lists.lxde.org
 - https://lists.sourceforge.net/mbox/lxde-list
 - https://sourceforge.net/p/lxde/admin/mailman/lxde-list/subscribers/display
