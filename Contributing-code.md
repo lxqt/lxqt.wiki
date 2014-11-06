@@ -39,7 +39,7 @@ To help getting your changes merged, please make sure your commits are clean!
 * The surrounding code style should be respected. We also use 4 spaces for indentation everywhere. No mixed indents, no trailing whitespaces, and nothing unreadable!
 * In most cases, the code should have no debug statements left over from testing and no commented out functionality.
 * The commits themselves should be clean! Each commit should be working independently and one feature/fix per commit. This is important for [bisecting bugs](http://git-scm.com/docs/git-bisect) and reading the log pleasantly.
- * **Tip**: Learn, use and abuse `[https://help.github.com/articles/about-git-rebase/](git rebase --interactive)`. It will help you edit, clean and squash your existing commits. There are lots of [excellent tutorials](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase/) on how to use it.
+ * **Tip**: Learn, use and abuse [`git rebase --interactive`](https://help.github.com/articles/about-git-rebase/). It will help you edit, clean and squash your existing commits. There are lots of [excellent tutorials](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase/) on how to use it.
 
 ## Getting help
 
