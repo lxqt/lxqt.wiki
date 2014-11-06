@@ -1,0 +1,53 @@
+Welcome! Whether you just want to contribute a few patches, or be an active developer on LXQt, your help is greatly appreciated. LXDE is exclusively a volunteer effort. Finding people willing to contribute is always easy. That is why every bit of help can make huge differences.
+
+Let's get you started.
+
+## Development environment
+
+Due to its modular approach, you do not have to have every bit of LXQt compiled and installed by hand in order to work on it. As long as you have a recent version of [liblxqt](https://github.com/lxde/liblxqt), you can likely use a prepackaged version of LXQt as your day-to-day Desktop Environment. The [Arch Linux AUR](https://aur.archlinux.org/packages/lxqt-desktop-git/) makes this very easy and is the preferred distribution for LXQt developers.
+
+[KDevelop](https://www.kdevelop.org/) is an excellent Qt-based IDE for C++ and due to it being a KDE project, integrates really well with Qt projects.
+However, you will find that you do not necessarily need a full-blown IDE to contribute. Several developers work on LXQt off their favourite text editor - Juffed, Kate, or even Vim.
+
+Say for example you want to contribute to [lxqt-runner](https://github.com/lxde/lxqt-runner). It is as simple as cloning the repository, then running:
+
+* `mkdir build && cd build`
+* `cmake ..`
+* `make`
+
+You can then run your self-compiled runner with `./lxqt-runner`. No installation necessary.
+
+## Getting your changes merged
+
+We use [git](http://git-scm.com/). Our repositories are on [git.lxde.org](http://git.lxde.org) and [GitHub](https://github.com/lxde). A basic understanding of git is required in order to contribute - there's plenty of tutorials on the web, look around!
+
+Still with our earlier lxqt-runner example, let's say you want to implement a new feature.
+
+Your first step should be to see if there is an [existing issue](https://github.com/lxde/lxqt/issues) for it. If there is, make sure to leave a note that you want to work on it.
+Once you have written the code for it, you will have to [fork the repository](https://help.github.com/articles/fork-a-repo/), commit your changes and push them to your fork.
+Your next step will then be to [file a pull request](https://help.github.com/articles/using-pull-requests/) ("PR") with the LXDE repository ("upstream").
+There, your changes will be reviewed by a developer and you may be asked to change or fix a few things. You do so by continuing to commit (or modifying existing commits) on your fork, and then running `git push` as you normally would - the pull request will be automatically updated. (Note that if you modified existing commits in your PR, you will have to run `git push --force`.)
+
+Eventually, the developer will recognize your PR as "Good To Merge" ("GTM"). Depending on the size of the changes, it will then be merged straight away or it will require the input of more developers.
+
+If you regularly contribute good code and are interested in joining the developer team, you will eventually get commit access. Keep at it!
+
+## Clean commits
+
+To help getting your changes merged, please make sure your commits are clean!
+
+* The surrounding code style should be respected. We also use 4 spaces for indentation everywhere. No mixed indents, no trailing whitespaces, and nothing unreadable!
+* In most cases, the code should have no debug statements left over from testing and no commented out functionality.
+* The commits themselves should be clean! Each commit should be working independently and one feature/fix per commit. This is important for [bisecting bugs](http://git-scm.com/docs/git-bisect) and reading the log pleasantly.
+ * **Tip**: Learn, use and abuse `[https://help.github.com/articles/about-git-rebase/](git rebase --interactive)`. It will help you edit, clean and squash your existing commits. There are lots of [excellent tutorials](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase/) on how to use it.
+
+## Getting help
+
+Feeling lost? Need mentoring? Do not hesitate to ask for help. There are several points of contact, all of which you should monitor if your goal is to be active on LXQt.
+
+* The [lxde-list mailing list](https://lists.sourceforge.net/lists/listinfo/lxde-list). All LXDE and LXQt matters are discussed there, it is both a user and developer list.
+* The [#lxde channel on Freenode](https://webchat.freenode.net/?channels=#lxde). Like the mailing list, it is both a user and developer corner. There is also a channel on [OFTC](http://www.oftc.net/) which is more oriented towards LXDE-GTK.
+* The [LXQt issue tracker](https://github.com/lxde/lxqt/issues) itself. Every developer monitors it and you should not hesitate to ask for help, feedback and general input on issues there. It also helps a lot in keeping track of who is working on what.
+
+
+Good luck!
