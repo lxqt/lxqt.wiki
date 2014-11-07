@@ -40,7 +40,7 @@ To help getting your changes merged, please make sure your commits are clean!
 * In most cases, the code should have no debug statements left over from testing and no commented out functionality.
 * The commits themselves should be clean! Each commit should be working independently and one feature/fix per commit. This is important for [bisecting bugs](http://git-scm.com/docs/git-bisect) and reading the log pleasantly.
  * **Tip**: Learn, use and abuse [`git rebase --interactive`](https://help.github.com/articles/about-git-rebase/). It will help you edit, clean and squash your existing commits. There are lots of [excellent tutorials](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase/) on how to use it.
-* Make sure to set your `git config --global [user.name](https://help.github.com/articles/setting-your-username-in-git/)` and `[user.email](https://help.github.com/articles/setting-your-email-in-git/)` so that your real name and email can be available in the commit logs.
+* Make sure to set your [`git config --global user.name`](https://help.github.com/articles/setting-your-username-in-git/) and [`user.email`](https://help.github.com/articles/setting-your-email-in-git/)` so that your real name and email can be available in the commit logs.
 
 ## Getting help
 
