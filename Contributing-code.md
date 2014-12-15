@@ -1,4 +1,4 @@
-Welcome! Whether you just want to contribute a few patches, or be an active developer on LXQt, your help is greatly appreciated. LXDE is exclusively a volunteer effort. Finding people willing to contribute is always easy. That is why every bit of help can make huge differences.
+Welcome! Whether you just want to contribute a few patches, or be an active developer on LXQt, your help is greatly appreciated. LXDE is exclusively a volunteer effort. Finding people willing to contribute isn't always easy. That is why every bit of help can make huge differences.
 
 Let's get you started.
 
