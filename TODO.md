@@ -1,7 +1,0 @@
-- Arch: non-git packages
-- lists.lxde.org
-- https://lists.sourceforge.net/mbox/lxde-list
-- https://sourceforge.net/p/lxde/admin/mailman/lxde-list/subscribers/display
-- *.lxde.org ssl setup
-- new lxde.org
-- consolidate some services (blog and wiki can probably be run on the same server; git.lxde.org and pootle.lxde.org should probably be on the same server)
