@@ -11,3 +11,6 @@
 * libsysstat -> solid (is it possible?)
 * lxqt-powermanagement -> solid (to a point?)
 * lxqt-config-monitor XRandR backend -> KScreen ([#502](https://github.com/lxde/lxqt/issues/502))
+
+#### qterminal
+Can we talk to the KDE guys about turning their konsole terminal widget into a proper kde framework? qtermwidget has a lot of issues which are not getting fixed because nobody really knows how it works, since it's just an old fork of konsole.
