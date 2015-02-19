@@ -10,3 +10,4 @@
 * liblxqt-mount -> solid
 * libsysstat -> solid (is it possible?)
 * lxqt-powermanagement -> solid (to a point?)
+* lxqt-config-monitor XRandR backend -> KScreen ([#502](https://github.com/lxde/lxqt/issues/502))
