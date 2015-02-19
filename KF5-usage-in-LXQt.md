@@ -5,7 +5,7 @@
 * kguiaddons (lxqt-panel plugins)
 
 ### Components to replace?
-* lxqt-globalkeysd -> kglobalaccel (Also see [172c2a7813d60a0bd6174fd39c72aa2e106aa2fd in kglobalaccel](http://comments.gmane.org/gmane.comp.kde.cvs/1384948))
+* lxqt-globalkeysd -> kglobalaccel (Also see [172c2a7813d60a0bd6174fd39c72aa2e106aa2fd in kglobalaccel](http://comments.gmane.org/gmane.comp.kde.cvs/1384948), [#505](https://github.com/lxde/lxqt/issues/505))
 * [lxqt-openssh-askpass -> ksshaskpass](https://github.com/lxde/lxqt/issues/362)
 * liblxqt-mount -> solid
 * libsysstat -> solid (is it possible?)
