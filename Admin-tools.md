@@ -2,25 +2,25 @@ Brain dump of system administration and configuration tools. Don't think of this
 
 
 * Display manager / lock screen
-** Only support SDDM
+ * Only support SDDM
 
 * Disk encryption
-** Crypt user / crypt system
+ * Crypt user / crypt system
 
 * Network
-** Saved networks, DNS, proxy settings, 
+ * Saved networks, DNS, proxy settings, 
 
 * User management
-** Change passwords, avatars...
-** http://www.freedesktop.org/wiki/Software/AccountsService/
+ * Change passwords, avatars...
+ * http://www.freedesktop.org/wiki/Software/AccountsService/
 
 * Graphics
-** Monitor config
-*** Default resolution! -> xorg startup conf
-** Discrete card autoswitch whitelist
+ * Monitor config
+  * Default resolution! -> xorg startup conf
+ * Discrete card autoswitch whitelist
 
 * Date/Time
-** NTP
+ * NTP
 
 
 lxqt-config-* is not scalable.
@@ -59,4 +59,4 @@ Name[en]=Enable or disable Sticky Keys
 X-SettingsTags=keyboard;accessibility;
 ```
 
-Do we want a dbus api here? dbus apis are annoying for 3rd party to implement.. but 
+Do we want a dbus api here? dbus apis are annoying for 3rd party to implement.. but implementing dbus  support in systemsettings is probably required.
