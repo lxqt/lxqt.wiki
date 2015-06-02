@@ -144,7 +144,7 @@ Prerequisite:
 ```
 
 ###menu-cache###
-* Prerequisite: automake ># 1.9, pkg-config, libglib ># ?, gtk-doc, libfm-extra
+* Prerequisite: automake >= 1.9, pkg-config, libglib >= ?, gtk-doc, libfm-extra
 * For menu-cache and libfm, we have a circular dependency: menu-cache depends on libfm-extra which is installed with libfm while libfm depends on menu-cache. To solve this issue, you can build and install libfm-extra only, see libfm-extra_only.
 * Build:
 
@@ -154,10 +154,12 @@ Prerequisite:
  make
  sudo make install
  sudo ldconfig
+```
 
 ### libfm-extra only ###
 * In directory libfm
 * Build:
+
 ```
  ./autogen.sh
  ./configure --with-extra-only --sysconfdir#/etc
