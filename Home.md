@@ -1,6 +1,6 @@
 LXQt is the fusion of the LXDE-Qt and Razor-qt projects, as well as the continuation of the LXDE project.
 
-Homepage: http://lxqt.org
+For more information visit [our website](http://lxqt.org).
 
 ### Packaging
 
