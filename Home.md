@@ -5,7 +5,7 @@ Homepage: http://lxqt.org
 ### Packaging
 
 * Arch Linux: The whole desktop is available in the AUR as the `lxqt-desktop-git` metapackage.
-* openSUSE: Git snapshots are available in `devel:cloverleaf:lxqt` for openSUSE:13.1 and openSUSE:Factory
+* openSUSE: Git snapshots are available in `devel:cloverleaf:lxqt`. Stable versions are available in `X11:lxde` and Factory.
 * Ubuntu: Daily builds from git available in ppa:lubuntu-dev/lubuntu-daily (https://launchpad.net/~lubuntu-dev/+archive/lubuntu-daily), install lxqt-metapackage package.
 * Gentoo: LXQt 0.9.0 is available in official portage tree(gentoo repository). To install, "emerge lxqt-meta". Also you can find ebuild files for git snapshots in qt overlay. If you need, do "layman -a qt" and emerge them.
 * Slackware: SlackBuilds for git snapshots are available on Ponce's `slackbuilds.org` fork for -current. (https://github.com/Ponce/slackbuilds)
