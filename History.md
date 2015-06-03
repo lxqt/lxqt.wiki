@@ -11,4 +11,4 @@ Some distributions still have it categorized under the name LXDE-Qt, for histori
 
 Initially it was develped in Qt4, in June 2014 it got [full Qt5 support](http://blog.lxde.org/?p=1134) and since version 0.9.0 only supports Qt5.
 
-Recently it is switching from many individually developed libraries to use the KFrameworks5 library. Again, some people where afraid of introducing *bloat* because they thought it would mean including all KDE libraries and dependencies, but this is not the case. KFrameworks5 was actually introduced in an attempt to split the basic functionallity from KDE specific libraries and thus make it used by other projects too.
+Recently it is [switching](https://github.com/lxde/lxqt/wiki/KF5-usage-in-LXQt) from many individually developed libraries to use the KFrameworks5 library. Again, some people where afraid of introducing *bloat* because they thought it would mean including all KDE libraries and dependencies, but this is not the case. KFrameworks5 was actually introduced in an attempt to split the basic functionallity from KDE specific libraries and thus make it used by other projects too.
