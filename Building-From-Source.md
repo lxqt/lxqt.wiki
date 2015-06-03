@@ -16,12 +16,8 @@ to your ~/.bashrc.
 * To clone all lxqt components at once, do the following:
 
 ```
-git clone https://github.com/lxde/lxqt
+git clone --recursive https://github.com/lxde/lxqt
 cd lxqt
-git submodule init
-git submodule update
-git submodule foreach git checkout master
-git submodule foreach git pull --rebase
 ```
 
 * To build all of the code at once, you may optionally use the build_all.sh script:
