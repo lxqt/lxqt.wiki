@@ -2,13 +2,17 @@
 Since the original LXDE and razor-qt projects decided to merge the effort and work together on the same project, we formed lxqt. Here is a guide for the brave to build lxqt from git source code. Please note, since this is a work in progress, things are subject to frequent changes. So be prepared and don't expect too much. Things will improve, but it takes time. :-)
 
 ## Get Qt5 ##
-If your Gnu/Linux distribution offers Qt5-packages, it could nevertheless be necessary to use the official Qt5 installer from the Qt-website. Some Lxqt-packages use private header files which are shipped with the official installer but not included in the packages offered by the distribution (tested with Ubuntu).
+If your GNU/Linux distribution offers Qt5-packages, it could nevertheless be necessary to use the official Qt5 installer from the Qt-website. Some LXQt-packages use private header files which are shipped with the official installer but some distributions do not include them, for example ubuntu doesn't but openSUSE does.
 
-To install Qt5, get the installer package from http://www.qt.io/download-open-source/, run it and install it at any location. Then, you have to include the qmake binary in your path. Then, cmake can query the qmake binary for the location of the header-files and libs. For example, you could append
+*Note* On openSUSE those packages are named like this: `libQt5Core-private-headers-devel libQt5Core-private-headers-devel` so it's **libQt5** system **private-headers-devel** .
+
+### Using the Installer ###
+To install Qt5, get the installer package from http://www.qt.io/download-open-source/, run it and install it at any location. Now you have to include the qmake binary in your path. Then, cmake can query the qmake binary for the location of the header-files and libs. An example on how to achieve this is by adding the following to your `~/.bashrc`:
+
 ```
  export PATH=[path-to-Qt-bin]:$PATH
 ```
-to your ~/.bashrc.
+
 
 ##Get the source code from git##
 * Github: https://github.com/lxde
