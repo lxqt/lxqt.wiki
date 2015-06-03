@@ -1,0 +1,14 @@
+People often confuse LXQt as a *rewrite* of LXDE in Qt, this is not true.
+PCMan, the original author of LXDE, started [experimenting with Qt](http://blog.lxde.org/?p=966), first by implementing a GUI for pcman-fm in Qt. While doing so he wrote up [A Guide for Migrating from GTK+ to Qt](http://blog.lxde.org/?p=1000) where he sums up his experiences.
+
+When he released a [preview](http://blog.lxde.org/?p=1013), some people feared that a Qt-based desktop environment will be too heavy and bloated, so he [posted about this](http://blog.lxde.org/?p=1026) too. LXDE was written in GTK2, but times change and GTK3 came out. Some people think that GTK3 is not good, and a port to GTK3 would be rather bloated, but the Qt version wouldn't be.
+
+Short notice: for those interested in numbers, PCMan later created another post about the usage and performance, which you can find [here](http://blog.lxde.org/?p=1117).
+
+At the same time another group of people was working on a Qt-based desktop environment called razor-qt, and eventually the LXDE-Qt and razor-qt people [decided to work together](http://blog.lxde.org/?p=1046), creating *LXQt*. So instead of being a rewrite of LXDE in Qt, LXQt is rather a a *lightweight* desktop environment heavily based on the razor-qt codebase and a team constisting of LXDE and ex-razor-qt developers. The same is stated in a post called [In memory of Razor-Qt](http://blog.lxde.org/?p=1312).
+
+Some distributions still have it categorized under the name LXDE-Qt, for historical reasons as are now clear. In [this post](http://blog.lxde.org/?p=1100) you can still see the name mentioned as *LXDE-Qt or LXQt*, but now the offical name is settled, and it's **LXQt**
+
+Initially it was develped in Qt4, in June 2014 it got [full Qt5 support](http://blog.lxde.org/?p=1134) and since version 0.9.0 only supports Qt5.
+
+Recently it is switching from many individually developed libraries to use the KFrameworks5 library. Again, some people where afraid of introducing *bloat* because they thought it would mean including all KDE libraries and dependencies, but this is not the case. KFrameworks5 was actually introduced in an attempt to split the basic functionallity from KDE specific libraries and thus make it used by other projects too.
