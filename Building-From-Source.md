@@ -1,5 +1,5 @@
 # Introduction #
-Since the original LXDE and razor-qt projects decided to merge the effort and work together on the same project, we formed lxqt. Here is a guide for the brave to build lxqt from git source code. Please note, since this is a work in progress, things are subject to frequent changes. So be prepared and don't expect too much. Things will improve, but it takes time. :-)
+This guide is for people who rather want to build LXQt from source instead of using the packages that their distribution provides.
 
 ## Get Qt5 ##
 If your GNU/Linux distribution offers Qt5-packages, it could nevertheless be necessary to use the official Qt5 installer from the Qt-website. Some LXQt-packages use private header files which are shipped with the official installer but some distributions do not include them, for example ubuntu doesn't but openSUSE does.
