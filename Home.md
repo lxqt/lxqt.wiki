@@ -10,3 +10,6 @@ For more information visit [our website](http://lxqt.org).
 * Gentoo: LXQt 0.9.0 is available in official portage tree(gentoo repository). To install, "emerge lxqt-meta". Also you can find ebuild files for git snapshots in qt overlay. If you need, do "layman -a qt" and emerge them.
 * Slackware: SlackBuilds for git snapshots are available on Ponce's `slackbuilds.org` fork for -current. (https://github.com/Ponce/slackbuilds)
 `AlienBob`'s repository  (http://taper.alienbase.nl/mirrors/people/alien/slackbuilds/lxqt/) also offers 14.1 and -current binary packages for the latest stable 0.7.0 release and an unified SlackBuild for building all components from source.
+
+#### Performance
+It might be interesting to read on PCMan's [blogpost on performance](http://blog.lxde.org/?p=1333)
