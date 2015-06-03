@@ -32,6 +32,20 @@ Eventually, the developer will recognize your PR as "Good To Merge" ("GTM"). Dep
 
 If you regularly contribute good code and are interested in joining the developer team, you will eventually get commit access. Keep at it!
 
+### New commiter
+Once you got commit access don't run loose.
+Take care to no break something. In case of small changes you can just push them, but if you are not totally sure then rather file a PR and get at least one "GTM" from another developer. For big changes maybe even wait for three *GTMs*.
+
+Nobody is perfect, so in case you made a wrong commit which you would like to revert, do a:
+
+```
+git reset --hard <hash>
+git push --force
+```
+
+Where *<hash>* is the last good commit.
+Forced pushes can be dangerous when you are working in a team. **Only** do this immediately after your commit, so chances are small someone already made another commit on top of your wrong one. You can break the tree if you don't take care. Don't do this.
+
 ## Clean commits
 
 To help getting your changes merged, please make sure your commits are clean!
