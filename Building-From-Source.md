@@ -4,26 +4,27 @@ Building LXQt is easy. This will show you how. Building LXQt from git is the bes
 
 All LXQt components (except for libqtxdg) depend on Qt5 and no longer support Qt4. libqtxdg still supports Qt4, but by default links to Qt5. CMake >= 2.8.11 is required.
 
-# Get Qt5
+# Preparations 
+## Get Qt5
 If your GNU/Linux distribution offers Qt5-packages, it could nevertheless be necessary to use the official Qt5 installer from the Qt-website. Some LXQt packages use private header files which are shipped with the official installer but some distributions do not include them, for example ubuntu doesn't but openSUSE does.
 
 *Note*: On openSUSE those packages are named like this: `libQt5Core-private-headers-devel libQt5Core-private-headers-devel` so it's **libQt5** system **private-headers-devel** .
 
-## Using the Installer
+### Using the Installer
 To install Qt5, get the installer package from http://www.qt.io/download-open-source/, run it and install it at any location. Now you have to include the qmake binary in your path. Then, cmake can query the qmake binary for the location of the header-files and libs. An example on how to achieve this is by adding the following to your `~/.bashrc`:
 
 ```
 export PATH=[path-to-Qt-bin]:$PATH
 ```
 
-# Get the source code
+## Get the source code
 
 ```
 $ git clone --recursive https://github.com/lxde/lxqt
 $ cd lxqt
 ```
 
-# The `build_all.sh` script
+## The `build_all.sh` script
 
 ```
 $ LXQT_PREFIX=/usr ./build_all.sh
@@ -31,7 +32,10 @@ $ LXQT_PREFIX=/usr ./build_all.sh
 
 If your distro is 64 bit and it installs libraries to lib64 rather than lib, try setting the LIB_SUFFIX environment variable to 64. The script is very simple, for development purposes, and may not work correctly. Building all of the components manually is safer at the moment.
 
-# LLVM/Clang
+## Enable debug build
+Use the cmake switch `-DCMAKE_BUILD_TYPE=Debug` to enable a debug build.
+
+## Using another compiler
 To build with LLVM/Clang (the default compiler of FreeBSD), you need to tell CMake about it:
 
 ```
@@ -44,6 +48,7 @@ Or you can do it globally:
 $ export CC=clang
 $ export CXX=clang++
 ```
+
 # Building the base libraries
 
 ## libqtxdg
