@@ -1,465 +1,421 @@
-# Introduction #
-This guide is for people who rather want to build LXQt from source instead of using the packages that their distribution provides.
+Building LXQt is easy. This will show you how. Building LXQt from git is the best way to help the developers, testing the latest versions and patches and eventually contribution with code as well.
 
-## Get Qt5 ##
-If your GNU/Linux distribution offers Qt5-packages, it could nevertheless be necessary to use the official Qt5 installer from the Qt-website. Some LXQt-packages use private header files which are shipped with the official installer but some distributions do not include them, for example ubuntu doesn't but openSUSE does.
+All LXQt components (except for libqtxdg) depend on Qt5 and no longer support Qt4. libqtxdg still supports Qt4, but by default links to Qt5. CMake >= 2.8.11 is required.
 
-*Note* On openSUSE those packages are named like this: `libQt5Core-private-headers-devel libQt5Core-private-headers-devel` so it's **libQt5** system **private-headers-devel** .
-
-### Using the Installer ###
-To install Qt5, get the installer package from http://www.qt.io/download-open-source/, run it and install it at any location. Now you have to include the qmake binary in your path. Then, cmake can query the qmake binary for the location of the header-files and libs. An example on how to achieve this is by adding the following to your `~/.bashrc`:
+# Get the source code
 
 ```
- export PATH=[path-to-Qt-bin]:$PATH
+$ git clone https://github.com/lxde/lxqt
+$ cd lxqt
+$ git submodule init
+$ git submodule update
+$ git submodule foreach git checkout master
+$ git submodule foreach git pull --rebase
 ```
 
-
-##Get the source code from git##
-* Github: https://github.com/lxde
-* Or our own git server: http://git.lxde.org/gitweb/?a=project_list;pf=lxde
-* To clone all lxqt components at once, do the following:
+# The `build_all.sh` script
 
 ```
-git clone --recursive https://github.com/lxde/lxqt
-cd lxqt
+$ LXQT_PREFIX=/usr ./build_all.sh
 ```
 
-* To build all of the code at once, you may optionally use the build_all.sh script:
- LXQT_PREFIX=/usr ./build_all.sh
-* If your distro is 64 bit and it installs libraries to lib64 rather than lib, try LIB_SUFFIX=64 environment variable. The script is a quick and simple hack and may not work correctly. Building all of the components manually is safer at the moment.
+If your distro is 64 bit and it installs libraries to lib64 rather than lib, try setting the LIB_SUFFIX environment variable to 64. The script is very simple, for development purposes, and may not work correctly. Building all of the components manually is safer at the moment.
 
-##Qt4 support##
-Qt4 support is now limited to libqtxdg only
-* cmake >= 2.8.11
-* pass `-DUSE_QT4=ON` flag to cmake to turn on Qt4 support
-
-##LLVM/Clang##
-To build with LLVM/Clang (the default compiler of FreeBSD), you need to do this.
+# LLVM/Clang
+To build with LLVM/Clang (the default compiler of FreeBSD), you need to tell CMake about it:
 
 ```
- cmake -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang ..
+$ cmake -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang ..
 ```
 
-These two cmake parameters can be used to override the default detection of compilers.
-
-
-##Build the base libraries##
-
-###mimetypes (Qt4 Only)###
-* Mimetypes provider for the Qt4 build of libqtxdg
-* Prerequisite: qt >= 4.7.2
-* Build:
+Or you can do it globally:
 
 ```
- cd mimetypes
- qmake
- make
- sudo make install
+$ export CC=clang
+$ export CXX=clang++
 ```
 
-* This library is only needed for the Qt4 build.
+# Building the base libraries
 
-###libqtxdg###
-* Library providing freedesktop.org specs implementations for Qt.
+## libqtxdg
 
-Prerequisite:
-
-* for Qt4: cmake >= 2.8.11, qt >= 4.7.2 and QtMimeTypes
-
-* for Qt5: cmake >= 2.8.11 and qt >= 5.3.0.
-* Export USE_QT4 with ON or OFF, as you wish
-* Build:
+Provides freedesktop.org specs implementations for Qt.
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###liblxqt###
-* Common base library for most lxqt components
-* Prerequisite: cmake >= 2.8.11, qt >= 5.3, KWindowSystem,  libqtxdg
-* Build:
+### Qt4 support
+
+For Qt4 support in libqtxdg, QtMimeTypes is required.
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ cd mimetypes
+$ qmake
+$ make
+$ sudo make install
 ```
 
-###liblxqt-mount###
-* Library used to manage removable devices
-* Prerequisite: cmake ># 2.8.11, qt ># 5.3, liblxqt
-* Build:
+## liblxqt
+
+Common base library for most lxqt components.
+Additional dependencies: libqtxdg, KWindowSystem
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###lxqt-globalkeys###
-* Daemon and library for global keyboard shortcuts registration
-* Prerequisite: cmake ># 2.8.11, qt ># 5.3, liblxqt, KWindowSystem
-* Build:
+## lxqt-globalkeys
+
+Daemon and library for global keyboard shortcuts registration.
+Additional dependencies: liblxqt, KWindowSystem
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###lxqt-notificationd###
-* Notification daemon and library
-* Prerequisite: cmake ># 2.8.11, qt ># 5.3, liblxqt, KWindowSystem, Xlib
-* Build:
+## lxqt-notificationd
+
+Notification daemon and library.
+Additional dependencies: liblxqt, KWindowSystem, Xlib
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###libsysstat###
-* Library used to query system statistics (net status, system resource usage, ...etc)
-* Prerequisite: cmake ># 2.8.11, qt ># 5.3
-* Build:
+## libsysstat
+
+Library used to query system statistics (net status, system resource usage, etc.)
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###menu-cache###
-* Prerequisite: automake >= 1.9, pkg-config, libglib >= ?, gtk-doc, libfm-extra
+## menu-cache
+
+Dependencies: automake >= 1.9, pkg-config, libglib >= ?, gtk-doc, libfm-extra
+
 * For menu-cache and libfm, we have a circular dependency: menu-cache depends on libfm-extra which is installed with libfm while libfm depends on menu-cache. To solve this issue, you can build and install libfm-extra only, see libfm-extra_only.
-* Build:
 
 ```
- ./autogen.sh
- ./configure
- make
- sudo make install
- sudo ldconfig
+$ ./autogen.sh
+$ ./configure
+$ make
+$ sudo make install
+$ sudo ldconfig
 ```
 
-### libfm-extra only ###
-* In directory libfm
-* Build:
+## libfm-extra only
 
 ```
- ./autogen.sh
- ./configure --with-extra-only --sysconfdir#/etc
- make
- sudo make install
- sudo ldconfig
+$ cd libfm
+$ ./autogen.sh
+$ ./configure --with-extra-only --sysconfdir=/etc
+$ make
+$ sudo make install
+$ sudo ldconfig
 ```
 
-###libfm###
-* Prerequisite: automake ># 1.9, intltool, gtk-doctools, pkg-config, glib ># 2.16, libexif (for thumbnails), menu-cache ># 0.5, valac ># 0.14 (optional, for actions support, only needs for build and has no runtime dep)
-* Build:
+## libfm
+
+Dependencies: automake >= 1.9, intltool, gtk-doctools, pkg-config, glib >= 2.16, libexif (for thumbnails), menu-cache >= 0.5, valac >= 0.14 (optional, for actions support, only needs for build and has no runtime dep)
 
 ```
- ./autogen.sh
- ./configure --without-gtk --sysconfdir#/etc
- make
- sudo make install
- sudo ldconfig
+$ ./autogen.sh
+$ ./configure --without-gtk --sysconfdir=/etc
+$ make
+$ sudo make install
+$ sudo ldconfig
 ```
 
-**Notice**
-You may have to use --sysconfdir#/etc for some systems (such as Linux); otherwise config files will be install to /usr/local/etc by GNU automake.
-The flag --without-gtk is also required here since we don't need to build libfm-gtk library.
-If you install menu-cache in /usr/local, do this prior to running configure
- export PKG_CONFIG_PATH#/usr/local/lib/pkgconfig
+### Notices
 
-Special configure flags:
+* You may have to use --sysconfdir=/etc for some systems (such as Linux), otherwise config files will be install to /usr/local/etc by GNU automake.
+* The flag --without-gtk is also required here since we don't need to build libfm-gtk library.
+* If you install menu-cache in /usr/local, do this prior to running configure `export PKG_CONFIG_PATH#/usr/local/lib/pkgconfig`.
 
-* --enable-debug: (add -g -O0, and other compiler flags required for debugging, disable optimization and generate debug symbols)
+### Special configure flags
+
+* --enable-debug: add -g -O0, and other compiler flags required for debugging, disable optimization and generate debug symbols
 * --enable-demo: also build a small demo program libfm-demo for testing libfm.
 
-Runtime dependencies:
+### Runtime dependencies
+
 * gvfs (optional, trash can, remote filesystem mounting, and volume management requires gvfs)
 * lxmenu-data (optional, required for menu://application to work, if you have gnome-menus package or other application menu definition files installed, this is not needed).
 
-##Build major components##
+# Build major components
 
-###lxqt-panel###
-* Desktop panel
-* Prerequisite: cmake ># 2.8.11, qt ># 5.3, libqtxdg, liblxqt, KWindowSystem, KGuiAddons, libkf5solid, lxqt-globalkeys, liblxqt-mount (mount plugin), Xlib, libsysstat, libdbusmenu-qt5, xcb-util, xcb-damage
-* Optional dependencies: libstatgrab (CPU Load Plugin and Network Monitor Plugin), libicu (Weather Plugin), alsa or pulseaudio (Volume Plugin), lm-sensors (Sensors Plugin), menu-cache
-* Build:
+## lxqt-panel
 
-```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
-```
-
-###pcmanfm-qt###
-* file manager + desktop manager
-* Prerequisite: libfm >= 1.2, menu-cache >= 0.4, qt >= 4.6, cmake >= 2.8.11, pkg-config, xcb
-* If you install menu-cache or libfm in /usr/local, do this prior to running cmake
- export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
-* Build:
+Desktop panel
+Additional dependencies: libqtxdg, liblxqt, KWindowSystem, KGuiAddons, libkf5solid, lxqt-globalkeys, libsysstat, libdbusmenu-qt5
+* Optional dependencies: libstatgrab (CPU Load Plugin and Network Monitor Plugin), libicu (Weather Plugin), alsa or pulseaudio (Volume Plugin), lm-sensors (Sensors Plugin), menu-cache, Xlib, xcb-util, xcb-damage (Xlib and xcb-* are for the xembed system tray)
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
- sudo ldconfig
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
+```
+
+## pcmanfm-qt
+
+File manager and desktop manager
+
+Additional dependencies: libfm >= 1.2, menu-cache >= 0.4, pkg-config, xcb
+* If you install menu-cache or libfm in /usr/local, do this prior to running cmake: `export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig`
+
+```
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
+$ sudo ldconfig
 ```
 
 Notice: PCManFM-Qt package also install a companion library, libfm-qt, which is the Qt binding of libfm.
 
-###lxqt-session###
-* session manager
-* Prerequisite: qt >= 5.3, cmake >= 2.8.11, KWindowSystem, liblxqt, Xlib, libudev
-* Build:
+## lxqt-session
+
+Session manager
+Additional dependencies: KWindowSystem, liblxqt, Xlib, libudev
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###lxqt-runner###
-* Launch applications quickly by typing commands
-* Prerequisite: qt >= 5.3, cmake >= 2.8.11, liblxqt, KWindowSystem, lxqt-globalkeys, menu-cache
-* Build:
+## lxqt-runner
+
+Applications launcher
+Additional dependencies: liblxqt, KWindowSystem, lxqt-globalkeys, menu-cache
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###lxqt-qtplugin###
-* LxQt platform integration plugin for Qt5 (let all Qt programs apply LxQt settings)
-* Prerequisite: qt >= 5.3, cmake >= 2.8.11, liblxqt
-* Build:
+## lxqt-qtplugin
+
+LXQt platform integration plugin for Qt5 (let all Qt programs apply LxQt settings)
+Additional dependencies: liblxqt
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###lxqt-policykit###
-* Policykit authentication agent
-* Prerequisite: qt >= 5.3, cmake >= 2.8.11, liblxqt, libqtxdg, polkit-qt
-* Build:
+## lxqt-policykit
+
+Policykit authentication agent
+Additional dependencies: liblxqt, libqtxdg, polkit-qt
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###lxqt-powermanagement###
-* Daemon use for power management and auto-suspend
-* Prerequisite: qt >= 5.3, cmake >= 2.8.11, xcb, x11-xcb, xcb-screensaver, xcb-dpms, libkf5solid, liblxqt
-* Build:
+## lxqt-powermanagement
+
+Daemon use for power management and auto-suspend
+Additional dependencies: xcb, x11-xcb, xcb-screensaver, xcb-dpms, libkf5solid, liblxqt
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###lximage-qt###
-* Image viewer
-* Prerequisite: pcmanfm-qt >= 1.2 (will be used for thumbnail generation and others), qt >= 5.3, cmake >= 2.8.11, pkg-config, libexif
-* Build:
+## lximage-qt
+
+Image viewer
+Additional dependencies: pcmanfm-qt >= 1.2 (will be used for thumbnail generation and others), pkg-config, libexif
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###lxqt-config###
-* System configuration (control center)
-* Prerequisite: qt >= 5.3, cmake >= 2.8.11, KWindowSystem, Xlib, liblxqt, libqtxdg
-* Build:
+## lxqt-config
+
+System configuration (control center)
+Additional dependencies: KWindowSystem, Xlib, liblxqt, libqtxdg
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###lxqt-config-randr###
-* Simple monitor configuration
-* Prerequisite: qt >= 5.3, cmake >= 2.8.11, Xlib, Xrandr
-* Build:
+## obconf-qt
+
+Openbox configuration GUI
+Additional dependencies: pkg-config, openbox development libs
+* If you want to use Qt5, export USE_QT5=ON before you calling cmake. Make sure you do it in a clean build directory.
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###obconf-qt###
-* Window manager configuration (for Openbox)
-* Prerequisite: qt >= 4.6, cmake >= 2.8.3, pkg-config, openbox development libs
-* If you want to use Qt5, run "export USE_QT5=ON" before you call "cmake ..". If you have already called "cmake ..", cmake will cache that you use Qt4. Then, you can remove and recreate the "build"-directory.
-* Build:
+## compton-conf
+Compton configuration GUI
+Additional dependencies: pkg-config, libconfig
+Runtime dependency: compton (running with dbus support turned on)
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###compton-conf###
-* X composite manager configuration (for compton)
-* Prerequisite: qt >= 4.6, cmake >= 2.8.3, pkg-config, libconfig
-* Runtime dependency: compton (running with dbus support turned on)
-* Build:
+## lxqt-about
+
+About dialog for lxde-qt
+Additional dependencies: liblxqt
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###lxqt-about###
-* About dialog for lxde-qt
-* Prerequisite: qt >= 5.3, cmake >= 2.8.11, liblxqt
-* Build:
+# Data files
+
+## lxqt-common
+
+Common data file required for running an LXQt session
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-##Install data files##
+## lxmenu-data
 
-###lxqt-common###
-* Common data file required for running an lxde-qt session
-* Prerequisite: cmake >= 2.8.11
-* Build:
+Data files for application menu
+Additional dependencies: automake >= 1.9
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
-```
-
-###lxmenu-data###
-* Data files for application menu
-* Prerequisite: automake >= 1.9
-* Build:
-
-```
- ./autogen.sh
- ./configure --sysconfdir=/etc
- make
- sudo make install
+$ ./autogen.sh
+$ ./configure --sysconfdir=/etc
+$ make
+$ sudo make install
 ```
 
 Note: on some other distros, xdg config dir is not /etc/xdg, then pass appropriate --sysconfdir to the configure script according to the OS you use.
 
-##Deprecated components##
+# Deprecated components
+
 The following components were used in LXQt previously. They still work now, but they might not get future update.
 
-###lxqt-openssh-askpass###
-* Tool used with openssh to prompt the user for password (DEPRACATED)
-* Prerequisite: qt >= 5.3, cmake >= 2.8.11, liblxqt
-* Build:
+## lxqt-config-randr
+
+Simple monitor configuration (replaced by lxqt-config-monitor).
+Additional dependencies: Xlib, Xrandr
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###lxinput-qt###
+## liblxqt-mount
+
+Library used to manage removable devices (replaced by Solid).
+Additional dependencies: liblxqt
+
+```
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
+```
+
+## lxqt-openssh-askpass
+
+Tool used with openssh to prompt the user for password (deprecated).
+Additional dependencies: liblxqt
+
+```
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
+```
+
+## lxinput-qt
+
 Now, lxinput-qt is merged to lxqt-config.
 
-###lxqt-appswitcher###
-* Applications switcher
-* Prerequisite: qt >= 4.6, cmake >= 2.8.9, liblxqt, lxqt-globalkeys, libX11
-* Build:
+## lxqt-appswitcher
+
+Applications switcher
+Additional dependencies: liblxqt, lxqt-globalkeys, libX11
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-###lxqt-lightdm-greeter###
-* lxde-qt front-end for lightdm
-* Prerequisite: qt >= 4.6, cmake >= 2.8.9, liblxqt
-* Build:
+## lxqt-lightdm-greeter
+
+LXQt front-end for lightdm
+Additional dependencies: liblxqt
 
 ```
- mkdir build
- cd build
- cmake ..
- make
- sudo make install
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
 ```
 
-* Configure: Open /etc/lightdm/lightdm.conf in an editor (with root privileges - eg. sudo vim /etc/lightdm/lightdm.conf) and make the 'greeter-session' line in the SeatDefaults section look like:
-
-```
- greeter-session=lxqt-lightdm-greeter
-```
+* Configure: Open /etc/lightdm/lightdm.conf in an editor (with root privileges - eg. sudo vim /etc/lightdm/lightdm.conf) and make the 'greeter-session' line in the SeatDefaults section look like: `greeter-session=lxqt-lightdm-greeter`
 
 After restarting lightdm the greeter should show up.
 
-## List of external dependencies ##
-For the build process of the Lxqt components, you need a few external dependencies installed on your machine. In general, Google is your friend. Installed packages are checked by `cmake` itself or via `pkg-config`. For the cmake-search, you can feed google with `PackagenameConfig.cmake`. For `pkg-config`, you could use `packagename.pc`. (This method worked very well on Ubuntu.)
+# List of external dependencies
 
-If I have not missed any of the external dependencies, here is the list of the package names for Ubuntu (maybe the packages have similar names for different distributions?):
+For the build process of the LXQt components, you need a few external dependencies installed on your machine. In general, Google is your friend. Installed packages are checked by `cmake` itself or via `pkg-config`. For the cmake search, you can feed google with `PackagenameConfig.cmake`. For `pkg-config`, you could use `packagename.pc`. (This method worked very well on Ubuntu.)
+
+If I have not missed any of the external dependencies, here is the list of the package names for Ubuntu (maybe the packages have similar names for different distributions):
 
 * alsa -> libasound2-dev
 * automake -> automake
@@ -483,8 +439,7 @@ If I have not missed any of the external dependencies, here is the list of the p
 * xcb-screensaver -> libxcb-screensaver0-dev
 * xcb-util -> libxcb-util0-dev
 
-
-### Debian ###
+# Debian
 For any Debian version, first enable the experimental repos by adding them to /etc/apt/source.list. Then, copy paste this in terminal :
 
 ```
@@ -497,14 +452,14 @@ You can also get the latest qt5 (list to complete):
 sudo apt-get -t experimental install qt5-default qt5-qmake
 ```
 
-### openSUSE ###
-On openSUSE you have to install the following development packages:
+# OpenSUSE
+On OpenSUSE you have to install the following development packages:
 
 ```
 zypper in libqt5widgets-devel libQt5DBus-devel libQt5xml-devel libQt5concurrent-devel libqt5-qtx11extras-devel libqt5-linguist-devel liblxqt-devel libqt5-qtbase-private-headers-devel
 ```
 
-### Funtoo / Gentoo  ###
+# Funtoo / Gentoo
 On *ntoo you have to emerge:
 
 ```
