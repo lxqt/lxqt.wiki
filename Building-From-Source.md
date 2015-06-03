@@ -461,8 +461,8 @@ You can also get the latest qt5 (list to complete):
 sudo apt-get -t experimental install qt5-default qt5-qmake
 ```
 
-# OpenSUSE
-On OpenSUSE you have to install the following development packages:
+# openSUSE
+On openSUSE you have to install the following development packages:
 
 ```
 zypper in libqt5widgets-devel libQt5DBus-devel libQt5xml-devel libQt5concurrent-devel libqt5-qtx11extras-devel libqt5-linguist-devel liblxqt-devel libqt5-qtbase-private-headers-devel
