@@ -5,12 +5,16 @@ For more information visit [our website](http://lxqt.org).
 ### Packaging
 
 * Arch Linux: The stable release is available in community repo, packages' names are the same as upstream, a group `lxqt` exists and pulls all relevant ones. Latest VCS code is provided in AUR, packages' names are the same as upstream suffixed by '-git', meta-package `lxqt-desktop-git` pulls all of them.
+* Debian: Inofficial repositories are provided by the Siduction project. Repository key fingerprint is 15CBD88045C45076. Entries in sources.list[.d] are `deb[-src] <server>/lxqt <distribution> main` where
+  * \<server\> is one of the URLs that can be deduced from http://forum.siduction.org/index.php?page=8 like `ftp://ftp.uni-stuttgart.de/siduction` or `ftp://ftp.spline.de/pub/siduction`.
+  * \<distribution\> is either '\<codename stable distribution\>-backports' for Debian stable, right now `jessie-backports` or `unstable` which can be run on Debian testing among other. `experimental` is another flavour that can be run on Debian experimental in theory but isn't maintained most of the time due to its nature.
 * Gentoo: LXQt 0.9.0 is available in official portage tree(gentoo repository). To install, "emerge lxqt-meta". Also you can find ebuild files for git snapshots in qt overlay. If you need, do "layman -a qt" and emerge them.
 * Mageia: a meta-package to install LXQt on Mageia's latest release can be found on [http://mageia.madb.org/package/show/application/0/name/task-lxqt](http://mageia.madb.org/package/show/application/0/name/task-lxqt)
 * Slackware: SlackBuilds for git snapshots are available on Ponce's `slackbuilds.org` fork for -current. (https://github.com/Ponce/slackbuilds)
 `AlienBob`'s repository  (http://taper.alienbase.nl/mirrors/people/alien/slackbuilds/lxqt/) also offers 14.1 and -current binary packages for the latest stable 0.7.0 release and an unified SlackBuild for building all components from source.
 * openSUSE: Git snapshots are available in `devel:cloverleaf:lxqt`. Stable versions are available in `X11:lxde` and Factory.
-* Ubuntu: Daily builds from git available in ppa:lubuntu-dev/lubuntu-daily (https://launchpad.net/~lubuntu-dev/+archive/lubuntu-daily), install packages lxqt-metapackage and lxqt-leave (as of 2015-06-03, see lxqt issue [#653](https://github.com/lxde/lxqt/issues/653)).
+* Ubuntu, Derivatives: Daily builds from Git are available in PPA ppa:lubuntu-dev/lubuntu-daily, homepage https://launchpad.net/~lubuntu-dev/+archive/lubuntu-daily. Install metapackage lubuntu-next-core.   
+Note: if you should have installed predecessor metapackage lxqt-metapackage and/or can't see menu items like logout covering the session as a whole you're probably missing package lxqt-leave, see [LXQt issue #653](https://github.com/lxde/lxqt/issues/653).
 
 #### Performance
 It might be interesting to read on PCMan's [blogpost on performance](http://blog.lxde.org/?p=1333)
