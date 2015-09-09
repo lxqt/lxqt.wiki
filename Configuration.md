@@ -14,5 +14,10 @@ One popular choice is xfwm4, the window manager of Xfce.
 __userfile__=true
 window_manager=xfwm4
 ```
+
 ## Autostart Applications on Login ##
-To edit or add applications you'd like to start once you've logged in to your LXQt session, click the LXQt panel -> Preferences -> LXQt Settings -> Session Settings. From this window, click on "AutoStart" on the left side. Here you can add a new application to either the global autostart (to apply to every login) or your local autostart (labled LXQt Autostart). 
+To have X applications start on login, click the main menu from the LXQt -> Preferences -> LXQt Settings -> Session Settings. Alternatively, this can be launched with:
+```
+lxqt-config-session
+```
+From this window, click on "AutoStart" on the left side. Here you can add a new application to either the global autostart (launched in all sessions implementing the said specification) or your local autostart (labled LXQt Autostart) (See [issue 746](https://github.com/lxde/lxqt/issues/746) for a bug related to this option). 
