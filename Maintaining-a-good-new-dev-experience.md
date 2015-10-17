@@ -37,6 +37,7 @@ Let's review those one by one. Keep in mind, exceptions can always be made with 
 * Prominent links to our mailing list. We *really* should move it to `@lxde.org` ASAP, so that we have control over the archives.
 
 *Clear goals: What we want, our priorities, etc*:
+
 Each release should have well documented tasks. Priorities should be clear. Guidelines on what goes or doesn't go into LXQt should be clarified whenever possible; we want to avoid feature creep, but we don't want to stop people from contributing third party software. The [QtDesktop organization](https://github.com/QtDesktop) is there for grouping development on such software if ever needed.
 This is all mostly on me ([**@jleclanche**](https://github.com/jleclanche/)) so do not hesitate to bug me for it :-)
 
