@@ -26,6 +26,7 @@ Some of these carried over from 0.10.
  * Make it suck a bit less. I'll do a ux pass on it (@jleclanche)
 * lxqt-panel
  * Third party plugins didnt happen for 0.10 :( We should make sure they do for 0.11+
+* lxqt-about: Would it make sense to merge it into lxqt-session?
 * Web services (@jleclanche)
  * https for all our domains (once LE applications go through)
  * lxqt.org: Update screenshots, showcase themes?
