@@ -1,15 +1,4 @@
-# Final changelog
-
-## Panel
-- Drag & drop taskbar items
-- Dropped lxqt-mount in favour of Solid
-
-
-
-# Roadmap
-
-This is the roadmap for 0.9+1 (which may be either 0.10 or 1.0 depending on how far we get).
-
+# Roadmap 0.10
 I'd like to increase our focus here. We don't have a lot of manpower and we should try to use it more efficiently. The modularity we have has the side effect of some modules bitrotting away.
 
 * [Increase our usage of KF5 modules](https://github.com/lxde/lxqt/wiki/KF5-usage-in-LXQt). We don't want to depend on everything and anything, but replacing an internal dependency by an external one (eg xrandr cli backend->kscreen; globalkeys -> kglobalaccel, etc) makes sense. Have to make sure that we're not introducing unnecessary dependencies downstream (and talk to incompetent package maintainers ;)). 
@@ -26,12 +15,3 @@ Areas of focus
 * Multi monitor (@jleclanche)
 * 3rd party panel plugins
 * lximage-qt? The tool needs more love.
-
---
-## Changes so far
-
-* Solid is now a required framework for the mount plugin
-* liblxqt-mount has been deprecated, replaced by Solid
-* Minimum CMake version for LXQt is now 3.0.2
-* lxqt-powermanagement moved to use Solid as backend
-* lxqt-config-monitor moved to use libkscreen as backend (ongoing)
