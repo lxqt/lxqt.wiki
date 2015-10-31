@@ -9,6 +9,7 @@ Some of these carried over from 0.10.
  * Fixing our man pages.
   * Auto update versions from cmake (@luis-pereira)
   * man syntax sucks. rst2man? (@jleclanche)
+ * README.md for everything!
 * libsysstat
  * Keep looking into dropping it in favour of libs we don't maintain.
 * globalkeys
