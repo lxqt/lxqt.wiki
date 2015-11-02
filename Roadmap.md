@@ -5,8 +5,9 @@ Thinking Q1-Q2 2016 for a release? Let's make sure we do point-releases this tim
 
 
 * Dependencies
- * We'll move everything to Qt 5.4
- * C++11 accepted everywhere
+ * Qt 5.4 required
+ * CMake 3.0.2 required
+ * C++11 support required
 * General
  * Improving dev documentation
   * Getting started in contributing
