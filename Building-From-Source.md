@@ -316,7 +316,7 @@ $ sudo make install
 
 ## lxqt-about
 
-About dialog for lxde-qt
+About dialog for LXQt
 Additional dependencies: liblxqt
 
 ```
