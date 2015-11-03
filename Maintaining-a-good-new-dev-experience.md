@@ -27,7 +27,9 @@ Let's review those one by one. Keep in mind, exceptions can always be made with 
 * Code metadata
  * Comments! Comment your code whenever you are doing something complex or unintuitive. Always document workarounds appropriately. When you fix a bug is also a good time to ask yourself if you shouldn't add a comment for it. 
  * On the other hand, do not *over-comment*. Do not simply repeat what the code says in English, comments should almost always *add* to the reader's comprehension.
- * Keep a clean `git log`! It is one of the first things a developer will look at when checking out a project. When you commit, maintain the same name and, if possible, email. [Write informative commit messages](http://chris.beams.io/posts/git-commit/).
+ * Keep a clean `git log`! It is one of the first things a developer will look at when checking out a project. When you commit, maintain the same name and, if possible, email.
+   * [Write informative commit messages](http://chris.beams.io/posts/git-commit/).
+    * Avoid merge commits when merging PRs, we prefer [rebase (fast forward)](https://www.atlassian.com/git/tutorials/merging-vs-rebasing).
  * Similarly, respect `git blame`. One commit per feature, and each commit should compile and work reasonably well (so that bisection for regression testing is possible). Avoid very large commits.
 
 *Communication channels with people familiar with the codebase*:
