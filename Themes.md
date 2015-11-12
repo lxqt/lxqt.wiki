@@ -6,6 +6,8 @@ LXQt themes are [qss stylesheets](http://doc.qt.io/qt-4.8/stylesheet.html). They
 * Kde-plasma
 * Light
 
+Some discussions about themes can be followed [here](https://github.com/lxde/lxqt/issues/572).
+
 # Qt #
 For theming Qt you need to create Qt widget themes. So far the following are available:
 * Breeze
