@@ -1,4 +1,4 @@
-Welcome! Whether you just want to contribute a few patches, or be an active developer on LXQt, your help is greatly appreciated. LXDE is exclusively a volunteer effort. Finding people willing to contribute isn't always easy. That is why every bit of help can make huge differences.
+Welcome! Whether you just want to contribute a few patches, or be an active developer on LXQt, your help is greatly appreciated. LXQt is exclusively a volunteer effort. Finding people willing to contribute isn't always easy. That is why every bit of help can make huge differences.
 
 Let's get you started.
 
@@ -55,6 +55,9 @@ To help getting your changes merged, please make sure your commits are clean!
 * The commits themselves should be clean! Each commit should be working independently, add one feature/fix per commit and the commit messages should be [descriptive of the change and properly spelled/capitalized](http://chris.beams.io/posts/git-commit/). This is important for [bisecting bugs](http://git-scm.com/docs/git-bisect) and reading the log pleasantly.
  * **Tip**: Learn, use and abuse [`git rebase --interactive`](https://help.github.com/articles/about-git-rebase/). It will help you edit, clean and squash your existing commits. There are lots of [excellent tutorials](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase/) on how to use it.
 * Make sure to set your [`git config --global user.name`](https://help.github.com/articles/setting-your-username-in-git/) and [`user.email`](https://help.github.com/articles/setting-your-email-in-git/) so that your real name and email can be available in the commit logs.
+
+## Notes for usage of specific features
+ * We **don't use Qt's [QStringLiteral](http://doc.qt.io/qt-5/qstring.html#QStringLiteral) in plugins**, because QString objects constructed this way can "leak out of plugin boundaries" and cause application crash (Qt < 5.6) or unnecssary memory usage (Qt >= 5.6). See [QTBUG-49061](https://bugreports.qt.io/browse/QTBUG-49061), [Qt discussion](http://lists.qt-project.org/pipermail/development/2015-November/023681.html), [our discussion](https://github.com/lxde/lxqt-panel/pull/256).
 
 ## Getting help
 
