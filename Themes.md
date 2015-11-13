@@ -8,6 +8,16 @@ LXQt themes are [qss stylesheets](http://doc.qt.io/qt-4.8/stylesheet.html). They
 
 Some discussions about themes can be followed [here](https://github.com/lxde/lxqt/issues/572).
 
+
+
+If anybody is interested in how the environement would look without a custom theme (if <prefix> is /usr):
+
+```
+    mkdir /usr/share/lxqt/themes/notheme
+    touch /usr/share/lxqt/themes/notheme/lxqt-panel.qss
+    choose the Notheme in lxqt-config-appearance
+```
+
 # Qt #
 For theming Qt you need to create Qt widget themes. So far the following are available:
 * Breeze
