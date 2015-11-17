@@ -10,7 +10,7 @@ Some discussions about themes can be followed [here](https://github.com/lxde/lxq
 
 
 
-If anybody is interested in how the environement would look without a custom theme (if \<prefix\> is /usr):
+If anybody is interested in how the environment would look without a custom theme (if \<prefix\> is /usr):
 
 ```
     mkdir /usr/share/lxqt/themes/notheme
