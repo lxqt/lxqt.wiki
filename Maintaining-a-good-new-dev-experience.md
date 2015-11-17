@@ -45,7 +45,7 @@ This is all mostly on me ([**@jleclanche**](https://github.com/jleclanche/)) so 
 
 *Writing a Beginner's Guide*:
 
-This is self-explanatory. LXQt has a lot of components, we should have clear entry points for contribution to each of them. Communication channels should be repeated there. Ask new devs for feedback on pain points to figure out what to improve. [CONTRIBUTING.md](https://github.com/jleclanche/fireplace/blob/master/CONTRIBUTING.md) is a good starting point and should link to it.
+This is self-explanatory. LXQt has a lot of components, we should have clear entry points for contribution to each of them. Communication channels should be repeated there. Ask new devs for feedback on pain points to figure out what to improve. [CONTRIBUTING.md](https://github.com/lxde/lxqt/blob/master/CONTRIBUTING.md) is a good starting point and should link to it.
 
 
 Apart from the beginner's guide, these are rules which help *all* contributors including long-time ones. We should work on them starting immediately.
