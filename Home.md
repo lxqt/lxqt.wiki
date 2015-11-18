@@ -12,7 +12,7 @@ For more information visit [our website](http://lxqt.org).
 * Mageia: a meta-package to install LXQt on Mageia's latest release can be found on [http://mageia.madb.org/package/show/application/0/name/task-lxqt](http://mageia.madb.org/package/show/application/0/name/task-lxqt)
 * Slackware: SlackBuilds for git snapshots are available on Ponce's `slackbuilds.org` fork for -current. (https://github.com/Ponce/slackbuilds)
 `AlienBob`'s repository  (http://taper.alienbase.nl/mirrors/people/alien/slackbuilds/lxqt/) also offers 14.1 and -current binary packages for the latest stable 0.7.0 release and an unified SlackBuild for building all components from source.
-* openSUSE: Git snapshots are available in `devel:cloverleaf:lxqt`. Stable versions are available in `X11:lxde` and Factory.
+* openSUSE: Git snapshots are available in `X11:LXQt:git`. Stable versions are available in `X11:LXQt` and are contained in openSUSE 13.2, openSUSE Leap 42.1 and Tumbleweed.
 * Ubuntu, Derivatives: Daily builds from Git are available in PPA ppa:lubuntu-dev/lubuntu-daily, homepage https://launchpad.net/~lubuntu-dev/+archive/lubuntu-daily. Install metapackage lubuntu-next-core.   
 Note: if you should have installed predecessor metapackage lxqt-metapackage and/or can't see menu items like logout covering the session as a whole you're probably missing package lxqt-leave, see [LXQt issue #653](https://github.com/lxde/lxqt/issues/653).
 
