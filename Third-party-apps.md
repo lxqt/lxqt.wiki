@@ -1,4 +1,4 @@
-## List of Apps designed for LXQt:
+# List of Apps designed for LXQt:
 
 ### lxqt-appswitcher
 Simple application switcher, by @zjes: https://github.com/zjes/lxqt-appswitcher
@@ -10,5 +10,5 @@ System-tray applet for connman, by Christian Surlykke: https://github.com/surlyk
 Application meant to provide kwallet like functionality for LXQt, by GitHub user mhogomchungu: https://github.com/mhogomchungu/lxqt_wallet
 
 
-## List of Qt Apps:
+# List of Qt Apps:
 A huge list of general Qt-based Programs is available in the Manjaro Wiki: https://wiki.manjaro.org/index.php?title=List_of_Qt_Applications
