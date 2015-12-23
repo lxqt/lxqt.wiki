@@ -31,3 +31,6 @@ You can install Qt widget themes using your package manager.
 
 # Theming the environment #
 For some infos about how to create a nice looking environment take a look at this [Manjaro Wiki entry](https://wiki.manjaro.org/index.php?title=LXQt_Theming)
+
+# Icons and Artwork #
+You can find the LXQt Logo done by Caig at [his repo](https://github.com/Caig/LXQt-graphics).
