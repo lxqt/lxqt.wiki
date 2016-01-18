@@ -12,3 +12,5 @@ Application meant to provide kwallet like functionality for LXQt, by GitHub user
 
 # List of Qt Apps:
 A huge list of general Qt-based programs is available in the Manjaro Wiki: https://wiki.manjaro.org/index.php?title=List_of_Qt_Applications
+
+[QDirStat](https://github.com/shundhammer/qdirstat), Qt-based directory statistics: KDirStat without any KDE.
