@@ -1,5 +1,5 @@
 # LXQt themes #
-LXQt themes are [qss stylesheets](http://doc.qt.io/qt-4.8/stylesheet.html). They are located in `/usr/share/lxqt/themes/`. User themes are currently not supported. So far the following themes are available:
+LXQt themes are [qss stylesheets](http://doc.qt.io/qt-4.8/stylesheet.html). They are either located in `/usr/share/lxqt/themes/` or `~/.local/share/lxqt/themes`. User themes are currently not supported. So far the following themes are available:
 * Ambiance
 * Dark
 * Frost
