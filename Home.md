@@ -4,8 +4,9 @@ For more information visit [our website](http://lxqt.org).
 
 ### Packaging
 
-* Arch Linux: The stable release is available in community repo, packages' names are the same as upstream, a group `lxqt` exists and pulls all relevant
-  ones. Latest VCS code is provided in AUR, packages' names are the same as upstream suffixed by '-git', meta-package `lxqt-desktop-git` pulls all of them.
+* Arch Linux: The stable release is available in community repo, packages' names are the same as upstream. A group `lxqt` exists and pulls all relevant
+  ones. The latest release of lxqt-admin is provided in the AUR as some of its dependencies are available in the latter only.   
+  Latest VCS code is provided in AUR, packages' names are the same as upstream suffixed by `-git`, meta-package `lxqt-desktop-git` pulls all of them.
 * Debian
   * Official repositories: LXQt is available in Debian's official repositories as of Debian 9 "stretch" which represents the testing distribution as of
     11/2015.   
