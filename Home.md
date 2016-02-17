@@ -7,25 +7,18 @@ For more information visit [our website](http://lxqt.org).
 * Arch Linux: The stable release is available in community repo, packages' names are the same as upstream. A group `lxqt` exists and pulls all relevant
   ones. The latest release of lxqt-admin is provided in the AUR as some of its dependencies are available in the latter only.   
   Latest VCS code is provided in AUR, packages' names are the same as upstream suffixed by `-git`, meta-package `lxqt-desktop-git` pulls all of them.
-* Debian
-  * Official repositories: LXQt is available in Debian's official repositories as of Debian 9 "stretch" which represents the testing distribution as of
-    11/2015.   
-    There are metapackages `lxqt-core` providing core features and `lxqt` providing LXQt as a whole plus some additional applications not provided by LXQt
-    itself.
-  * Inofficial Siduction repositories: These were the first repositories providing Debian packages. They are still maintained as of 11/2015 besides LXQt is
-    available in the official repos but may get modified and/or deleted in the not too distant future.   
-    Repository key fingerprint is 15CBD88045C45076. Entries in sources.list[.d] are `deb[-src] <server>/lxqt <distribution> main` where
-    * \<server\> is one of the URLs that can be deduced from http://forum.siduction.org/index.php?page=8 like `ftp://ftp.uni-stuttgart.de/siduction` or
-      `ftp://ftp.spline.de/pub/siduction`.
-    * \<distribution\> is either '\<codename stable distribution\>-backports' for Debian stable, right now `jessie-backports` or `unstable` which can be run
-      on Debian testing among other. `experimental` is another flavour that can be run on Debian experimental in theory but isn't maintained most of the
-      time due to its nature.
+* Debian: The stable release of LXQt is available in Debian's official repositories as of Debian 9 "stretch" which represents the testing distribution as
+  of 11/2015. There are metapackages `lxqt-core` providing core features and `lxqt` providing LXQt as a whole plus some additional applications not
+  provided by LXQt itself.   
+  Another repository providing VCS snapshots on a regular basis is work in progress.  
+  The Siduction repositories which could be used on Debian as well earlier have been abandoned in favour of the official Debian repositories.
 * Gentoo: LXQt stable is available in official portage tree (gentoo repository). To install, "emerge lxqt-meta". Also you can find ebuild files for git
   snapshots in qt overlay. If you need, do "layman -a qt" and emerge them.
 * Mageia: a meta-package to install LXQt on Mageia's latest release can be found on
   [http://mageia.madb.org/package/show/application/0/name/task-lxqt](http://mageia.madb.org/package/show/application/0/name/task-lxqt)
 * ROSA Linux: LXQt is available in ROSA Desktop Fresh as of R6. From a running instance LXQt can be installed by `task-lxqt`, ISO images providing LXQt are
   available, too. See http://wiki.rosalab.ru/en/index.php/LXQt.
+* Siduction: (see Debian)
 * Slackware: SlackBuilds for git snapshots are available on Ponce's `slackbuilds.org` fork for -current (https://github.com/Ponce/slackbuilds). `AlienBob`'s
   repository  (http://taper.alienbase.nl/mirrors/people/alien/slackbuilds/lxqt/) also offers 14.1 and -current binary packages for the latest stable 0.7.0
   release and an unified SlackBuild for building all components from source.
