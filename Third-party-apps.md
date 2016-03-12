@@ -1,6 +1,6 @@
 # List of Apps designed for LXQt:
 
-* **lxqt-appswitcher:** Simple application switcher, by @zjes: 
+* **lxqt-appswitcher:** \nSimple application switcher, by @zjes: 
 https://github.com/zjes/lxqt-appswitcher
 
 * **lxqt-connman-applet:** System-tray applet for connman, by Christian Surlykke: 
