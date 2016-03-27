@@ -76,6 +76,7 @@ $ sudo make install
 ## liblxqt
 
 Common base library for most lxqt components.
+
 Additional dependencies: libqtxdg, KWindowSystem
 
 ```
@@ -88,6 +89,7 @@ $ sudo make install
 ## lxqt-globalkeys
 
 Daemon and library for global keyboard shortcuts registration.
+
 Additional dependencies: liblxqt, KWindowSystem
 
 ```
@@ -100,6 +102,7 @@ $ sudo make install
 ## lxqt-notificationd
 
 Notification daemon and library.
+
 Additional dependencies: liblxqt, KWindowSystem, Xlib
 
 ```
@@ -178,6 +181,7 @@ $ sudo ldconfig
 ## lxqt-panel
 
 Desktop panel
+
 Additional dependencies: libqtxdg, liblxqt, KWindowSystem, KGuiAddons, libkf5solid, lxqt-globalkeys, libsysstat, libdbusmenu-qt5
 * Optional dependencies: libstatgrab (CPU Load Plugin and Network Monitor Plugin), libicu (Weather Plugin), alsa or pulseaudio (Volume Plugin), lm-sensors (Sensors Plugin), menu-cache, Xlib, xcb-util, xcb-damage (Xlib and xcb-* are for the xembed system tray)
 
@@ -208,6 +212,7 @@ Notice: PCManFM-Qt package also install a companion library, libfm-qt, which is 
 ## lxqt-session
 
 Session manager
+
 Additional dependencies: KWindowSystem, liblxqt, Xlib, libudev
 
 ```
@@ -220,6 +225,7 @@ $ sudo make install
 ## lxqt-runner
 
 Applications launcher
+
 Additional dependencies: liblxqt, KWindowSystem, lxqt-globalkeys, menu-cache
 
 ```
@@ -232,6 +238,7 @@ $ sudo make install
 ## lxqt-qtplugin
 
 LXQt platform integration plugin for Qt5 (let all Qt programs apply LxQt settings)
+
 Additional dependencies: liblxqt
 
 ```
@@ -244,6 +251,7 @@ $ sudo make install
 ## lxqt-policykit
 
 Policykit authentication agent
+
 Additional dependencies: liblxqt, libqtxdg, polkit-qt
 
 ```
@@ -256,6 +264,7 @@ $ sudo make install
 ## lxqt-powermanagement
 
 Daemon use for power management and auto-suspend
+
 Additional dependencies: xcb, x11-xcb, xcb-screensaver, xcb-dpms, libkf5solid, liblxqt
 
 ```
@@ -268,6 +277,7 @@ $ sudo make install
 ## lximage-qt
 
 Image viewer
+
 Additional dependencies: pcmanfm-qt >= 1.2 (will be used for thumbnail generation and others), pkg-config, libexif
 
 ```
@@ -280,6 +290,7 @@ $ sudo make install
 ## lxqt-config
 
 System configuration (control center)
+
 Additional dependencies: KWindowSystem, Xlib, liblxqt, libqtxdg
 
 ```
@@ -292,6 +303,7 @@ $ sudo make install
 ## obconf-qt
 
 Openbox configuration GUI
+
 Additional dependencies: pkg-config, openbox development libs
 * If you want to use Qt5, export USE_QT5=ON before you calling cmake. Make sure you do it in a clean build directory.
 
@@ -304,7 +316,9 @@ $ sudo make install
 
 ## compton-conf
 Compton configuration GUI
+
 Additional dependencies: pkg-config, libconfig
+
 Runtime dependency: compton (running with dbus support turned on)
 
 ```
@@ -317,6 +331,7 @@ $ sudo make install
 ## lxqt-about
 
 About dialog for LXQt
+
 Additional dependencies: liblxqt
 
 ```
@@ -342,6 +357,7 @@ $ sudo make install
 ## lxmenu-data
 
 Data files for application menu
+
 Additional dependencies: automake >= 1.9
 
 ```
@@ -360,6 +376,7 @@ The following components were used in LXQt previously. They still work now, but 
 ## lxqt-config-randr
 
 Simple monitor configuration (replaced by lxqt-config-monitor).
+
 Additional dependencies: Xlib, Xrandr
 
 ```
@@ -372,6 +389,7 @@ $ sudo make install
 ## liblxqt-mount
 
 Library used to manage removable devices (replaced by Solid).
+
 Additional dependencies: liblxqt
 
 ```
@@ -384,6 +402,7 @@ $ sudo make install
 ## lxqt-openssh-askpass
 
 Tool used with openssh to prompt the user for password (deprecated).
+
 Additional dependencies: liblxqt
 
 ```
@@ -400,6 +419,7 @@ Now, lxinput-qt is merged to lxqt-config.
 ## lxqt-appswitcher
 
 Applications switcher
+
 Additional dependencies: liblxqt, lxqt-globalkeys, libX11
 
 ```
@@ -412,6 +432,7 @@ $ sudo make install
 ## lxqt-lightdm-greeter
 
 LXQt front-end for lightdm
+
 Additional dependencies: liblxqt
 
 ```
