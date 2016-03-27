@@ -293,6 +293,8 @@ System configuration (control center)
 
 Additional dependencies: KWindowSystem, Xlib, liblxqt, libqtxdg
 
+Runtime dependencies: lxqt-qtplugin (changing the icon theme)
+
 ```
 $ mkdir build && cd build
 $ cmake ..
