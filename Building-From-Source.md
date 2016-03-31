@@ -180,6 +180,19 @@ $ sudo ldconfig
 * gvfs (optional, trash can, remote filesystem mounting, and volume management requires gvfs)
 * lxmenu-data (optional, required for menu://application to work, if you have gnome-menus package or other application menu definition files installed, this is not needed).
 
+## libfm-qt
+
+The Qt version of libfm.
+
+Additional dependencies: libfm
+
+```
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
+```
+
 # Build major components
 
 ## lxqt-panel
@@ -200,7 +213,7 @@ $ sudo make install
 
 File manager and desktop manager
 
-Additional dependencies: libfm >= 1.2, menu-cache >= 0.4, pkg-config, xcb
+Additional dependencies: libfm-qt, libfm >= 1.2, menu-cache >= 0.4, pkg-config, xcb
 * If you install menu-cache or libfm in /usr/local, do this prior to running cmake: `export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig`
 
 ```
