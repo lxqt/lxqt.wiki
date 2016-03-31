@@ -4,8 +4,17 @@ Building LXQt is easy. This will show you how. Building LXQt from git is the bes
 
 All LXQt components (except for libqtxdg) depend on Qt5 and no longer support Qt4. libqtxdg still supports Qt4, but by default links to Qt5. CMake >= 2.8.11 is required.
 
-# Preparations 
-## Get Qt5
+# Preparations
+## Get Qt5 and other dependencies
+To install LXQt from source, you need cmake and Qt5. For the individual components, there are listed further dependencies.
+
+At the bottom of this page, we have listed the packages that you need to install for several distributions. Have a look there.
+
+## Get the source code
+
+```
+$ git clone --recursive https://github.com/lxde/lxqt
+$ cd lxqt## Get Qt5
 If your GNU/Linux distribution offers Qt5-packages, it could nevertheless be necessary to use the official Qt5 installer from the Qt-website. Some LXQt packages use private header files which are shipped with the official installer but some distributions do not include them, for example ubuntu doesn't but openSUSE does.
 
 *Note*: On openSUSE those packages are named like this: `libQt5Core-private-headers-devel libQt5Core-private-headers-devel` so it's **libQt5** system **private-headers-devel** .
@@ -17,11 +26,6 @@ To install Qt5, get the installer package from http://www.qt.io/download-open-so
 export PATH=[path-to-Qt-bin]:$PATH
 ```
 
-## Get the source code
-
-```
-$ git clone --recursive https://github.com/lxde/lxqt
-$ cd lxqt
 ```
 
 ## The `build_all.sh` script
@@ -448,35 +452,9 @@ $ sudo make install
 
 After restarting lightdm the greeter should show up.
 
-# List of external dependencies
+# Intalling the dependencies
 
-For the build process of the LXQt components, you need a few external dependencies installed on your machine. In general, Google is your friend. Installed packages are checked by `cmake` itself or via `pkg-config`. For the cmake search, you can feed google with `PackagenameConfig.cmake`. For `pkg-config`, you could use `packagename.pc`. (This method worked very well on Ubuntu.)
-
-If I have not missed any of the external dependencies, here is the list of the package names for Ubuntu (maybe the packages have similar names for different distributions):
-
-* alsa -> libasound2-dev
-* automake -> automake
-* gtk-doc -> gtk-doc-tools
-* KF5GuiAddons -> libkf5guiaddons-dev
-* KWindowSystem -> libkf5windowsystem-dev
-* libconfig -> libconfig-dev
-* libdbusmenu-qt5 -> libdbusmenu-qt5-dev
-* libexif -> libexif-dev
-* libkf5solid -> libkf5solid-dev
-* libstatgrab -> libstatgrab-dev
-* libudev -> libudev-dev
-* lm-sensors -> libsensors4-dev
-* openbox development libs -> openbox-dev
-* Polkit-Qt -> libpolkit-qt5-1-dev && libpolkit-agent-1-dev
-* pulseaudio -> libpulse-dev
-* valac -> valac
-* xcb -> ?
-* xcb-damage -> libxcb-damage0-dev
-* xcb-dpms -> libxcb-dpms0-dev
-* xcb-screensaver -> libxcb-screensaver0-dev
-* xcb-util -> libxcb-util0-dev
-
-# Debian
+## Debian
 For any Debian version, first enable the experimental repos by adding them to /etc/apt/source.list. Then, copy paste this in terminal :
 
 ```
@@ -489,16 +467,30 @@ You can also get the latest qt5 (list to complete):
 sudo apt-get -t experimental install qt5-default qt5-qmake
 ```
 
-# openSUSE
+## Ubuntu
+On Ubuntu, you can install everything you need from your package manager:
+
+```
+sudo apt-get install git cmake automake gtk-doc-tools valac # Build tools
+sudo apt-get install qtbase5-dev qtbase5-private-dev libqt5x11extras5-dev qttools5-dev qttools5-dev-tools qtscript5-dev libpolkit-qt5-1-dev libqt5svg5-dev # Qt5
+sudo apt-get install openbox openbox-dev # Openbox and Openbox development library. If you use another window manager, you do not need these.
+sudo apt-get install libconfig-dev # For compton-conf. If you do not want to use compton, you probably don't want to install compton-conf, then you can omit this one.
+sudo apt-get install libkf5windowsystem-dev libglib2.0-dev libstatgrab-dev libxkbcommon-x11-dev libkf5solid-dev libdbusmenu-qt5-dev libsensors4-dev libxcb-util0-dev libxcb-damage0-dev libxcomposite-dev libxrender-dev libasound2-dev libpulse-dev libpolkit-agent-1-dev libxcb-screensaver0-dev libxcb-dpms0-dev libexif-dev libkf5screen-dev libxcursor-dev # Libraries for the other components of LXQt
+```
+
+## openSUSE
 On openSUSE you have to install the following development packages:
 
 ```
 zypper in libqt5widgets-devel libQt5DBus-devel libQt5xml-devel libQt5concurrent-devel libqt5-qtx11extras-devel libqt5-linguist-devel liblxqt-devel libqt5-qtbase-private-headers-devel
 ```
 
-# Funtoo / Gentoo
+## Funtoo / Gentoo
 On *ntoo you have to emerge:
 
 ```
 emerge -a kwindowsystem kguiaddons liboobs polkit-qt qtsvg qtscript qtprintsupport libconfig
 ```
+
+## General Hint
+For each component of LXQt, you need a few external dependencies / libraries installed on your machine. Installed packages are checked by `cmake` itself or via `pkg-config`. `Cmake` finds packages by looking for a file called `PackagenameConfig.cmake`, `pkg-config` finds packages via a file called `packagename.pc`. If you are using another distribution and do not know which packages to install, you can search for these filenames.
