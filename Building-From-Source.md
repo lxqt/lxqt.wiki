@@ -14,8 +14,11 @@ At the bottom of this page, we have listed the packages that you need to install
 
 ```
 $ git clone --recursive https://github.com/lxde/lxqt
-$ cd lxqt## Get Qt5
-If your GNU/Linux distribution offers Qt5-packages, it could nevertheless be necessary to use the official Qt5 installer from the Qt-website. Some LXQt packages use private header files which are shipped with the official installer but some distributions do not include them, for example ubuntu doesn't but openSUSE does.
+$ cd lxqt
+```
+
+## Get Qt5
+If your GNU/Linux distribution offers Qt5-packages, it could nevertheless be necessary to use the official Qt5 installer from the Qt-website. Some LXQt packages use private header files which are shipped with the official installer but some distributions do not include them, for example Ubuntu doesn't but openSUSE does.
 
 *Note*: On openSUSE those packages are named like this: `libQt5Core-private-headers-devel libQt5Core-private-headers-devel` so it's **libQt5** system **private-headers-devel** .
 
@@ -24,8 +27,6 @@ To install Qt5, get the installer package from http://www.qt.io/download-open-so
 
 ```
 export PATH=[path-to-Qt-bin]:$PATH
-```
-
 ```
 
 ## The `build_all.sh` script
@@ -79,7 +80,7 @@ $ sudo make install
 
 ## liblxqt
 
-Common base library for most lxqt components.
+Common base library for most LXQt components.
 
 Additional dependencies: libqtxdg, KWindowSystem
 
@@ -254,7 +255,7 @@ $ sudo make install
 
 ## lxqt-qtplugin
 
-LXQt platform integration plugin for Qt5 (let all Qt programs apply LxQt settings)
+LXQt platform integration plugin for Qt5 (let all Qt programs apply LXQt settings)
 
 Additional dependencies: liblxqt
 
@@ -465,7 +466,7 @@ $ sudo make install
 
 After restarting lightdm the greeter should show up.
 
-# Intalling the dependencies
+# Installing the dependencies
 
 ## Debian
 For any Debian version, first enable the experimental repos by adding them to /etc/apt/source.list. Then, copy paste this in terminal :
