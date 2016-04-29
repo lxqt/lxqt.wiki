@@ -43,7 +43,7 @@ git reset --hard <hash>
 git push --force
 ```
 
-Where *<hash>* is the last good commit.
+Where *\<hash\>* is the last good commit.
 Forced pushes can be dangerous when you are working in a team. **Only** do this immediately after your commit, so chances are small someone already made another commit on top of your wrong one. You can break the tree if you don't take care. Don't do this.
 
 ## Clean commits
