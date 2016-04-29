@@ -24,7 +24,7 @@ This page depicts the general approach and the distinction between language and 
     where "xx" is a code corresponding to the language like en, ar, fa or ru. This isn't mandatory but using a branch other than the default master branch
     makes a lot of sense.
 1.  Translate TS file(s): All translations are summarized in a directory `translations`, naming of files is covered in section
-    [Language vs. country specific translations](https://github.com/pmattern/lxqt/wiki/Translation#language-vs-country-specific-translations).
+    [Language vs. country specific translations](#language-vs-country-specific-translations).
   * Look for this directory and check whether the TS file of the translation in question, say `pcmanfm-qt_de.ts`, already exists. If the file doesn't exist
     yet, copy the template TS file, here `pcmanfm-qt.ts`, as needed.
   * Edit the TS file. While this can be done manually in any arbitrary text editor the use of [Qt Linguist](http://doc.qt.io/qt-5/linguist-translators.html)
