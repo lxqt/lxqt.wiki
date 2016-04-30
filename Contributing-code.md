@@ -34,7 +34,7 @@ If you regularly contribute good code and are interested in joining the develope
 
 ### New commiter
 Once you got commit access don't run loose.
-Take care to no break something. In case of small changes you can just push them, but if you are not totally sure then rather file a PR and get at least one "GTM" from another developer. For big changes maybe even wait for three *GTMs*.
+Take care to not break something. In case of small changes you can just push them, but if you are not totally sure then rather file a PR and get at least one "GTM" from another developer. For big changes maybe even wait for three *GTMs*.
 
 Nobody is perfect, so in case you made a wrong commit which you would like to revert, do a:
 
