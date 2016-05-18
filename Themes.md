@@ -10,13 +10,14 @@ Some discussions about themes can be followed [here](https://github.com/lxde/lxq
 
 
 
-If anybody is interested in how the environment would look without a custom theme (if \<prefix\> is /usr):
+If anybody is interested in how the environment would look without a custom theme, create the following files (if \<prefix\> is /usr):
 
 ```
     mkdir /usr/share/lxqt/themes/notheme
     touch /usr/share/lxqt/themes/notheme/lxqt-panel.qss
-    choose the Notheme in lxqt-config-appearance
 ```
+
+Then choose the Notheme in `lxqt-config-appearance`.
 
 # Qt #
 For theming Qt you need to create Qt widget themes. So far the following are available:
