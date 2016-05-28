@@ -496,7 +496,7 @@ sudo apt-get install libkf5windowsystem-dev libglib2.0-dev libstatgrab-dev libxk
 On openSUSE you have to install the following development packages:
 
 ```
-zypper in libqt5widgets-devel libQt5DBus-devel libQt5xml-devel libQt5concurrent-devel libqt5-qtx11extras-devel libqt5-linguist-devel liblxqt-devel libqt5-qtbase-private-headers-devel
+zypper in libQt5Widgets-devel libQt5DBus-devel libQt5Xml-devel libQt5Concurrent-devel libqt5-qtx11extras-devel libqt5-linguist-devel liblxqt-devel libqt5-qtbase-private-headers-devel
 ```
 
 ## Funtoo / Gentoo
