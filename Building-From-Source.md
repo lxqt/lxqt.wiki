@@ -94,6 +94,9 @@ On *ntoo you have to emerge:
 emerge -a kwindowsystem kguiaddons liboobs polkit-qt qtsvg qtscript qtprintsupport libconfig
 ```
 
+## General Hint
+For each component of LXQt, you need a few external dependencies / libraries installed on your machine. Installed packages are checked by `cmake` itself or via `pkg-config`. `Cmake` finds packages by looking for a file called `PackagenameConfig.cmake`, `pkg-config` finds packages via a file called `packagename.pc`. If you are using another distribution and do not know which packages to install, you can search for these filenames.
+
 # Building the base libraries
 
 ## libqtxdg
@@ -505,6 +508,3 @@ $ sudo make install
 * Configure: Open /etc/lightdm/lightdm.conf in an editor (with root privileges - eg. sudo vim /etc/lightdm/lightdm.conf) and make the 'greeter-session' line in the SeatDefaults section look like: `greeter-session=lxqt-lightdm-greeter`
 
 After restarting lightdm the greeter should show up.
-
-## General Hint
-For each component of LXQt, you need a few external dependencies / libraries installed on your machine. Installed packages are checked by `cmake` itself or via `pkg-config`. `Cmake` finds packages by looking for a file called `PackagenameConfig.cmake`, `pkg-config` finds packages via a file called `packagename.pc`. If you are using another distribution and do not know which packages to install, you can search for these filenames.
