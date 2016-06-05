@@ -7,4 +7,4 @@ The following features are still X11-only in our codebase:
 * Set cursor theme (lxqt-config-input)
 * Global shortcuts (lxqt-globalkeys)
 * Take screenshots (lximage-qt)
-* Idleness watcher (lxqt-powermanagement)
+* Idleness watcher (lxqt-powermanagement) lxde/lxqt-powermanagement#33
