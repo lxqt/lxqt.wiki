@@ -10,6 +10,6 @@
 
 
 # List of Qt Apps:
-* A huge list of general Qt-based programs is available in the [Manjaro Wiki](https://wiki.manjaro.org/index.php?title=List_of_Qt_Applications)
+* A huge list of general Qt-based programs is available in the new [Manjaro Wiki](https://forum.manjaro.org/t/list-of-qt-applications/3237)
 
 * [QDirStat](https://github.com/shundhammer/qdirstat), Qt-based directory statistics: KDirStat without any KDE.
