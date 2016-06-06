@@ -2,7 +2,7 @@ This guide is for people who rather want to build LXQt from source instead of us
 
 Building LXQt is easy. This will show you how. Building LXQt from git is the best way to help the developers, testing the latest versions and patches and eventually contribution with code as well.
 
-All LXQt components (except for libqtxdg) depend on Qt5 and no longer support Qt4. libqtxdg still supports Qt4, but by default links to Qt5. CMake >= 2.8.11 is required.
+All LXQt components (except for libqtxdg) depend on Qt5 and no longer support Qt4. libqtxdg still supports Qt4, but by default links to Qt5. CMake >= 3.0.2 is required.
 
 # Preparations
 ## Get Qt5 and other dependencies
