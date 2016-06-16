@@ -1,6 +1,10 @@
 # Roadmap 0.11
 Some of these carried over from 0.10.
 
+* Dependencies
+ * Qt 5.4 required
+ * CMake 3.0.2 required
+ * C++11 support required
 * General
  * Improving dev documentation
   * Getting started in contributing
