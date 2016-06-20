@@ -6,7 +6,6 @@ Release notes:
     * Many performance improvements
 * pcmanfm-qt
     * addressbar autocompletion
-    * "filter bar" for the current visible files and folders
     * it is possible to hide menu bar
     * better default layout in "detailed view"
 * lxqt-runner
