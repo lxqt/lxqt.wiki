@@ -100,7 +100,7 @@
 | libfm-qt | https://github.com/lxde/libfm-qt/releases |
 | libsysstat | https://github.com/lxde/libsysstat/releases |
 
-# Depracated components
+# Deprecated components
 
 | Component | Releases page |
 | --------- | ------------- |
