@@ -5,9 +5,9 @@ Release notes:
     * New "System theme" which follows your Qt style
     * Many performance improvements
 * pcmanfm-qt
-    * addressbar autocompletion
-    * it is possible to hide menu bar
-    * better default layout in "detailed view"
+    * Addressbar autocompletion
+    * It is possible to hide menu bar
+    * Better default layout in "detailed view"
 * lxqt-runner
     * Browse history with up and down keys 
 * ...
