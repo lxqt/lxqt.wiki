@@ -17,7 +17,9 @@ Release notes:
     * Better default layout in "detailed view"
 
 * lxqt-runner
-    * Browse history with up and down keys 
+    * Browse history with up and down keys; history items sorted by relevance
+    * Option to show history items first
+
 
 * lxqt-session
     * Configuration for default user directories
