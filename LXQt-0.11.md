@@ -24,4 +24,6 @@ Release notes:
 * lxqt-session
     * Configuration for default user directories
 
-*...
+* Translations have moved to a [separate repository](https://github.com/lxde/translations)
+
+*....
