@@ -1,7 +1,7 @@
 Release notes:
 
 * lxqt-admin
-    * No dependency on liboobs anymore [https://github.com/lxde/lxqt-admin/pull/34#event-702974703](PR)
+    * No dependency on liboobs anymore [PR](https://github.com/lxde/lxqt-admin/pull/34#event-702974703)
 * lxqt-panel
     * Search for apps and categories in the panel menu
     * New "System theme" which follows your Qt style
