@@ -23,8 +23,7 @@ Release notes:
 
 
 * lxqt-session
-    * Configuration for default user directories
-    * Added separate configuration lxqt-rc.xml for openbox 
+      * Added separate configuration lxqt-rc.xml for openbox 
 
 * Translations have moved to a [separate repository](https://github.com/lxde/translations)
 
