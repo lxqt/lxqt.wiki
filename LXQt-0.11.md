@@ -15,6 +15,7 @@ Release notes:
     * Addressbar autocompletion
     * Possibility to hide menu bar
     * Better default layout in "detailed view"
+    * Possibility to configure icon grid distances
 
 * lxqt-runner
     * Browse history with up and down keys; history items sorted by relevance
