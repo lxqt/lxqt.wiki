@@ -20,6 +20,7 @@ Release notes:
 * lxqt-runner
     * Browse history with up and down keys; history items sorted by relevance
     * Option to show history items first
+    * It now uses libmuparser instead of QtScript [PR](https://github.com/lxde/lxqt-runner/pull/45) _not merged yet_
 
 
 * lxqt-session
