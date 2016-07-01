@@ -3,7 +3,7 @@ Release notes:
 * lxqt-admin
     * No dependency on liboobs anymore [PR](https://github.com/lxde/lxqt-admin/pull/34#event-702974703)
 * lxqt-common
-    * Add xmessage as runtime dependency (for startlxqt) [PR](https://github.com/lxde/lxqt-common/pull/56#issuecomment-229433552) _not merged yet_
+    * Add xmessage as runtime dependency (for startlxqt) [PR](https://github.com/lxde/lxqt-common/pull/56#issuecomment-229433552)
 * lxqt-panel
     * Search for apps and categories in the panel menu
     * Custom icon for menu widget
