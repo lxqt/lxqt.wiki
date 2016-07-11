@@ -210,9 +210,9 @@ $ sudo ldconfig
 
 ### Notices
 
-* You may have to use --sysconfdir=/etc for some systems (such as Linux), otherwise config files will be install to /usr/local/etc by GNU automake.
+* You may have to use --sysconfdir=/etc for some systems (such as Linux), otherwise config files will be installed to /usr/local/etc by GNU automake.
 * The flag --without-gtk is also required here since we don't need to build libfm-gtk library.
-* If you install menu-cache in /usr/local, do this prior to running configure `export PKG_CONFIG_PATH#/usr/local/lib/pkgconfig`.
+* If you install menu-cache in /usr/local, do this prior to running configure `export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig`.
 
 ### Special configure flags
 
