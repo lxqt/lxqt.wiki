@@ -10,8 +10,10 @@ Release notes:
     * New "System theme" which follows your Qt style
     * Many performance improvements
     * Improved "Add new panel" dialog
-    * Added option for blocking panel
+    * Add option for locking panel
     * Autohide with animation
+    * Proper layout for right-to-left locales
+    * Show application's icon based on WM\_CLASS hint in taskbar (configurable)
     
 * pcmanfm-qt
     * Addressbar autocompletion
@@ -21,9 +23,9 @@ Release notes:
 
 * lxqt-runner
     * Browse history with up and down keys; history items sorted by relevance
+    * Sort matching items by relevance
     * Option to show history items first
     * It now uses libmuparser instead of QtScript [PR](https://github.com/lxde/lxqt-runner/pull/45) _not merged yet_
-
 
 * lxqt-session
       * Added separate configuration lxqt-rc.xml for openbox 
