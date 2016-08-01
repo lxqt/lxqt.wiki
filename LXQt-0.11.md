@@ -1,5 +1,6 @@
 Release notes:
-
+*libqtxdg
+    * Has Qt5Svg as explicit dependency no [PR](https://github.com/lxde/libqtxdg/pull/100)
 * lxqt-admin
     * No dependency on liboobs anymore [PR](https://github.com/lxde/lxqt-admin/pull/34#event-702974703)
 * lxqt-common
