@@ -38,6 +38,9 @@ Release notes:
       * Added separate configuration lxqt-rc.xml for openbox 
       * Option for screen locking before suspend/hibernate
 
+* lxqt-qtplugin
+      * Needs Qt5XdgIconLoader [commit](https://github.com/lxde/lxqt-qtplugin/commit/78735d5c38d2a1db221e1b3a71ec6c69ccf544e9)
+
 * Translations have moved to a [separate repository](https://github.com/lxde/translations)
 
 *....
