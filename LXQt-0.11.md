@@ -41,6 +41,13 @@ Release notes:
 * lxqt-qtplugin
       * Needs Qt5XdgIconLoader [commit](https://github.com/lxde/lxqt-qtplugin/commit/78735d5c38d2a1db221e1b3a71ec6c69ccf544e9)
 
+* lxqt-runner
+      * support for system/notheme by filling background [commit](https://github.com/lxde/lxqt-runner/commit/a321db560e23bb1f54dc8b3e7be622193899a688)
+      * use default icons for down and close [commit](https://github.com/lxde/lxqt-runner/commit/d9df07aaf52d121478f1577fd09034074308731c)
+      * have one instance [commit](https://github.com/lxde/lxqt-runner/commit/b4982585c68ed85b1b9f82d85456952c11123c07)
+      * sort history by relevance [commit](https://github.com/lxde/lxqt-runner/commit/95c1024ea3c3688666b9971e5054cd02edd7f887)
+      * fix hiding of runner when it looses focus [commit](https://github.com/lxde/lxqt-runner/commit/95f335b21db44c61ecbd17d900c0b69a432133b3)
+
 * Translations have moved to a [separate repository](https://github.com/lxde/translations)
 
 *....
