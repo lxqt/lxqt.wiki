@@ -36,6 +36,7 @@ Release notes:
 
 * lxqt-session
       * Added separate configuration lxqt-rc.xml for openbox 
+      * Option for screen locking before suspend/hibernate
 
 * Translations have moved to a [separate repository](https://github.com/lxde/translations)
 
