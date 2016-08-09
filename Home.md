@@ -23,7 +23,7 @@ For more information visit [our website](http://lxqt.org).
   repository  (http://taper.alienbase.nl/mirrors/people/alien/slackbuilds/lxqt/) also offers 14.1 and -current binary packages for the latest stable 0.7.0
   release and an unified SlackBuild for building all components from source.
 * openSUSE: Git snapshots are available in `X11:LXQt:git`. Stable versions are available in `X11:LXQt` and are contained in openSUSE 13.2, openSUSE Leap
-  42.1 and Tumbleweed. Thus LXQt can easily be installed by installing the LXQt pattern: `zypper in -t pattern lxqt`, or via clicking on the pattern in YaST Sofware or by installing every component individually.
+  42.1 and Tumbleweed. Thus LXQt can easily be installed by installing the LXQt pattern: `zypper in -t pattern lxqt`, or via clicking on the pattern in YaST Sofware or by installing every component individually. More information can be found in the [openSUSE Wiki](https://en.opensuse.org/LXQT).
 * Ubuntu, Derivatives
   * official repositories: LXQt is expected to be available in the official repositories in xenial. As of 12/2015 a metapackage is still missing so you may
     want to search on http://packages.ubuntu.com or by suitable invocations of `apt-cache` on a running instance.
