@@ -2,7 +2,7 @@ This guide is for people who rather want to build LXQt from source instead of us
 
 Building LXQt is easy. This will show you how. Building LXQt from git is the best way to help the developers, testing the latest versions and patches and eventually contribution with code as well.
 
-All LXQt components (except for libqtxdg) depend on Qt5 and no longer support Qt4. libqtxdg still supports Qt4, but by default links to Qt5. CMake >= 3.0.2 is required.
+All LXQt components depend on Qt5 and no longer support Qt4. CMake >= 3.0.2 is required.
 
 # Preparations
 ## Get Qt5 and other dependencies
@@ -335,6 +335,20 @@ $ make
 $ sudo make install
 ```
 
+## lxqt-openssh-askpass
+
+GUI to query passwords on behalf of SSH agents.   
+Note this tool will optionally be deprecated, see https://github.com/lxde/lxqt/issues/362.
+
+Additional dependencies: liblxqt
+
+```
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ sudo make install
+```
+
 ## lximage-qt
 
 Image viewer
@@ -462,35 +476,9 @@ $ make
 $ sudo make install
 ```
 
-## lxqt-openssh-askpass
-
-Tool used with openssh to prompt the user for password (deprecated).
-
-Additional dependencies: liblxqt
-
-```
-$ mkdir build && cd build
-$ cmake ..
-$ make
-$ sudo make install
-```
-
 ## lxinput-qt
 
 Now, lxinput-qt is merged to lxqt-config.
-
-## lxqt-appswitcher
-
-Applications switcher
-
-Additional dependencies: liblxqt, lxqt-globalkeys, libX11
-
-```
-$ mkdir build && cd build
-$ cmake ..
-$ make
-$ sudo make install
-```
 
 ## lxqt-lightdm-greeter
 
