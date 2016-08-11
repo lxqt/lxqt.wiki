@@ -12,7 +12,7 @@ For more information visit [our website](http://lxqt.org).
   provided by LXQt itself.   
   Another repository providing VCS snapshots on a regular basis is work in progress.  
   The Siduction repositories which could be used on Debian as well earlier have been abandoned in favour of the official Debian repositories.
-* Fedora: LXQt is included in the Fedora 24 repositories.  To install, "dnf groupinstall lxqt".  Once installed, select LXQt from the display manager and log in.
+* Fedora: LXQt is included in the Fedora 24 repositories.  To install, "dnf groupinstall lxqt".
 * Gentoo: LXQt stable is available in official portage tree (gentoo repository). To install, "emerge lxqt-meta". Also you can find ebuild files for git
   snapshots in qt overlay. If you need, do "layman -a qt" and emerge them.
 * Mageia: a meta-package to install LXQt on Mageia's latest release can be found on
