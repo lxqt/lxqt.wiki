@@ -4,7 +4,7 @@ As of May 2016 the LXQt project is in transition to an approach involving [Pootl
 
 For now potential translators have to take a not too convenient approach which involves dealing with local
 [VCS](https://en.wikipedia.org/wiki/Version_control) ([Git](https://git-scm.com/)) checkouts of two kinds of repositories which correspond with two file types that have to be edited.   
-The so-called [TS](http://doc.qt.io/qt-5/linguist-ts-file-format.html) files like `pcmanfm-qt_de.ts` belong to the [Qt Linguist](http://doc.qt.io/qt-5/qtlinguist-index.html) framework and cover the translations of the actual GUIs. They are summarized in a dedicated repository ["translations"](https://github.com/lxde/translations) (which will eventually be renamed, see https://github.com/lxde/translations/issues/10).   
+The so-called [TS](http://doc.qt.io/qt-5/linguist-ts-file-format.html) files like `pcmanfm-qt_de.ts` belong to the [Qt Linguist](http://doc.qt.io/qt-5/qtlinguist-index.html) framework and cover the translations of the actual GUIs. They are summarized in a dedicated repository [lxqt-l10n](https://github.com/lxde/lxqt-l10n).   
 Desktop entry files according to the [Desktop Entry Specification](http://www.freedesktop.org/wiki/Specifications/desktop-entry-spec/) like `pcmanfm-qt.desktop` are used to represent components in panel menus and the likes and are still comprised in particular components' repositories due to technical limitations.
 
 This page depicts the general approach and the distinction between language and country specific translations which represents an important aspect translators need to bear in mind.
@@ -15,22 +15,23 @@ You need to have a GitHub account. Git should be available via CLI at your local
 
 ### TS files
 1.  Prepare Git repositories
-  * [Fork](https://help.github.com/articles/fork-a-repo/) the  ["translations"](https://github.com/lxde/translations) repository into your GitHub account:
-    Log into GitHub and hit the corresponding button in the upper right of the repository's page.
-  * Prepare a local copy: [Clone](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) a local copy of repository "translations"   
-    `$ git clone https://github.com/lxde/translations.git`   
+  * [Fork](https://help.github.com/articles/fork-a-repo/) repository [lxqt-l10n](https://github.com/lxde/lxqt-l10n) into your GitHub account:   
+    Log into GitHub, open the repository's page and hit the corresponding button in the upper right.
+  * Prepare a local copy: [Clone](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) a local copy of repository lxqt-l10n   
+    `$ git clone https://github.com/lxde/lxqt-l10n.git`   
     Change into the directory created that way and complement the remote repositories with your own GitHub account   
-    `$ git remote add foobar https://github.com/foobar/translations.git`   
+    `$ git remote add foobar https://github.com/foobar/lxqt-l10n.git`   
     where foobar is your username on GitHub (note it has to be replaced two times). Update the local information   
     `$ git fetch --all --prune`   
     Create a branch to do the actual work like e. g.   
     `$ git checkout -b transl_comp_xx`   
-    where "comp" has to be replaced by the component in question and "xx" by the code corresponding to the language like en, ar, fa or ru. Using a branch
-    other than master isn't mandatory but makes a lot of sense.
-1.  Translate TS file(s): All translations are summarized in a sub-directory `translations` of the distinct components, naming of files is covered in section
+    where "comp" has to be replaced by the component in question like lxqt-panel or pcmanfm-qt and "xx" by the code corresponding to the language like en,
+    ar, fa or ru. Using a dedicated branch like this isn't mandatory but makes a lot of sense.
+1.  Translate TS file(s): The files are summarized in folders named like the corresponding component, e. g. `pcmanfm-qt`, some of these folders are
+    comprising sub-folders like the ones corresponding with the various plugins of `lxqt-panel`. The naming of files is covered in section
     [Language vs. country specific translations](#language-vs-country-specific-translations).
-  * Look for this directory and check whether the TS file of the translation in question, say `pcmanfm-qt_de.ts`, already exists. If the file doesn't exist
-    yet, copy the template TS file, here `pcmanfm-qt.ts`, as needed.
+  * Look for the directory in need and check whether the TS file of the translation in question, say `pcmanfm-qt_de.ts`, already exists. If the file
+    doesn't exist yet, copy the template TS file like `pcmanfm-qt.ts` as needed.
   * Edit the TS file. While this can be done manually in any arbitrary text editor the use of [Qt Linguist](http://doc.qt.io/qt-5/linguist-translators.html)
     which is provided by all major Linux distributions is strongly recommended. Among other this tool indicates mistakes regarding the syntax of
     translations and gives an overview which strings have already been translated and which haven't. Also, a mockup of the majority of GUI objects which
@@ -41,12 +42,13 @@ You need to have a GitHub account. Git should be available via CLI at your local
     This should output all files that were edited but no additional changes.
   * Make a commit   
     `$ git add . && git commit`   
-    The latter will bring up an editor to file a commit message. The first line should be a comprehensive summary of the work that was done. Separated by a
-    blank line an additional, more verbose comment may be added. Limiting all these lines to 68 digits makes the text more readable in GitHub's web
-    interface.   
+    The latter will bring up an editor to file a commit message. Its first line should be a comprehensive summary of the work that was done. Separated by a
+    blank line an optional, more verbose comment may be added. Limiting all these lines to 68 digits makes the text more readable in GitHub's web interface.
+    Please adhere roughly to [these recommendations](http://chris.beams.io/posts/git-commit/).   
     Instead of `git commit` you may run   
     `$ git commit -m <summary>`   
-    (\< \> placeholder only) which allows for making the commit and filing a summary as stated above but no further comment without using an editor.
+    (\< \> placeholder only) which allows for making the commit and filing its summary as stated above in one step and without using an editor but doesn't
+    allow for adding a further comment.
   * Push the commit to your own repository   
     `$ git push --set-upstream foobar transl_comp_xx:transl_comp_xx`   
     You will need your GitHub credentials.
@@ -68,9 +70,11 @@ You need to have a GitHub account. Git should be available via CLI at your local
 
 ### Desktop entry files
 
-As mentioned above these are still comprised in distinct components' repositories like the one of [PCManFM-Qt](https://github.com/lxde/pcmanfm-qt). Translations are handled by snippets like `pcmanfm-qt_de.desktop` comprising nothing but the respective translation. In contrast to TS files the template normally
-isn't in directory `translations` as well but in its parent directory and suffixed by `.in`, see e. g.
-[pcmanfm-qt.desktop.in](https://github.com/lxde/pcmanfm-qt/tree/master/pcmanfm/). The most reasonable way to edit desktop entry files is just an arbitrary text editor.
+As mentioned above these are still comprised in distinct components' repositories like the one of [PCManFM-Qt](https://github.com/lxde/pcmanfm-qt) where
+they reside in a folder `translations`. Translations are handled by snippets like `pcmanfm-qt_de.desktop` comprising nothing but the respective translation.
+In contrast to TS files the template normally isn't in directory `translations` as well but in its parent directory and suffixed by `.in`, see e. g.
+[pcmanfm-qt.desktop.in](https://github.com/lxde/pcmanfm-qt/tree/master/pcmanfm/).   
+The most reasonable way to edit desktop entry files is just an arbitrary text editor.
 
 Considering these differences the proceeding is exactly the same as outlined for the TS files above.
 
