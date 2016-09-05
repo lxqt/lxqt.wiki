@@ -37,4 +37,5 @@ For some infos about how to create a nice looking environment take a look at thi
 You can find the LXQt Logo done by Caig in [his repo](https://github.com/Caig/LXQt-graphics).
 
 # Community created themes #
-* [lush](https://github.com/Val67/lush-lxqt-theme) by @Val67
+* [lush](https://github.com/Val67/lush-lxqt-theme) by @Val67 
+* [metal](https://github.com/stefonarch/metal-lxqt-theme) by @stefonarch
