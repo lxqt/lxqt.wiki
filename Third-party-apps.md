@@ -1,15 +1,58 @@
-# List of Apps designed for LXQt:
+Once you've got LXQt running you may want to look for additional software complementing the desktop environment, in particular if you're new to LXQt, Qt desktop environments or even Linux altogether. So here's an overview what you may want to have a look at.   
+More comprehensive lists can e. g. be found in the wikis of Linux distributions [Arch Linux](https://wiki.archlinux.org/index.php/List_of_applications) or [Manjaro](https://forum.manjaro.org/t/list-of-qt-applications/3237).
 
-* **lxqt-appswitcher:** Simple application switcher, by @zjes: https://github.com/zjes/lxqt-appswitcher
+## Display managers
 
-* **lxqt-connman-applet:** System-tray applet for connman, by Christian Surlykke: https://github.com/surlykke/lxqt-connman-applet
+The display manager recommended to be used with LXQt is [SDDM](https://github.com/sddm/sddm) but any other display manager like GDM or LightDM is working, too.
 
-* **lxqt_wallet:** Application meant to provide kwallet like functionality for LXQt, by GitHub user mhogomchungu: https://github.com/mhogomchungu/lxqt_wallet
+## Complementary tools geared towards LXQt
 
-* **lxqt-qt5ct:** LXQt Qt5ct Integration: https://github.com/Zatherz/lxqt-qt5ct
+A number of complementary tools exist providing features not included in the desktop environment itself (yet).   
 
+### UI
 
-# List of Qt Apps:
-* A huge list of general Qt-based programs is available in the new [Manjaro Wiki](https://forum.manjaro.org/t/list-of-qt-applications/3237)
+#### lxqt-appswitcher
 
-* [QDirStat](https://github.com/shundhammer/qdirstat), Qt-based directory statistics: KDirStat without any KDE.
+Alternate application (window) switcher meant to be more configurable and featureful than e. g. its counterpart provided by Openbox. https://github.com/zjes/lxqt-appswitcher
+
+#### lxqt-qt5ct
+
+Adjust Qt settings from LXQt sessions. https://gitlab.com/Zatherz/lxqt-qt5ct
+
+### Networking
+
+#### lxqt-connman-applet
+
+Panel plugin (widget) to control [ConnMan](https://01.org/connman). https://github.com/surlykke/lxqt-connman-applet
+
+#### nm-tray
+
+Panel plugin (widget) to control [NetworkManager](https://wiki.gnome.org/Projects/NetworkManager), unlike its preexisting counterparts written in Qt. https://github.com/palinek/nm-tray
+
+### Password storage
+
+#### lxqt_wallet
+
+Application meant to provide kwallet like functionality for LXQt. https://github.com/mhogomchungu/lxqt_wallet
+
+## QtDesktop
+
+The [QtDesktop](https://github.com/QtDesktop) project is an attempt to provide default applications needed in all desktop environments but written in Qt only.   
+
+#### qps
+
+A kind of GUI of binary `ps` and hence a tool to monitor running programs including a way to kill them should they freeze. https://github.com/QtDesktop/qps[screengrab]
+
+#### screengrab
+
+A powerful tool to take and upload screenshots. https://github.com/QtDesktop/screengrab
+
+## Miscellaneous
+
+#### Qlipper
+
+Clipboard management. https://github.com/pvanek/qlipper
+
+#### QDirStat
+
+Qt-based directory statistics. KDirStat without any KDE. https://github.com/shundhammer/qdirstat
