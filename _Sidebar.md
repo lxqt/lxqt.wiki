@@ -5,9 +5,11 @@
 [[Installation Introduction|Installation-Introduction]]   
 [[Binary packages|Binary-packages]]   
 [[Building from source|Building-from-source]]   
+[[Third party apps|Third-party-apps]]   
 
 # Configuration
 [[Configuration]]   
+[[Themes]]   
 
 # Development
 [[Contributing code|Contributing-code]]   
@@ -19,7 +21,5 @@
 [[Release Announcements|Release-Announcements]]   
 [[Roadmap]]   
 [[Tarballs]]   
-[[Themes]]   
-[[Third party apps|Third-party-apps]]   
 [[Thoughts on Pootle|Thoughts-on-Pootle]]   
 [[TODO for Wayland|TODO-for-Wayland]]   
