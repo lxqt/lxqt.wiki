@@ -18,8 +18,9 @@ LXQt uses Openbox as default window manager, but you are free to change that and
 The current window manager is stored in file `session.conf` as stated [above](Configuration#general) in section `[General]`
 ```
 [General]
-__userfile__=true
+[...]
 window_manager=xfwm4
+[...]
 ```
 
 It can be chosen in configuration dialogue [LXQt Session Settings](https://github.com/lxde/lxqt-session#lxqt-session-settings) of [lxqt-session](https://github.com/lxde/lxqt-session).

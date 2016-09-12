@@ -11,9 +11,10 @@ Should give some overview what LXQt is actually about.
 #### Installation
 Getting started with LXQt.   
 Both information about binary packages as provided by distributions as well as instructions how to compile from the sources are available.   
+In addition, there's information about third-party applications which may complement LXQt.   
 
 #### Configuration
-Brief introduction to concepts of the configuration. Rather rudimentary for now.   
+Brief introduction to concepts of the configuration.   
 
 #### Development
 Miscellaneous pages about development.   

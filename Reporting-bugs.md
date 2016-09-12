@@ -1,4 +1,4 @@
-All our issues are tracked on Github.   
+All our issues are tracked on GitHub.   
 
 Please kindly use the search to check whether the problem you're seeing has already been reported.   
 

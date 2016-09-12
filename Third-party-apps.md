@@ -41,7 +41,7 @@ The [QtDesktop](https://github.com/QtDesktop) project is an attempt to provide d
 
 #### qps
 
-A kind of GUI of binary `ps` and hence a tool to monitor running programs including a way to kill them should they freeze. https://github.com/QtDesktop/qps[screengrab]
+A kind of GUI of binary `ps` and hence a tool to monitor running programs including a way to kill them should they freeze. https://github.com/QtDesktop/qps
 
 #### screengrab
 
