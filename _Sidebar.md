@@ -1,5 +1,6 @@
 # Introduction
 [[History]]   
+[[Contact]]   
 
 # Installation
 [[Installation Introduction|Installation-Introduction]]   
