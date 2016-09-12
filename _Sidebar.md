@@ -12,8 +12,9 @@
 [[Themes]]   
 
 # Development
-[[Contributing code|Contributing-code]]   
+[[Reporting bugs|Reporting-bugs]]   
 [[Translation]]   
+[[Contributing code|Contributing-code]]   
 [[Admin tools|Admin-tools]]   
 [[KF5 usage in LXQt|KF5-usage-in-LXQt]]   
 [[LXQt 0.11|LXQt-0.11]]   

@@ -17,4 +17,4 @@ Brief introduction to concepts of the configuration. Rather rudimentary for now.
 
 #### Development
 Miscellaneous pages about development.   
-Hints for potential contributors, how to contribute to [[Translation]] as well as some pages collecting ideas about future development.   
+Bug reporting, hints for potential contributors, how to contribute to [[Translation]] as well as some pages collecting ideas about future development.   
