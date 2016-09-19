@@ -20,7 +20,7 @@ Release notes:
 * lxqt-config
     * Dependency on libxvb [commit](https://github.com/lxde/lxqt-config/commit/d268e8d4964a4676290a1d2a87826e5aa747ca72)
     * Dependency on libqtxdg [commit](https://github.com/lxde/lxqt-config/commit/304d5e55800c7a8d77585b739e6a36ec20b99102)
-    
+    * Option not ovveride wallpaper when changing theme
     
 * pcmanfm-qt
     * Addressbar autocompletion
