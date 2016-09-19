@@ -40,4 +40,4 @@ You can find the LXQt Logo done by Caig in [his repo](https://github.com/Caig/LX
 If you create a theme and put it on GitHub it is recommended to tag it so GitHub creates a release for it once you are finished. Like this users can see what changes you did in a later version and the chances of your theme being added to a distribution are higher.
 
 * [lush](https://github.com/Val67/lush-lxqt-theme) by @Val67 
-* [metal](https://github.com/stefonarch/metal-lxqt-theme) by @stefonarch
+* [LXQt-themes](https://github.com/stefonarch/lxqt-themes) by @stefonarch
