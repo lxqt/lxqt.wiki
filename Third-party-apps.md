@@ -1,5 +1,5 @@
 Once you've got LXQt running you may want to look for additional software complementing the desktop environment, in particular if you're new to LXQt, Qt desktop environments or even Linux altogether. So here's an overview what you may want to have a look at.   
-More comprehensive lists can e. g. be found in the wikis of Linux distributions [Arch Linux](https://wiki.archlinux.org/index.php/List_of_applications) or [Manjaro](https://wiki.manjaro.org/index.php?title=List_of_Qt_Applications).   
+More comprehensive lists of apps can e. g. be found in the wikis of Linux distributions [Arch Linux](https://wiki.archlinux.org/index.php/List_of_applications) or [Manjaro](https://wiki.manjaro.org/index.php?title=List_of_Qt_Applications).   
 
 ## Display managers
 
