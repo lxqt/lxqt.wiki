@@ -77,25 +77,25 @@ zypper install libqt5-qtbase-private-headers-devel libqt5-qtsvg-devel libqt5-qtt
 #### Arch Linux
 
 ```
-pacman --needed -S kguiaddons libkscreen kwindowsystem solid
+pacman --needed -S kguiaddons libkscreen kidletime kwindowsystem solid
 ```
 
 #### Debian, Derivates
 
 ```
-apt-get install libkf5guiaddons-dev libkf5screen-dev libkf5windowsystem-dev libkf5solid-dev
+apt-get install libkf5guiaddons-dev libkf5idletime-dev libkf5screen-dev libkf5windowsystem-dev libkf5solid-dev
 ```
 
 #### Fedora
 
 ```
-dnf install kf5-kguiaddons-devel libkscreen-qt5-devel kf5-kwindowsystem-devel kf5-solid-devel
+dnf install kf5-kguiaddons-devel libkscreen-qt5-devel kf5-kidletime-devel kf5-kwindowsystem-devel kf5-solid-devel
 ```
 
 #### openSUSE
 
 ```
-zypper install kguiaddons-devel libkscreen2-devel kwindowsystem-devel solid-devel
+zypper install kguiaddons-devel libkscreen2-devel kidletime-devel kwindowsystem-devel solid-devel
 ```
 
 ### Miscellaneous
