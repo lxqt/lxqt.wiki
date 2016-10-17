@@ -134,6 +134,8 @@ zypper install bash libstatgrab-devel alsa-devel libpulse-devel libsensors4-deve
 
 In order to meet all mutual dependencies the various components have to be compiled in a particular order which is summed up below.
 
+**0 Build tools**   
+[lxqt-build-tools](https://github.com/lxde/lxqt-build-tools)   
 **I Base libraries**   
 [libqtxdg](https://github.com/lxde/libqtxdg) [libsysstat](https://github.com/lxde/libsysstat)   
 **II liblxqt**   
@@ -151,7 +153,7 @@ QtDesktop project
 Qlipper   
 [qlipper](https://github.com/QtDesktop/qlipper)   
 
-These five groups have to be processed in this order, the order of the components within the respective groups doesn't matter.   
+These six groups have to be processed in this order, the order of the components within the particular groups doesn't matter.   
 The list lacks repository [lxqt-l10n](https://github.com/lxde/lxqt-l10n) which is summarzing the localization files of all components maintained by the LXQt project. By default all other components are pulling their translations from this repository at build time so there's no need to build the repository itself. If you do want to compile the repository itself it belongs to group III. For detailed instructions as well as pros and cons see the repository's `README.md`.   
 
 All components are compiled using CMake and GNU make.   
