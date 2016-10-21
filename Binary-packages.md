@@ -23,15 +23,18 @@ Siduction used to provide repositories which could be used on Debian as well ear
 
 #### official repositories
 
-LXQt is available in the official repositories as of Ubuntu 16.04 "Xenial Xerus". The metapackages are the same as in Debian.   
+LXQt is available in the official repositories as of Ubuntu 16.04 "Xenial Xerus". Note the current release 0.11 hasn't been included in Ubuntu so far and is expected to be available in 17.04. only.   
+The metapackages are the same as in Debian.   
 
 #### PPAs
 
-Aside from the official repos two PPAs exist
+Aside from the official repos two PPAs exist. Note that both are subject to serious dependency issues on a regular basis and have to be considered experimental. They definitely cannot be recommended for usage on production systems.   
+
+In detail the repositories are
 * ppa:lxqt/ppa: Latest stable release. Provided by team "LXQt team", see https://launchpad.net/~lxqt. Metapackages `lxqt` and `lxqt-core` similar to
   those from the official Debian repositories are available.
 * ppa:lubuntu-dev/lubuntu-daily: VCS snapshots updated on a regular basis. Provided by team "Lubuntu Developers Team", see
-  https://launchpad.net/~lubuntu-dev/+archive/lubuntu-daily. A metapackage `lxqt-metapackage` pulling all essential components is available.
+  https://launchpad.net/~lubuntu-dev. A metapackage `lxqt-metapackage` pulling all essential components is available.
 
 ## Fedora
 
