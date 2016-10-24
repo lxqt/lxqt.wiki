@@ -9,7 +9,10 @@
 [[Third party apps|Third-party-apps]]   
 
 # Configuration
-[[Configuration]]   
+[[General|ConfigGeneral]]   
+[[Launching LXQt sessions|ConfigLaunch]]   
+[[Window managers|ConfigWindowManagers]]   
+[[Miscellaneous|ConfigMiscellaneous]]   
 [[Themes]]   
 
 # Development

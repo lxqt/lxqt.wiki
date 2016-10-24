@@ -1,0 +1,18 @@
+## Launching LXQt sessions
+
+LXQt sessions are launched by a script `startlxqt` which belongs to [lxqt-common](https://github.com/lxde/lxqt-common), and handled by a binary ("session manager") `lxqt-session` which belongs to [lxqt-session](https://github.com/lxde/lxqt-session).   
+
+### Launching from virtual terminals
+
+In order to launch LXQt sessions from virtual terminals you have to write a line
+```
+exec startlxqt
+```
+in file `~/.xinitrc` (and make sure no other "exec" entry like this exists). The session can be launched by simply running `startx` in a virtual terminal's shell that way.   
+
+### Launching by display managers
+
+Display managers like [SDDM](https://github.com/sddm/sddm), the one recommended for LXQt, or LightDM are looking for available sessions in files `$XDG_DATA_DIRS/xsessions/*.desktop` where `$XDG_DATA_DIRS` is set to `/usr/share/` most of the times.   
+LXQt is providing a file `lxqt.desktop` so its session should normally be detected and made available by display managers automatically, restarting the latter may be needed upon installing LXQt.   
+
+Note if LXQt was installed in `/usr/local` file `lxqt.desktop` is stored in `/usr/local/share/xsessions` which is *not* considered by most display managers. So you'll either have to copy the file to `/usr/share/xsessions/` or create a symbolic link.   
