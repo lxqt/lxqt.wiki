@@ -19,6 +19,8 @@ Note if LXQt was installed in `/usr/local` file `lxqt.desktop` is stored in `/us
 
 ### Fixing crashes for apps using dbus-daemon (common when using lxqt-config-monitor)
 
+Important: This applies only to systems running systemd which have this problem.
+
 On some systems (like the default ArchLinux install), dbus-daemon is started as a systemd service before the xserver thus it has no $DISPLAY variable set in it's environment, leding to crashes. Systemd by default includes a script to fix this by fetching the variables in /etc/X11/xinit/xinitrc.d/50-systemd-user.sh. If you encounter this kind of crash add the following lines to your .xinitrc before `exec startlxqt`
 
 ```
