@@ -134,56 +134,33 @@ zypper install bash libstatgrab-devel alsa-devel libpulse-devel libsensors4-deve
 
 In order to meet all mutual dependencies the various components have to be compiled in a particular order which is summed up below.
 
-**0 QtXdg**
-* [libqtxdg](https://github.com/lxde/libqtxdg)
+**0 QtXdg**   
+[libqtxdg](https://github.com/lxde/libqtxdg)
 
 **I Build tools**   
-* [lxqt-build-tools](https://github.com/lxde/lxqt-build-tools)   
+[lxqt-build-tools](https://github.com/lxde/lxqt-build-tools)
 
 **II Base libraries**   
-* [libsysstat](https://github.com/lxde/libsysstat)   
+[libsysstat](https://github.com/lxde/libsysstat)
 
 **III LXQt core library**   
-* [liblxqt](https://github.com/lxde/liblxqt)   
+[liblxqt](https://github.com/lxde/liblxqt)
 
-**IV Components that depends on lxqt-build-tools)**   
-* [compton-conf](https://github.com/lxde/compton-conf)
-* [libfm-qt](https://github.com/lxde/libfm-qt) 
-* [lxqt-common](https://github.com/lxde/lxqt-common) 
-* [lxqt-l10n](https://github.com/lxde/lxqt-l10n) - if not build with the single components 
-* [lxqt-qtplugin](https://github.com/lxde/lxqt-qtplugin) 
-* [obconf-qt](https://github.com/lxde/obconf-qt) 
-* [pavucontrol-qt](https://github.com/lxde/pavucontrol-qt) 
-* [qtermwidget](https://github.com/lxde/qtermwidget)   
+**IV Components that depend on lxqt-build-tools)**   
+[compton-conf](https://github.com/lxde/compton-conf), [libfm-qt](https://github.com/lxde/libfm-qt), [lxqt-common](https://github.com/lxde/lxqt-common), [lxqt-l10n](https://github.com/lxde/lxqt-l10n) (if not build with the single components), [lxqt-qtplugin](https://github.com/lxde/lxqt-qtplugin), [obconf-qt](https://github.com/lxde/obconf-qt), [pavucontrol-qt](https://github.com/lxde/pavucontrol-qt), [qtermwidget](https://github.com/lxde/qtermwidget)
 
-**V Components that depends on (IV)**   
-* [lximage-qt](https://github.com/lxde/lximage-qt)   
-* [pcmanfm-qt](https://github.com/lxde/pcmanfm-qt)   
-* [qterminal](https://github.com/lxde/qterminal)
+**V Components that depend on (IV)**   
+[lximage-qt](https://github.com/lxde/lximage-qt), [pcmanfm-qt](https://github.com/lxde/pcmanfm-qt), [qterminal](https://github.com/lxde/qterminal)
 
-**VI Components that depends on liblxqt**   
-* [lxqt-about](https://github.com/lxde/lxqt-about) 
-* [lxqt-admin](https://github.com/lxde/lxqt-admin) 
-* [lxqt-config](https://github.com/lxde/lxqt-config) 
-* [lxqt-globalkeys](https://github.com/lxde/lxqt-globalkeys) 
-* [lxqt-notificationd](https://github.com/lxde/lxqt-notificationd) 
-* [lxqt-openssh-askpass](https://github.com/lxde/lxqt-openssh-askpass) 
-* [lxqt-policykit](https://github.com/lxde/lxqt-policykit) 
-* [lxqt-powermanagement](https://github.com/lxde/lxqt-powermanagement) 
-* [lxqt-session](https://github.com/lxde/lxqt-session) 
-* [lxqt-sudo](https://github.com/lxde/lxqt-sudo) 
+**VI Components that depend on liblxqt**   
+[lxqt-about](https://github.com/lxde/lxqt-about), [lxqt-admin](https://github.com/lxde/lxqt-admin), [lxqt-config](https://github.com/lxde/lxqt-config), [lxqt-globalkeys](https://github.com/lxde/lxqt-globalkeys), [lxqt-notificationd](https://github.com/lxde/lxqt-notificationd), [lxqt-openssh-askpass](https://github.com/lxde/lxqt-openssh-askpass), [lxqt-policykit](https://github.com/lxde/lxqt-policykit), [lxqt-powermanagement](https://github.com/lxde/lxqt-powermanagement), [lxqt-session](https://github.com/lxde/lxqt-session), [lxqt-sudo](https://github.com/lxde/lxqt-sudo)
 
-**VII LXQt components that depends on liblxqt and (VI)**   
-* [lxqt-panel](https://github.com/lxde/lxqt-panel) 
-* [lxqt-runner](https://github.com/lxde/lxqt-runner) 
+**VII LXQt components that depend on liblxqt and (VI)**   
+[lxqt-panel](https://github.com/lxde/lxqt-panel), [lxqt-runner](https://github.com/lxde/lxqt-runner)
 
 **Misc Recommendations**   
-***QtDesktop project***
-* [qps](https://github.com/QtDesktop/qps) 
-* [screengrab](https://github.com/QtDesktop/screengrab) (depends on QtXdg)
-
-***Qlipper***
-* [qlipper](https://github.com/QtDesktop/qlipper)   
+* QtDesktop project: [qps](https://github.com/QtDesktop/qps), [screengrab](https://github.com/QtDesktop/screengrab) (depends on QtXdg)
+* [Qlipper](https://github.com/pvanek/qlipper)
 
 These eight groups have to be processed in this order, the order of the components within the particular groups doesn't matter.   
 The list lacks repository [lxqt-l10n](https://github.com/lxde/lxqt-l10n) which is summarzing the localization files of all components maintained by the LXQt project. By default all other components are pulling their translations from this repository at build time so there's no need to build the repository itself. If you do want to compile the repository itself it belongs to group III. For detailed instructions as well as pros and cons see the repository's `README.md`.   
