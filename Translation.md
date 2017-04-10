@@ -14,59 +14,61 @@ This page depicts the general approach and the distinction between language and 
 You need to have a GitHub account. Git should be available via CLI at your local system. To get accustomed to Git the [Git book](https://git-scm.com/book/) can be recommended as an excellent source.
 
 ### TS files
-1.  Prepare Git repositories
-  * [Fork](https://help.github.com/articles/fork-a-repo/) repository [lxqt-l10n](https://github.com/lxde/lxqt-l10n) into your GitHub account:   
-    Log into GitHub, open the repository's page and hit the corresponding button in the upper right.
-  * Prepare a local copy: [Clone](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) a local copy of repository lxqt-l10n   
-    `$ git clone https://github.com/lxde/lxqt-l10n.git`   
-    Change into the directory created that way and complement the remote repositories with your own GitHub account   
-    `$ git remote add foobar https://github.com/foobar/lxqt-l10n.git`   
-    where foobar is your username on GitHub (note it has to be replaced two times). Update the local information   
-    `$ git fetch --all --prune`   
-    Create a branch to do the actual work like e. g.   
-    `$ git checkout -b transl_comp_xx`   
-    where "comp" has to be replaced by the component in question like lxqt-panel or pcmanfm-qt and "xx" by the code corresponding to the language like en,
-    ar, fa or ru. Using a dedicated branch like this isn't mandatory but makes a lot of sense.
-1.  Translate TS file(s): The files are summarized in folders named like the corresponding component, e. g. `pcmanfm-qt`, some of these folders are
-    comprising sub-folders like the ones corresponding with the various plugins of `lxqt-panel`. The naming of files is covered in section
-    [Language vs. country specific translations](#language-vs-country-specific-translations).
-  * Look for the directory in need and check whether the TS file of the translation in question, say `pcmanfm-qt_de.ts`, already exists. If the file
-    doesn't exist yet, copy the template TS file like `pcmanfm-qt.ts` as needed.
-  * Edit the TS file. While this can be done manually in any arbitrary text editor the use of [Qt Linguist](http://doc.qt.io/qt-5/linguist-translators.html)
-    which is provided by all major Linux distributions is strongly recommended. Among other this tool indicates mistakes regarding the syntax of
-    translations and gives an overview which strings have already been translated and which haven't. Also, a mockup of the majority of GUI objects which
-    are translated is provided making the translation much easier.
+
+1. Prepare Git repositories
+   1. [Fork](https://help.github.com/articles/fork-a-repo/) repository [lxqt-l10n](https://github.com/lxde/lxqt-l10n) into your GitHub account:   
+     Log into GitHub, open the repository's page and hit the corresponding button in the upper right.
+   1. Prepare a local copy: [Clone](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) a local copy of repository lxqt-l10n   
+     `$ git clone https://github.com/lxde/lxqt-l10n.git`   
+     Change into the directory created that way and complement the remote repositories with your own GitHub account   
+     `$ git remote add foobar https://github.com/foobar/lxqt-l10n.git`   
+     where foobar is your username on GitHub (note it has to be replaced two times). Update the local information   
+     `$ git fetch --all --prune`   
+     Create a branch to do the actual work like e. g.   
+     `$ git checkout -b transl_comp_xx`   
+     where "xx" has to be replaced by the code corresponding to the language like en, ar, fa or ru and "comp" by the component in question like lxqt-panel
+     or pcmanfm-qt. Using a dedicated branch like this isn't mandatory but makes a lot of sense, string '_comp' can be left out when all components in
+     repository lxqt-l10n should be translated.
+1. Translate TS file(s): The files are summarized in folders named like the corresponding component, e. g. `pcmanfm-qt`, some of these folders are
+   comprising sub-folders like the ones corresponding with the various plugins of `lxqt-panel`. The naming of files is covered in section
+   [Language vs. country specific translations](#language-vs-country-specific-translations).
+   1. Look for the directory in need and check whether the TS file of the translation in question, say `pcmanfm-qt_de.ts`, already exists. If the file
+     doesn't exist yet, copy the template TS file like `pcmanfm-qt.ts` as needed.
+   1. Edit the TS file. While this can be done manually in any arbitrary text editor the use of
+     [Qt Linguist](http://doc.qt.io/qt-5/linguist-translators.html) which is provided by all major Linux distributions is strongly recommended. Among other
+     this tool indicates mistakes regarding the syntax of translations and gives an overview which strings have already been translated and which haven't.
+     Also, a mockup of the majority of GUI objects which are translated is provided making the translation much easier.
 1. Sum up your work in a [commit](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository) and upload.
-  * Check whether Git is aware of all modified files   
-    `$ git status`   
-    This should output all files that were edited but no additional changes.
-  * Make a commit   
-    `$ git add . && git commit`   
-    The latter will bring up an editor to file a commit message. Its first line should be a comprehensive summary of the work that was done. Separated by a
-    blank line an optional, more verbose comment may be added. Limiting all these lines to 68 digits makes the text more readable in GitHub's web interface.
-    Please adhere roughly to [these recommendations](http://chris.beams.io/posts/git-commit/).   
-    Instead of `git commit` you may run   
-    `$ git commit -m <summary>`   
-    (\< \> placeholder only) which allows for making the commit and filing its summary as stated above in one step and without using an editor but doesn't
-    allow for adding a further comment.
-  * Push the commit to your own repository   
-    `$ git push --set-upstream foobar transl_comp_xx:transl_comp_xx`   
-    You will need your GitHub credentials.
+   1. Check whether Git is aware of all modified files   
+     `$ git status`   
+     This should output all files that were edited but no additional changes.
+   1. Make a commit   
+     `$ git add . && git commit`   
+     The latter will bring up an editor to file a commit message. Its first line should be a comprehensive summary of the work that was done. Separated by a
+     blank line an optional, more verbose comment may be added. Limiting all these lines to 68 digits makes the text more readable in GitHub's web
+     interface. Please adhere roughly to [these recommendations](http://chris.beams.io/posts/git-commit/).   
+     Instead of `git commit` you may run   
+     `$ git commit -m <summary>`   
+     (\< \> placeholder only) which allows for making the commit and filing its summary as stated above in one step and without using an editor but doesn't
+     allow for adding a further comment.
+   1. Push the commit to your own repository   
+     `$ git push --set-upstream foobar transl_comp_xx:transl_comp_xx`   
+     You will need your GitHub credentials.
 1. Submit a [Pull Request](https://help.github.com/articles/using-pull-requests/) via GitHub's web interface.
 1. Addendum - editing existing commits: Maybe you need to fix an error or edit your work in some other way. This can be done as follows:
-  * Edit the same way as depicted in step 2.
-  * [Amend](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History#Changing-the-Last-Commit) a new commit to the preexisting one   
-    `$ git status`   
-    and if that's okay (see above)   
-    `$ git add . && git commit --amend`   
-    If more than one preexisting commit is involved you may rather
-    [squash](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History#Changing-Multiple-Commit-Messages) commit(s) into previous ones.   
-    Either way you may or may not change the commit message. Not changing means to remove an additional blank line that's added to the preexisting comment
-    automatically.
-    Make sure that the number of commits is adequate. In particular the number of commits should never be larger than the number of modified files.
-  * Push your changes to your own account   
-    `$ git push --force foobar transl_comp_xx:transl_comp_xx`   
-    This will automatically update an eventual PR as well.
+   1. Edit the same way as depicted in step 2.
+   1. [Amend](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History#_git_amend) a new commit to the preexisting one   
+     `$ git status`   
+     and if that's okay (see above)   
+     `$ git add . && git commit --amend`   
+     If more than one preexisting commit is involved you may rather
+     [squash](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History#_changing_multiple) commit(s) into previous ones.   
+     Either way you may or may not change the commit message. Not changing means to remove an additional blank line that's added to the preexisting comment
+     automatically.
+     Make sure that the number of commits is adequate. In particular the number of commits should never be larger than the number of modified files.
+   1. Push your changes to your own account   
+     `$ git push --force foobar transl_comp_xx:transl_comp_xx`   
+     This will automatically update an eventual PR as well.
 
 ### Desktop entry files
 
