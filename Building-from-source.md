@@ -144,10 +144,10 @@ In order to meet all mutual dependencies the various components have to be compi
 [libsysstat](https://github.com/lxde/libsysstat)
 
 **III LXQt core library**   
-[liblxqt](https://github.com/lxde/liblxqt)
+[liblxqt](https://github.com/lxde/liblxqt), [lxqt-l10n](https://github.com/lxde/lxqt-l10n) (if not build with the single components)
 
 **IV Components that depend on lxqt-build-tools)**   
-[compton-conf](https://github.com/lxde/compton-conf), [libfm-qt](https://github.com/lxde/libfm-qt), [lxqt-l10n](https://github.com/lxde/lxqt-l10n) (if not build with the single components), [lxqt-qtplugin](https://github.com/lxde/lxqt-qtplugin), [obconf-qt](https://github.com/lxde/obconf-qt), [pavucontrol-qt](https://github.com/lxde/pavucontrol-qt), [qtermwidget](https://github.com/lxde/qtermwidget)
+[compton-conf](https://github.com/lxde/compton-conf), [libfm-qt](https://github.com/lxde/libfm-qt), [lxqt-qtplugin](https://github.com/lxde/lxqt-qtplugin), [obconf-qt](https://github.com/lxde/obconf-qt), [pavucontrol-qt](https://github.com/lxde/pavucontrol-qt), [qtermwidget](https://github.com/lxde/qtermwidget)
 
 **V Components that depend on (IV)**   
 [lximage-qt](https://github.com/lxde/lximage-qt), [pcmanfm-qt](https://github.com/lxde/pcmanfm-qt), [qterminal](https://github.com/lxde/qterminal)
