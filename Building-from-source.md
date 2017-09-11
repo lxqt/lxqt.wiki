@@ -134,17 +134,17 @@ zypper install bash libstatgrab-devel alsa-devel libpulse-devel libsensors4-deve
 
 In order to meet all mutual dependencies the various components have to be compiled in a particular order which is summed up below.
 
-** 0 **   
+#### 0
 * [libqtxdg](https://github.com/lxde/libqtxdg)
 
-** I **   
+#### I   
 * [lxqt-build-tools](https://github.com/lxde/lxqt-build-tools)
 
-** II **   
+#### II   
 * [liblxqt](https://github.com/lxde/liblxqt)
 * [libsysstat](https://github.com/lxde/libsysstat)
 
-** III **   
+#### III    
 * [compton-conf](https://github.com/lxde/compton-conf)
 * [libfm-qt](https://github.com/lxde/libfm-qt)
 * [lxqt-l10n](https://github.com/lxde/lxqt-l10n) (if not build with the single components)
@@ -153,7 +153,7 @@ In order to meet all mutual dependencies the various components have to be compi
 * [pavucontrol-qt](https://github.com/lxde/pavucontrol-qt)
 * [qtermwidget](https://github.com/lxde/qtermwidget)
 
-** IV **   
+#### IV  
 * [lximage-qt](https://github.com/lxde/lximage-qt)
 * [lxqt-about](https://github.com/lxde/lxqt-about)
 * [lxqt-admin](https://github.com/lxde/lxqt-admin)
@@ -169,15 +169,24 @@ In order to meet all mutual dependencies the various components have to be compi
 * [pcmanfm-qt](https://github.com/lxde/pcmanfm-qt)
 * [qterminal](https://github.com/lxde/qterminal)
 
-** V **   
+#### V   
 * [lxqt-panel](https://github.com/lxde/lxqt-panel)
 * [lxqt-runner](https://github.com/lxde/lxqt-runner)
 
-**Misc Recommendations**   
-* QtDesktop project: 
-**  [qps](https://github.com/QtDesktop/qps)
-**  [screengrab](https://github.com/QtDesktop/screengrab) (depends on QtXdg)
-* [Qlipper](https://github.com/pvanek/qlipper)
+#### Misc Recommendations  
+* cmst
+* featherpad
+* juffed
+* meteo-qt
+* nomacs
+* [qlipper](https://github.com/pvanek/qlipper)
+* [qps](https://github.com/QtDesktop/qps)
+* quassel
+* [screengrab](https://github.com/QtDesktop/screengrab) (depends on QtXdg)
+* sddm
+* sddm-config-editor
+* trojita
+* vokoscreen
 
 These eight groups have to be processed in this order, the order of the components within the particular groups doesn't matter.   
 The list lacks repository [lxqt-l10n](https://github.com/lxde/lxqt-l10n) which is summarzing the localization files of all components maintained by the LXQt project. By default all other components are pulling their translations from this repository at build time so there's no need to build the repository itself. If you do want to compile the repository itself it belongs to group III. For detailed instructions as well as pros and cons see the repository's `README.md`.   
