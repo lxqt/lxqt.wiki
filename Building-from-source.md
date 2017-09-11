@@ -134,32 +134,49 @@ zypper install bash libstatgrab-devel alsa-devel libpulse-devel libsensors4-deve
 
 In order to meet all mutual dependencies the various components have to be compiled in a particular order which is summed up below.
 
-**0 QtXdg**   
-[libqtxdg](https://github.com/lxde/libqtxdg)
+** 0 **   
+* [libqtxdg](https://github.com/lxde/libqtxdg)
 
-**I Build tools**   
-[lxqt-build-tools](https://github.com/lxde/lxqt-build-tools)
+** I **   
+* [lxqt-build-tools](https://github.com/lxde/lxqt-build-tools)
 
-**II Base libraries**   
-[libsysstat](https://github.com/lxde/libsysstat)
+** II **   
+* [liblxqt](https://github.com/lxde/liblxqt)
+* [libsysstat](https://github.com/lxde/libsysstat)
 
-**III LXQt core library**   
-[liblxqt](https://github.com/lxde/liblxqt), [lxqt-l10n](https://github.com/lxde/lxqt-l10n) (if not build with the single components)
+** III **   
+* [compton-conf](https://github.com/lxde/compton-conf)
+* [libfm-qt](https://github.com/lxde/libfm-qt)
+* [lxqt-l10n](https://github.com/lxde/lxqt-l10n) (if not build with the single components)
+* [lxqt-themes](https://github.com/lxde/lxqt-themes)
+* [lxqt-qtplugin](https://github.com/lxde/lxqt-qtplugin)
+* [pavucontrol-qt](https://github.com/lxde/pavucontrol-qt)
+* [qtermwidget](https://github.com/lxde/qtermwidget)
 
-**IV Components that depend on lxqt-build-tools)**   
-[compton-conf](https://github.com/lxde/compton-conf), [libfm-qt](https://github.com/lxde/libfm-qt), [lxqt-qtplugin](https://github.com/lxde/lxqt-qtplugin), [obconf-qt](https://github.com/lxde/obconf-qt), [pavucontrol-qt](https://github.com/lxde/pavucontrol-qt), [qtermwidget](https://github.com/lxde/qtermwidget)
+** IV **   
+* [lximage-qt](https://github.com/lxde/lximage-qt)
+* [lxqt-about](https://github.com/lxde/lxqt-about)
+* [lxqt-admin](https://github.com/lxde/lxqt-admin)
+* [lxqt-config](https://github.com/lxde/lxqt-config)
+* [lxqt-globalkeys](https://github.com/lxde/lxqt-globalkeys)
+* [lxqt-notificationd](https://github.com/lxde/lxqt-notificationd)
+* [lxqt-openssh-askpass](https://github.com/lxde/lxqt-openssh-askpass)
+* [lxqt-policykit](https://github.com/lxde/lxqt-policykit)
+* [lxqt-powermanagement](https://github.com/lxde/lxqt-powermanagement)
+* [lxqt-qtplugin](https://github.com/lxde/lxqt-qtplugin)
+* [lxqt-session](https://github.com/lxde/lxqt-session)
+* [lxqt-sudo](https://github.com/lxde/lxqt-sudo)
+* [pcmanfm-qt](https://github.com/lxde/pcmanfm-qt)
+* [qterminal](https://github.com/lxde/qterminal)
 
-**V Components that depend on (IV)**   
-[lximage-qt](https://github.com/lxde/lximage-qt), [pcmanfm-qt](https://github.com/lxde/pcmanfm-qt), [qterminal](https://github.com/lxde/qterminal)
-
-**VI Components that depend on liblxqt**   
-[lxqt-about](https://github.com/lxde/lxqt-about), [lxqt-admin](https://github.com/lxde/lxqt-admin), [lxqt-config](https://github.com/lxde/lxqt-config), [lxqt-globalkeys](https://github.com/lxde/lxqt-globalkeys), [lxqt-notificationd](https://github.com/lxde/lxqt-notificationd), [lxqt-openssh-askpass](https://github.com/lxde/lxqt-openssh-askpass), [lxqt-policykit](https://github.com/lxde/lxqt-policykit), [lxqt-powermanagement](https://github.com/lxde/lxqt-powermanagement), [lxqt-session](https://github.com/lxde/lxqt-session), [lxqt-sudo](https://github.com/lxde/lxqt-sudo)
-
-**VII LXQt components that depend on liblxqt and (VI)**   
-[lxqt-panel](https://github.com/lxde/lxqt-panel), [lxqt-runner](https://github.com/lxde/lxqt-runner)
+** V **   
+* [lxqt-panel](https://github.com/lxde/lxqt-panel)
+* [lxqt-runner](https://github.com/lxde/lxqt-runner)
 
 **Misc Recommendations**   
-* QtDesktop project: [qps](https://github.com/QtDesktop/qps), [screengrab](https://github.com/QtDesktop/screengrab) (depends on QtXdg)
+* QtDesktop project: 
+**  [qps](https://github.com/QtDesktop/qps)
+**  [screengrab](https://github.com/QtDesktop/screengrab) (depends on QtXdg)
 * [Qlipper](https://github.com/pvanek/qlipper)
 
 These eight groups have to be processed in this order, the order of the components within the particular groups doesn't matter.   
