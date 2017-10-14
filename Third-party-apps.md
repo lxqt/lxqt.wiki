@@ -56,3 +56,7 @@ Clipboard management. https://github.com/pvanek/qlipper
 #### QDirStat
 
 Qt-based directory statistics. KDirStat without any KDE. https://github.com/shundhammer/qdirstat
+
+#### Qarma
+
+A Qt utility for displaying dialog boxes from shell scripts or command line. https://github.com/luebking/qarma
