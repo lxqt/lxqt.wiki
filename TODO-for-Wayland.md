@@ -10,4 +10,3 @@ System tray | lxqt-panel's tray | -
 Set cursor theme | lxqt-config-input | -
 Global shortcuts | lxqt-globalkeys | -
 Take screenshots | lximage-qt | -
-Idleness watcher | lxqt-powermanagement | [lxde/lxqt-powermanagement#33](https://github.com/lxde/lxqt-powermanagement/pull/33)
