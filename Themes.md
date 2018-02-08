@@ -46,4 +46,5 @@ If you create a theme and put it on GitHub it is recommended to tag it so GitHub
 * [openSUSE-default](https://github.com/jubalh/lxqt-theme-openSUSE-default) by @jubalh
 * [openSUSE-leaper](https://github.com/jubalh/lxqt-theme-openSUSE-leaper) by @jubalh
 * [openSUSE-light](https://github.com/jubalh/lxqt-theme-openSUSE-light) by @jubalh
-* 
+* [QTStep](https://www.opendesktop.org/p/1211687/) by abgr
+* [QTStep Gradient](https://www.opendesktop.org/p/1211693/) by abgr
