@@ -52,4 +52,4 @@ If you create a theme and put it on GitHub it is recommended to tag it so GitHub
 Some of them can be found in the opendesktop.org category [LXQt Themes](https://www.opendesktop.org/browse/cat/446/).
 
 # Press
-[pcsuggest]https://www.pcsuggest.com/best-lxqt-themes/) has an article about LXQt themes which also mentions a view other ones.
+[pcsuggest](https://www.pcsuggest.com/best-lxqt-themes/) has an article about LXQt themes which also mentions a view other ones.
