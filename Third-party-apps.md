@@ -60,3 +60,7 @@ Qt-based directory statistics. KDirStat without any KDE. https://github.com/shun
 #### Qarma
 
 A Qt utility for displaying dialog boxes from shell scripts or command line. https://github.com/luebking/qarma
+
+#### qvkbd
+
+A virtual keyboard written in Qt. https://github.com/KivApple/qvkbd
