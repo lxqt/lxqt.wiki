@@ -4,7 +4,7 @@ As of May 2016 the LXQt project is in transition to an approach involving [Pootl
 
 For now potential translators have to take a not too convenient approach which involves dealing with local
 [VCS](https://en.wikipedia.org/wiki/Version_control) ([Git](https://git-scm.com/)) checkouts of two kinds of repositories which correspond with two file types that have to be edited.   
-The so-called [TS](http://doc.qt.io/qt-5/linguist-ts-file-format.html) files like `pcmanfm-qt_de.ts` belong to the [Qt Linguist](http://doc.qt.io/qt-5/qtlinguist-index.html) framework and cover the translations of the actual GUIs. They are summarized in a dedicated repository [lxqt-l10n](https://github.com/lxde/lxqt-l10n).   
+The so-called [TS](http://doc.qt.io/qt-5/linguist-ts-file-format.html) files like `pcmanfm-qt_de.ts` belong to the [Qt Linguist](http://doc.qt.io/qt-5/qtlinguist-index.html) framework and cover the translations of the actual GUIs. They are summarized in a dedicated repository [lxqt-l10n](https://github.com/lxqt/lxqt-l10n).   
 Desktop entry files according to the [Desktop Entry Specification](http://www.freedesktop.org/wiki/Specifications/desktop-entry-spec/) like `pcmanfm-qt.desktop` are used to represent components in panel menus and the likes and are still comprised in particular components' repositories due to technical limitations.
 
 This page depicts the general approach and the distinction between language and country specific translations which represents an important aspect translators need to bear in mind.
@@ -16,10 +16,10 @@ You need to have a GitHub account. Git should be available via CLI at your local
 ### TS files
 
 1. Prepare Git repositories
-   1. [Fork](https://help.github.com/articles/fork-a-repo/) repository [lxqt-l10n](https://github.com/lxde/lxqt-l10n) into your GitHub account:   
+   1. [Fork](https://help.github.com/articles/fork-a-repo/) repository [lxqt-l10n](https://github.com/lxqt/lxqt-l10n) into your GitHub account:   
      Log into GitHub, open the repository's page and hit the corresponding button in the upper right.
    1. Prepare a local copy: [Clone](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) a local copy of repository lxqt-l10n   
-     `$ git clone https://github.com/lxde/lxqt-l10n.git`   
+     `$ git clone https://github.com/lxqt/lxqt-l10n.git`   
      Change into the directory created that way and complement the remote repositories with your own GitHub account   
      `$ git remote add foobar https://github.com/foobar/lxqt-l10n.git`   
      where foobar is your username on GitHub (note it has to be replaced two times). Update the local information   
@@ -72,10 +72,10 @@ You need to have a GitHub account. Git should be available via CLI at your local
 
 ### Desktop entry files
 
-As mentioned above these are still comprised in distinct components' repositories like the one of [PCManFM-Qt](https://github.com/lxde/pcmanfm-qt) where
+As mentioned above these are still comprised in distinct components' repositories like the one of [PCManFM-Qt](https://github.com/lxqt/pcmanfm-qt) where
 they reside in a folder `translations`. Translations are handled by snippets like `pcmanfm-qt_de.desktop` comprising nothing but the respective translation.
 In contrast to TS files the template normally isn't in directory `translations` as well but in its parent directory and suffixed by `.in`, see e. g.
-[pcmanfm-qt.desktop.in](https://github.com/lxde/pcmanfm-qt/tree/master/pcmanfm/).   
+[pcmanfm-qt.desktop.in](https://github.com/lxqt/pcmanfm-qt/tree/master/pcmanfm/).   
 The most reasonable way to edit desktop entry files is just an arbitrary text editor.
 
 Considering these differences the proceeding is exactly the same as outlined for the TS files above.
