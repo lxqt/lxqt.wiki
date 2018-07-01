@@ -14,7 +14,7 @@ The most reasonable way to edit desktop entry files is just an arbitrary text ed
 ### Translations available in Weblate
 
 - [compton-conf](https://weblate.lxqt.org/projects/lxqt/compton-conf) promo
-- [libfm-qt](https://weblate.lxqt.org/projects/lxqt/libfm-qt/)
+- [libfm-qt](https://weblate.lxqt.org/projects/lxqt/libfm-qt/) promo
 - [liblxqt](https://weblate.lxqt.org/projects/lxqt/liblxqt/)
 - [lximage-qt](https://weblate.lxqt.org/projects/lxqt/lximage-qt/)
 - [lxqt-about](https://weblate.lxqt.org/projects/lxqt/lxqt-about/)
