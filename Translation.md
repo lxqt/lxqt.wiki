@@ -17,7 +17,7 @@ The most reasonable way to edit desktop entry files is just an arbitrary text ed
 - [libfm-qt](https://weblate.lxqt.org/projects/lxqt/libfm-qt/) promo
 - [liblxqt](https://weblate.lxqt.org/projects/lxqt/liblxqt/)
 - [lximage-qt](https://weblate.lxqt.org/projects/lxqt/lximage-qt/)
-- [lxqt-about](https://weblate.lxqt.org/projects/lxqt/lxqt-about/)
+- [lxqt-about](https://weblate.lxqt.org/projects/lxqt/lxqt-about/) promo
 - **lxqt-admin**
   - [lxqt-admin-time](https://weblate.lxqt.org/projects/lxqt/lxqt-admin-time/)
   - [lxqt-admin-user](https://weblate.lxqt.org/projects/lxqt/lxqt-admin-user/)
