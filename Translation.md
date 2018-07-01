@@ -1,6 +1,6 @@
 ## Overview
 
-As of May 2018 the LXQt project uses an woen [Weblate instance](https://weblate.lxqt.org)for translations except desktop files. We are working on a solution that include desktop files too. Potential translators should chose Weblate as the preferred translation tools, local translations with QtLinguist are still possible but not recommended.
+As of May 2018 the LXQt project uses an woen [Weblate instance](https://weblate.lxqt.org) for translations except desktop files. We are working on a solution that include desktop files too. Potential translators should chose Weblate as the preferred translation tools, local translations with QtLinguist are still possible but not recommended.
 
 ## General approach
 
