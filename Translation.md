@@ -11,7 +11,7 @@ Just open https://weblate.lxqt.org and you are ready to go - one can create an a
 As mentioned above these are still comprised in distinct components' repositories like the one of [PCManFM-Qt](https://github.com/lxqt/pcmanfm-qt) where they reside in a folder `translations`. Translations are handled by snippets like `pcmanfm-qt_de.desktop` comprising nothing but the respective translation.
 The most reasonable way to edit desktop entry files is just an arbitrary text editor.
 
-### Translations in Weblate
+### Translations available in Weblate
 
 - [compton-conf](https://weblate.lxqt.org/projects/lxqt/compton-conf)
 - [libfm-qt](https://weblate.lxqt.org/projects/lxqt/libfm-qt/)
