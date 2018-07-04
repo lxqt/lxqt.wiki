@@ -70,7 +70,7 @@ The most reasonable way to edit desktop entry files is just an arbitrary text ed
 - [obconf-qt](https://weblate.lxqt.org/projects/lxqt/obconf-qt/)
 - [pavucontrol-qt](https://weblate.lxqt.org/projects/lxqt/pavucontrol-qt/)
 - [pcmanfm-qt](https://weblate.lxqt.org/projects/lxqt/pcmanfm-qt/)
-- [qps](https://weblate.lxqt.org/projects/lxqt/qps/)
+- [qps](https://weblate.lxqt.org/projects/lxqt/qps/) promo - needed hook
 - [qterminal](https://weblate.lxqt.org/projects/lxqt/qterminal/)
 - [qtermwidget](https://weblate.lxqt.org/projects/lxqt/qtermwidget/)
 - [screengrab](https://weblate.lxqt.org/projects/lxqt/screengrab/)
