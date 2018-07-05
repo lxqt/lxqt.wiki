@@ -21,8 +21,8 @@ The most reasonable way to edit desktop entry files is just an arbitrary text ed
 - **lxqt-admin**
   - [lxqt-admin-time](https://weblate.lxqt.org/projects/lxqt/lxqt-admin-time/)
   - [lxqt-admin-user](https://weblate.lxqt.org/projects/lxqt/lxqt-admin-user/)
-- [lxqt-archiver](https://weblate.lxqt.org/projects/lxqt/lxqt-archiver/)
-- **lxqt-config** 
+- [lxqt-archiver](https://weblate.lxqt.org/projects/lxqt/lxqt-archiver/) promo
+- **lxqt-config** promo
   - [liblxqt-config-cursor](https://weblate.lxqt.org/projects/lxqt/lxqt-config-cursor/)
   - [lxqt-config](https://weblate.lxqt.org/projects/lxqt/lxqt-config/)
   - [lxqt-config-appearance](https://weblate.lxqt.org/projects/lxqt/lxqt-config-appearance/)
@@ -71,6 +71,6 @@ The most reasonable way to edit desktop entry files is just an arbitrary text ed
 - [pavucontrol-qt](https://weblate.lxqt.org/projects/lxqt/pavucontrol-qt/)
 - [pcmanfm-qt](https://weblate.lxqt.org/projects/lxqt/pcmanfm-qt/)
 - [qps](https://weblate.lxqt.org/projects/lxqt/qps/) promo - needed hook
-- [qterminal](https://weblate.lxqt.org/projects/lxqt/qterminal/)
+- [qterminal](https://weblate.lxqt.org/projects/lxqt/qterminal/) promo
 - [qtermwidget](https://weblate.lxqt.org/projects/lxqt/qtermwidget/)
-- [screengrab](https://weblate.lxqt.org/projects/lxqt/screengrab/)
+- [screengrab](https://weblate.lxqt.org/projects/lxqt/screengrab/) promo
