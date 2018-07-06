@@ -57,7 +57,7 @@ The most reasonable way to edit desktop entry files is just an arbitrary text ed
   - [plugin-tray](https://weblate.lxqt.org/projects/lxqt/lxqt-panel-plugin-tray/)
   - [plugin-volume](https://weblate.lxqt.org/projects/lxqt/lxqt-panel-plugin-volume/)
   - [plugin-worldclock](https://weblate.lxqt.org/projects/lxqt/lxqt-panel-plugin-worldclock/)
-- [lxqt-policykit](https://weblate.lxqt.org/projects/lxqt/lxqt-policykit-agent/)
+- [lxqt-policykit](https://weblate.lxqt.org/projects/lxqt/lxqt-policykit-agent/) promo
 - **lxqt-powermanagement**
   - [lxqt-config-powermanagement](https://weblate.lxqt.org/projects/lxqt/lxqt-config-powermanagement/)
   - [lxqt-powermanagement](https://weblate.lxqt.org/projects/lxqt/lxqt-powermanagement/)
