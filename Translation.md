@@ -31,11 +31,11 @@ The most reasonable way to edit desktop entry files is just an arbitrary text ed
   - [lxqt-config-input](https://weblate.lxqt.org/projects/lxqt/lxqt-config-input/)
   - [lxqt-config-locale](https://weblate.lxqt.org/projects/lxqt/lxqt-config-locale/)
   - [lxqt-config-monitor](https://weblate.lxqt.org/projects/lxqt/lxqt-config-monitor/)
-- [lxqt-globalkeys](https://weblate.lxqt.org/projects/lxqt/lxqt-globalkeys-config/)
+- [lxqt-globalkeys](https://weblate.lxqt.org/projects/lxqt/lxqt-globalkeys-config/) promo
 - **lxqt-notificationd**
   - [lxqt-config-notificationd](https://weblate.lxqt.org/projects/lxqt/lxqt-config-notificationd/)
   - [lxqt-notificationd](https://weblate.lxqt.org/projects/lxqt/lxqt-notificationd/)
-- [lxqt-openssh-askpass](https://weblate.lxqt.org/projects/lxqt/lxqt-openssh-askpass/)
+- [lxqt-openssh-askpass](https://weblate.lxqt.org/projects/lxqt/lxqt-openssh-askpass/) promo
 - **lxqt-panel**
   - [panel](https://weblate.lxqt.org/projects/lxqt/lxqt-panel/)
   - [plugin-colorpicker](https://weblate.lxqt.org/projects/lxqt/lxqt-panel-plugin-colorpicker/)
