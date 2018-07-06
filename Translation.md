@@ -61,13 +61,13 @@ The most reasonable way to edit desktop entry files is just an arbitrary text ed
 - **lxqt-powermanagement**
   - [lxqt-config-powermanagement](https://weblate.lxqt.org/projects/lxqt/lxqt-config-powermanagement/)
   - [lxqt-powermanagement](https://weblate.lxqt.org/projects/lxqt/lxqt-powermanagement/)
-- [lxqt-runner](https://weblate.lxqt.org/projects/lxqt/lxqt-runner/)
+- [lxqt-runner](https://weblate.lxqt.org/projects/lxqt/lxqt-runner/) promo
 - **lxqt-session**
   - [lxqt-config-session](https://weblate.lxqt.org/projects/lxqt/lxqt-config-session/)
   - [lxqt-leave](https://weblate.lxqt.org/projects/lxqt/lxqt-leave/)
   - [lxqt-session](https://weblate.lxqt.org/projects/lxqt/lxqt-session/)
-- [lxqt-sudo](https://weblate.lxqt.org/projects/lxqt-/lxqt-sudo/)
-- [obconf-qt](https://weblate.lxqt.org/projects/lxqt/obconf-qt/)
+- [lxqt-sudo](https://weblate.lxqt.org/projects/lxqt-/lxqt-sudo/) promo
+- [obconf-qt](https://weblate.lxqt.org/projects/lxqt/obconf-qt/) promo
 - [pavucontrol-qt](https://weblate.lxqt.org/projects/lxqt/pavucontrol-qt/) promo
 - [pcmanfm-qt](https://weblate.lxqt.org/projects/lxqt/pcmanfm-qt/) promo
 - [qps](https://weblate.lxqt.org/projects/lxqt/qps/) promo 
