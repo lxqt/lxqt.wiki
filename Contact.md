@@ -14,3 +14,4 @@ We have two channels on OFTC.net.
 
 '#lxqt' is for user support.
 '#lxqt-dev' is for development.  
+
