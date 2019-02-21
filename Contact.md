@@ -1,4 +1,8 @@
-For now two options exist to ask generall questions about LXQt.   
+For now there are three options that exist to ask general questions about LXQt.   
+
+#### Forum
+
+The LXQt forum is available at https://forum.lxqt.org
 
 #### Mailing list
 
@@ -6,6 +10,7 @@ You can post to list `lxde-list` hosted on sourceforge.net. Find information at 
 
 #### IRC
 
-There's a channel `#lxde` on freenode.net which, unlike its name suggests, is dedicated to LXQt. Normally some of the developers can always be reached on this channel.   
+We have two channels on OFTC.net.
 
-(Note channel `#lxde` on OFTC.net is about LXDE.)   
+'#lxqt' is for user support.
+'#lxqt-dev' is for development.  
