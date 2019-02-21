@@ -12,7 +12,7 @@ You can post to list `lxde-list` hosted on sourceforge.net. Find information at 
 
 We have two channels on OFTC.net.
 
-`lxqt` is for user support.
+`#lxqt` is for user support.
 
-`lxqt-dev` is for development.  
+`#lxqt-dev` is for development.  
 
