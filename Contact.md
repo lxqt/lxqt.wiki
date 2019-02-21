@@ -2,7 +2,7 @@ For now there are three options that exist to ask general questions about LXQt.
 
 #### Forum
 
-The LXQt forum is available at https://forum.lxqt.org
+The LXQt forum is available at https://forum.lxqt.org.
 
 #### Mailing list
 
