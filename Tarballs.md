@@ -1,6 +1,6 @@
 # Main components
 
-Tarballs should be available for download at http://downloads.lxqt.org/lxqt/ in case this server is not reachable we use GitHub as a mirror. Following is a list of all components of LXQt and their download URL on GitHub.
+Tarballs should be available for download at http://downloads.lxqt.org/ in case this server is not reachable we use GitHub as a mirror. Following is a list of all components of LXQt and their download URL on GitHub.
 
 ## 0.10.0
 
