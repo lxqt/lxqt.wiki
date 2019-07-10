@@ -49,6 +49,7 @@ If you create a theme and put it on GitHub it is recommended to tag it so GitHub
 * [QTStep](https://www.opendesktop.org/p/1211687/) by abgr
 * [QTStep Gradient](https://www.opendesktop.org/p/1211693/) by abgr
 * [Debian/Ubuntu themes](https://salsa.debian.org/lxqt-team/lxqt-themes-extra) by @agaida and @tsimonq
+* [arc dark](https://gitlab.com/isseigx/lxqt-arc-dark-theme) by Gabriel Ibáñez
 
 Some of them can be found in the opendesktop.org category [LXQt Themes](https://www.opendesktop.org/browse/cat/446/).
 
