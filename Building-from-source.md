@@ -233,7 +233,7 @@ to `/etc/sudoers` can make sense as well. It extends the validity of the sudo pe
 First we have to prepare a local checkout of repository and source code by running `git` on the command line.   
 We'll start by cloning
 ```
-git clone https://github.com/lxde/lxqt.git
+git clone https://github.com/lxqt/lxqt.git
 ```
 The repository is using Git submodules to include the actual source code. So next we acquire the sources by running   
 ```
