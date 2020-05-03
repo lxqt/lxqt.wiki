@@ -4,8 +4,8 @@ While using precompiled binary packages will be appropriate most of the time com
 
 If running latest development snapshots is your intent please note that these can be compiled in a very convenient way on Arch Linux using its [AUR](https://aur.archlinux.org) and that corresponding repositories exist in Debian and openSUSE as well, see [[Binary packages|Binary-packages]].   
 
-We'll try to be verbose yet basic knowledge about working on the shell, package management and how to compile using CMake und GNU make is needed. You may just want to give it a try.   
-The descriptions stated below should work on any operating system of the *ix ecosystem, that is on all curent Linux distributions as well as on BSD. For now distinct packages of Arch Linux, Debian / Ubuntu, Fedora and openSUSE are stated only. Additional distributions may be added.   
+We'll try to be verbose yet basic knowledge about working on the shell, package management and how to compile using CMake and GNU make is needed. You may just want to give it a try.   
+The descriptions stated below should work on any operating system of the *ix ecosystem, that is on all current Linux distributions as well as on BSD. For now distinct packages of Arch Linux, Debian / Ubuntu, Fedora and openSUSE are stated only. Additional distributions may be added.   
 
 ## Prerequisites
 
@@ -147,7 +147,7 @@ In order to meet all mutual dependencies the various components have to be compi
 #### III    
 * [compton-conf](https://github.com/lxde/compton-conf)
 * [libfm-qt](https://github.com/lxde/libfm-qt)
-* [lxqt-l10n](https://github.com/lxde/lxqt-l10n) (if not build with the single components)
+* [lxqt-l10n](https://github.com/lxde/lxqt-l10n)* (if not build with the single components)
 * [lxqt-themes](https://github.com/lxde/lxqt-themes)
 * [lxqt-qtplugin](https://github.com/lxde/lxqt-qtplugin)
 * [pavucontrol-qt](https://github.com/lxde/pavucontrol-qt)
@@ -173,25 +173,27 @@ In order to meet all mutual dependencies the various components have to be compi
 * [lxqt-runner](https://github.com/lxde/lxqt-runner)
 
 #### Misc Recommendations  
-* cmst
-* featherpad
-* juffed
-* meteo-qt
-* nomacs
-* [qlipper](https://github.com/pvanek/qlipper)
-* [qps](https://github.com/QtDesktop/qps)
-* quassel
-* [screengrab](https://github.com/QtDesktop/screengrab) (depends on QtXdg)
-* sddm
+* audacious - advanced audio player
+* cmst - QT GUI for Connman
+* featherpad - plain text editor
+* juffed - advanced text editor
+* meteo-qt - weather status information
+* nomacs - image viewer
+* [qlipper](https://github.com/pvanek/qlipper) - clipboard manager
+* [qps](https://github.com/QtDesktop/qps) - process manager
+* quassel - distributed IRC client
+* [screengrab](https://github.com/QtDesktop/screengrab) (depends on QtXdg) - screenshot tool
+* sddm - X11 and Wayland display manager (QML-based)
 * sddm-config-editor
-* trojita
-* vokoscreen
+* trojita - IMAP e-mail client
+* vokoscreen - screencast creator
 
-These eight groups have to be processed in this order, the order of the components within the particular groups doesn't matter.   
-The list lacks repository [lxqt-l10n](https://github.com/lxde/lxqt-l10n) which is summarzing the localization files of all components maintained by the LXQt project. By default all other components are pulling their translations from this repository at build time so there's no need to build the repository itself. If you do want to compile the repository itself it belongs to group III. For detailed instructions as well as pros and cons see the repository's `README.md`.   
+These groups must be processed in this order but the order of components within the each group does not matter.   
+
+*Repository [lxqt-l10n](https://github.com/lxde/lxqt-l10n) summarizes the localization files of all components maintained by the LXQt project. By default all other components are pulling their translations from this repository at build time so there's no need to build the repository itself. If you do want to compile the repository itself it belongs to group III. For detailed instructions as well as pros and cons see the repository's `README.md`.   
 
 All components are compiled using CMake and GNU make.   
-It is strongly adviced to do the builds out of source tree.   
+It is strongly advised to do the builds out of source tree.   
 At least on some operating systems like Arch Linux and Debian LXQt doesn't seem to start when CMake variable `CMAKE_INSTALL_PREFIX` which is explained below is *not* set to `/usr` which is something we may have to investigate. On the other hand this assignment will hardly ever do harm so it should be safe to recommend setting `/usr` in general for now.   
 
 ### Compiling all components individually
