@@ -162,7 +162,6 @@ In order to meet all mutual dependencies the various components have to be compi
 * [lxqt-notificationd](https://github.com/lxde/lxqt-notificationd)
 * [lxqt-openssh-askpass](https://github.com/lxde/lxqt-openssh-askpass)
 * [lxqt-policykit](https://github.com/lxde/lxqt-policykit)
-* [lxqt-powermanagement](https://github.com/lxde/lxqt-powermanagement)
 * [lxqt-session](https://github.com/lxde/lxqt-session)
 * [lxqt-sudo](https://github.com/lxde/lxqt-sudo)
 * [pcmanfm-qt](https://github.com/lxde/pcmanfm-qt)
@@ -170,6 +169,7 @@ In order to meet all mutual dependencies the various components have to be compi
 
 #### V   
 * [lxqt-panel](https://github.com/lxde/lxqt-panel)
+* [lxqt-powermanagement](https://github.com/lxde/lxqt-powermanagement)
 * [lxqt-runner](https://github.com/lxde/lxqt-runner)
 
 #### Misc Recommendations  
