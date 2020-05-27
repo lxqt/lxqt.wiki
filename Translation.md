@@ -1,10 +1,5 @@
 ## Overview
 
-In the long run translations shall get handled by [Pootle](http://pootle.translatehouse.org), a web interface similar to [Transifex](https://www.transifex.com/). Unfortunately there's quite a number of issues regarding this solution.   
-So for now we have to ask potential translators to take a less convenient approach which involves dealing with local checkouts of the LXQt components' [VCS](https://en.wikipedia.org/wiki/Version_control) ([Git](https://git-scm.com/)) repositories as well as editing files manually.
-
-Files in this regard are the so-called [TS](http://doc.qt.io/qt-5/linguist-ts-file-format.html) files which belong to the [Qt Linguist](http://doc.qt.io/qt-5/qtlinguist-index.html) framework and cover the actual GUI translations as well as desktop entry files according to the [Desktop Entry Specification](http://www.freedesktop.org/wiki/Specifications/desktop-entry-spec/) which are used in panel menus and the likes.
-
 This page depicts the general approach and the distinction between language and country specific translations which represents an important aspect translators need to bear in mind.
 
 ## General approach
@@ -113,3 +108,4 @@ E. g. if two translations `pt_BR` and `pt` are available and a system's locale i
 
 As a consequence a country agnostic translation like `pt` should be provided even if country specific translations are basically needed as long as not all of them are available yet.   
 This should be done in order to have a fallback as depicted above. It's still better to use a translation that eventually doesn't fit the country of a running system's locale than no translation at all resulting in an English GUI.
+
