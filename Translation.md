@@ -7,9 +7,9 @@ This page depicts the general approach and the distinction between language and 
 1.  Prerequisites: Make sure Git is available via CLI on your local system. Create a GitHub account.
 1.  Prepare Git repositories
   * [Fork](https://help.github.com/articles/fork-a-repo/) the repository into your GitHub account: Log into GitHub and hit the corresponding button in the
-    upper right of the repository's page like the one of [PCManFM-Qt](https://github.com/lxde/pcmanfm-qt) which will be referred to in this text.
+    upper right of the repository's page like the one of [PCManFM-Qt](https://github.com/lxqt/pcmanfm-qt) which will be referred to in this text.
   * Prepare a local copy: [Clone](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) a local copy of the repository in question   
-    `$ git clone https://github.com/lxde/pcmanfm-qt.git`   
+    `$ git clone https://github.com/lxqt/pcmanfm-qt.git`   
     Change into the directory created that way and complement the remote repositories with your own GitHub account   
     `$ git remote add foobar https://github.com/foobar/pcmanfm-qt.git`   
     where foobar is your username on GitHub (note it has to be replaced two times). Update the local information   
@@ -19,7 +19,7 @@ This page depicts the general approach and the distinction between language and 
     where "xx" is a code corresponding to the language like en, ar, fa or ru. This isn't mandatory but using a branch other than the default master branch
     makes a lot of sense.
 1.  Translate TS file(s): All translations are summarized in a directory `translations`, naming of files is covered in section
-    [Language vs. country specific translations](https://github.com/pmattern/lxqt/wiki/Translation#language-vs-country-specific-translations).
+    [Language vs. country specific translations](#language-vs-country-specific-translations).
   * Look for this directory and check whether the TS file of the translation in question, say `pcmanfm-qt_de.ts`, already exists. If the file doesn't exist
     yet, copy the template TS file, here `pcmanfm-qt.ts`, as needed.
   * Edit the TS file. While this can be done manually in any arbitrary text editor the use of [Qt Linguist](http://doc.qt.io/qt-5/linguist-translators.html)
@@ -29,7 +29,7 @@ This page depicts the general approach and the distinction between language and 
 1. Sometimes desktop entry files `*.desktop` like `pcmanfm-qt.desktop` are available and need to get translated, too.   
   Translations of `*.desktop` files are handled by snippets like `pcmanfm-qt_de.desktop` comprising nothing but the respective translation. In contrast to
   TS files the template normally isn't in directory `translations` as well but in its parent directory and suffixed by `.in`, see e. g.
-  [pcmanfm-qt.desktop.in](https://github.com/lxde/pcmanfm-qt/tree/master/pcmanfm/).   
+  [pcmanfm-qt.desktop.in](https://github.com/lxqt/pcmanfm-qt/tree/master/pcmanfm/).   
   The most reasonable way to edit desktop entry files is just an arbitrary text editor.
 1. Sum up your work in a [commit](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository) and upload.
   * Check whether Git is aware of all modified files   
@@ -108,4 +108,3 @@ E. g. if two translations `pt_BR` and `pt` are available and a system's locale i
 
 As a consequence a country agnostic translation like `pt` should be provided even if country specific translations are basically needed as long as not all of them are available yet.   
 This should be done in order to have a fallback as depicted above. It's still better to use a translation that eventually doesn't fit the country of a running system's locale than no translation at all resulting in an English GUI.
-
