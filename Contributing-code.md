@@ -64,7 +64,7 @@ To help getting your changes merged, please make sure your commits are clean!
 Feeling lost? Need mentoring? Do not hesitate to ask for help. There are several points of contact, all of which you should monitor if your goal is to be active on LXQt.
 
 * The [lxde-list mailing list](https://lists.sourceforge.net/lists/listinfo/lxde-list). All LXDE and LXQt matters are discussed there, it is both a user and developer list.
-* The [#lxde channel on Freenode](https://webchat.freenode.net/?channels=#lxde). Like the mailing list, it is both a user and developer corner. There is also a channel on [OFTC](http://www.oftc.net/) which is more oriented towards LXDE-GTK.
+* The [#lxqt channel on OFTC](https://webchat.oftc.net/?channels=#lxqt) and the [#lxqt-dev channel on OFTC](https://webchat.oftc.net/?channels=#lxqt-dev). The former is intended to be a user channel and the latter is for developers.
 * The [LXQt issue tracker](https://github.com/lxde/lxqt/issues) itself. Every developer monitors it and you should not hesitate to ask for help, feedback and general input on issues there. It also helps a lot in keeping track of who is working on what.
 
 
