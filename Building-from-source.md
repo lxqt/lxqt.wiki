@@ -135,42 +135,42 @@ zypper install bash libstatgrab-devel alsa-devel libpulse-devel libsensors4-deve
 In order to meet all mutual dependencies the various components have to be compiled in a particular order which is summed up below.
 
 #### 0
-* [lxqt-build-tools](https://github.com/lxde/lxqt-build-tools)
+* [lxqt-build-tools](https://github.com/lxqt/lxqt-build-tools)
 
 #### I
-* [libqtxdg](https://github.com/lxde/libqtxdg)
+* [libqtxdg](https://github.com/lxqt/libqtxdg)
 
 #### II   
-* [liblxqt](https://github.com/lxde/liblxqt)
-* [libsysstat](https://github.com/lxde/libsysstat)
+* [liblxqt](https://github.com/lxqt/liblxqt)
+* [libsysstat](https://github.com/lxqt/libsysstat)
 
 #### III    
-* [compton-conf](https://github.com/lxde/compton-conf)
-* [libfm-qt](https://github.com/lxde/libfm-qt)
-* [lxqt-l10n](https://github.com/lxde/lxqt-l10n)* (if not build with the single components)
-* [lxqt-themes](https://github.com/lxde/lxqt-themes)
-* [lxqt-qtplugin](https://github.com/lxde/lxqt-qtplugin)
-* [pavucontrol-qt](https://github.com/lxde/pavucontrol-qt)
-* [qtermwidget](https://github.com/lxde/qtermwidget)
+* [compton-conf](https://github.com/lxqt/compton-conf)
+* [libfm-qt](https://github.com/lxqt/libfm-qt)
+* [lxqt-l10n](https://github.com/lxqt/lxqt-l10n)* (if not build with the single components)
+* [lxqt-themes](https://github.com/lxqt/lxqt-themes)
+* [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin)
+* [pavucontrol-qt](https://github.com/lxqt/pavucontrol-qt)
+* [qtermwidget](https://github.com/lxqt/qtermwidget)
 
 #### IV  
-* [lximage-qt](https://github.com/lxde/lximage-qt)
-* [lxqt-about](https://github.com/lxde/lxqt-about)
-* [lxqt-admin](https://github.com/lxde/lxqt-admin)
-* [lxqt-config](https://github.com/lxde/lxqt-config)
-* [lxqt-globalkeys](https://github.com/lxde/lxqt-globalkeys)
-* [lxqt-notificationd](https://github.com/lxde/lxqt-notificationd)
-* [lxqt-openssh-askpass](https://github.com/lxde/lxqt-openssh-askpass)
-* [lxqt-policykit](https://github.com/lxde/lxqt-policykit)
-* [lxqt-session](https://github.com/lxde/lxqt-session)
-* [lxqt-sudo](https://github.com/lxde/lxqt-sudo)
-* [pcmanfm-qt](https://github.com/lxde/pcmanfm-qt)
-* [qterminal](https://github.com/lxde/qterminal)
+* [lximage-qt](https://github.com/lxqt/lximage-qt)
+* [lxqt-about](https://github.com/lxqt/lxqt-about)
+* [lxqt-admin](https://github.com/lxqt/lxqt-admin)
+* [lxqt-config](https://github.com/lxqt/lxqt-config)
+* [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys)
+* [lxqt-notificationd](https://github.com/lxqt/lxqt-notificationd)
+* [lxqt-openssh-askpass](https://github.com/lxqt/lxqt-openssh-askpass)
+* [lxqt-policykit](https://github.com/lxqt/lxqt-policykit)
+* [lxqt-session](https://github.com/lxqt/lxqt-session)
+* [lxqt-sudo](https://github.com/lxqt/lxqt-sudo)
+* [pcmanfm-qt](https://github.com/lxqt/pcmanfm-qt)
+* [qterminal](https://github.com/lxqt/qterminal)
 
 #### V   
-* [lxqt-panel](https://github.com/lxde/lxqt-panel)
-* [lxqt-powermanagement](https://github.com/lxde/lxqt-powermanagement)
-* [lxqt-runner](https://github.com/lxde/lxqt-runner)
+* [lxqt-panel](https://github.com/lxqt/lxqt-panel)
+* [lxqt-powermanagement](https://github.com/lxqt/lxqt-powermanagement)
+* [lxqt-runner](https://github.com/lxqt/lxqt-runner)
 
 #### Misc Recommendations  
 * audacious - advanced audio player
@@ -190,7 +190,7 @@ In order to meet all mutual dependencies the various components have to be compi
 
 These groups must be processed in this order but the order of components within the each group does not matter.   
 
-*Repository [lxqt-l10n](https://github.com/lxde/lxqt-l10n) summarizes the localization files of all components maintained by the LXQt project. By default all other components are pulling their translations from this repository at build time so there's no need to build the repository itself. If you do want to compile the repository itself it belongs to group III. For detailed instructions as well as pros and cons see the repository's `README.md`.   
+*Repository [lxqt-l10n](https://github.com/lxqt/lxqt-l10n) summarizes the localization files of all components maintained by the LXQt project. By default all other components are pulling their translations from this repository at build time so there's no need to build the repository itself. If you do want to compile the repository itself it belongs to group III. For detailed instructions as well as pros and cons see the repository's `README.md`.   
 
 All components are compiled using CMake and GNU make.   
 It is strongly advised to do the builds out of source tree.   
@@ -214,7 +214,7 @@ Directory `build` should be outside the directory of the sources. `cmake` and `m
 
 ### Scripts to build in one step
 
-Aside from hosting the main issue tracker repository [lxqt](https://github.com/lxde/lxqt) provides some scripts to compile latest checkouts of the Git `master` development branch of all components in one step.   
+Aside from hosting the main issue tracker repository [lxqt](https://github.com/lxqt/lxqt) provides some scripts to compile latest checkouts of the Git `master` development branch of all components in one step.   
 By default this repository does not contain any source code. Rather, source code is pulled by Git submodules, see below.   
 
 Script `build_all_autotools_projects.sh` is covering all components where code is configured by the autotools, `build_all_cmake_projects.sh` those where it is configured by CMake, `build_all.sh` is just sourcing the other two.   
