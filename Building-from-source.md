@@ -147,7 +147,6 @@ In order to meet all mutual dependencies the various components have to be compi
 #### III    
 * [compton-conf](https://github.com/lxqt/compton-conf)
 * [libfm-qt](https://github.com/lxqt/libfm-qt)
-* [lxqt-l10n](https://github.com/lxqt/lxqt-l10n)* (if not build with the single components)
 * [lxqt-themes](https://github.com/lxqt/lxqt-themes)
 * [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin)
 * [pavucontrol-qt](https://github.com/lxqt/pavucontrol-qt)
