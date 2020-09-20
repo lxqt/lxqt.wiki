@@ -4,5 +4,6 @@ To guarantee sustainability, all services in the LXQt should be accessible by at
 | Service                                  | Developer/maintainer with access                  |
 | ---------------------------------------- | ------------------------------------------------- |
 | SSH for Weblate                          | stefonarch, yan12125                              |
-| Weblate VPS project                      | stefonarch                                        |
+| Weblate Admin                            | luis-pereira, stefonarch, yan12125                |
+| Weblate VPS project on Hetzner           | stefonarch, yan12125                              |
 | IRC voiced                               | yan12125                                          |
