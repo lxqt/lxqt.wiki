@@ -5,3 +5,4 @@ To guarantee sustainability, all services in the LXQt should be accessible by at
 | ---------------------------------------- | ------------------------------------------------- |
 | SSH for Weblate                          | stefonarch, yan12125                              |
 | Weblate VPS project                      | stefonarch                                        |
+| IRC voiced                               | yan12125                                          |
