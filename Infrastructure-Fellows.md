@@ -1,0 +1,7 @@
+To guarantee sustainability, all services in the LXQt should be accessible by at least two currently active LXQt maintainers. Here is a list of each service
+
+
+| Service                                  | Developer/maintainer with access                  |
+| ---------------------------------------- | ------------------------------------------------- |
+| SSH for Weblate                          | stefonarch, yan12125                              |
+| Weblate VPS project                      | stefonarch                                        |
