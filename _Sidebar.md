@@ -27,7 +27,8 @@
 [[Roadmap]]   
 [[Tarballs]]   
 [[Thoughts on Pootle|Thoughts-on-Pootle]]   
-[[TODO for Wayland|TODO-for-Wayland]]
+[[TODO for Wayland|TODO-for-Wayland]]   
+[[Infrastructure Fellows|Infrastructure-Fellows]]   
 
 # Release process
 [[How To Release A New Version of LXQt]]
