@@ -7,3 +7,4 @@ To guarantee sustainability, all services in the LXQt should be accessible by at
 | Weblate Admin                            | luis-pereira, stefonarch, yan12125                |
 | Weblate VPS project on Hetzner           | stefonarch, yan12125                              |
 | IRC voiced                               | yan12125                                          |
+| LXQtBot GitHub account                   | yan12125                                          |
