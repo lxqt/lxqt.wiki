@@ -1,10 +1,11 @@
-To guarantee sustainability, all services in the LXQt should be accessible by at least two currently active LXQt maintainers. Here is a list of each service
+To guarantee sustainability, all services in the LXQt should be accessible by at least two currently active LXQt maintainers. Here is a list of each service.
 
 
 | Service                                  | Developer/maintainer with access                  |
 | ---------------------------------------- | ------------------------------------------------- |
-| SSH for Weblate                          | stefonarch, yan12125                              |
+| SSH for Weblate                          | stefonarch, yan12125,                             |
 | Weblate Admin                            | luis-pereira, stefonarch, yan12125                |
 | Weblate VPS project on Hetzner           | stefonarch, yan12125                              |
+| Domain Client Account on Hetzner         | stefonarch                                        |
 | IRC voiced                               | yan12125                                          |
 | LXQtBot GitHub account                   | yan12125                                          |
