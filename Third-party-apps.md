@@ -1,5 +1,5 @@
 Once you've got LXQt running you may want to look for additional software complementing the desktop environment, in particular if you're new to LXQt, Qt desktop environments or even Linux altogether. So here's an overview what you may want to have a look at.   
-More comprehensive lists of apps can e. g. be found in the wikis of Linux distributions [Arch Linux](https://wiki.archlinux.org/index.php/List_of_applications) or [Manjaro](https://wiki.manjaro.org/index.php?title=List_of_Qt_Applications).   
+More comprehensive lists of apps can e. g. be found in the wikis of Linux distributions [Arch Linux](https://wiki.archlinux.org/index.php/List_of_applications),  [Manjaro](https://wiki.manjaro.org/index.php?title=List_of_Qt_Applications) or [Gentoo](https://wiki.gentoo.org/wiki/Qt_Desktop_applications).   
 
 ## Display managers
 
@@ -21,31 +21,10 @@ Adjust Qt settings from LXQt sessions. https://gitlab.com/Zatherz/lxqt-qt5ct
 
 ### Networking
 
-#### lxqt-connman-applet
-
-Panel plugin (widget) to control [ConnMan](https://01.org/connman). https://github.com/surlykke/lxqt-connman-applet
-
 #### nm-tray
 
 Panel plugin (widget) to control [NetworkManager](https://wiki.gnome.org/Projects/NetworkManager), unlike its preexisting counterparts written in Qt. https://github.com/palinek/nm-tray
 
-### Password storage
-
-#### lxqt_wallet
-
-Application meant to provide kwallet like functionality for LXQt. https://github.com/mhogomchungu/lxqt_wallet
-
-## QtDesktop
-
-The [QtDesktop](https://github.com/QtDesktop) project is an attempt to provide default applications needed in all desktop environments but written in Qt only.   
-
-#### qps
-
-A kind of GUI of binary `ps` and hence a tool to monitor running programs including a way to kill them should they freeze. https://github.com/QtDesktop/qps
-
-#### screengrab
-
-A powerful tool to take and upload screenshots. https://github.com/QtDesktop/screengrab
 
 ## Miscellaneous
 
