@@ -36,7 +36,7 @@ For some infos about how to create a nice looking environment take a look at thi
 You can find the LXQt Logo done by Caig in [his repo](https://github.com/Caig/LXQt-graphics).
 
 # Official themes
-Official themes can be found in the [lxde/lxqt-themes](https://github.com/lxde/lxqt-themes) repository.
+Official themes can be found in the [lxqt/lxqt-themes](https://github.com/lxqt/lxqt-themes) repository.
 
 # Community created themes #
 If you create a theme and put it on GitHub it is recommended to tag it so GitHub creates a release for it once you are finished. Like this users can see what changes you did in a later version and the chances of your theme being added to a distribution are higher.
