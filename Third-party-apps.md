@@ -21,6 +21,12 @@ Adjust Qt settings from LXQt sessions. https://gitlab.com/Zatherz/lxqt-qt5ct
 
 ### Networking
 
+#### cmst - QT GUI for Connman
+
+Cmst provides a graphical user interface to control the connman daemon, including a tray icon.
+https://github.com/andrew-bibb/cmst
+
+
 #### nm-tray
 
 Panel plugin (widget) to control [NetworkManager](https://wiki.gnome.org/Projects/NetworkManager), unlike its preexisting counterparts written in Qt. https://github.com/palinek/nm-tray
