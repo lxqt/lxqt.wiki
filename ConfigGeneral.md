@@ -7,6 +7,22 @@ The main configuration files are
 
 | LXQt component | configuration file |
 |----------------|--------------------|
-| lxqt-panel | panel.conf|
-| lxqt-session | session.conf|
-[to be continued...]
+| lxqt | lxqt.conf |
+| panel | panel.conf|
+| session | session.conf|
+| runner | lxqt-runner.conf |
+| globalkeys | globalkeyshortcuts.conf |
+| powermanagement | lxqt-powermanagement.conf |
+| appearance | lxqt-config-appearance.conf |
+| locale | lxqt-config-locale.conf |
+| filedialog | filedialog.conf |
+| notifications | notifications.conf |
+
+ 
+### Pcmanfm-qt 
+
+User settings are stored in ` ~/.config/pcmanfm-qt/lxqt/`
+
+Custom actions can be created in` ~/.local/share/file-manager/actions/`
+
+For details see [Wiki manjaro](https://www.linuxsecrets.com/manjaro-wiki/index.php%3Ftitle=Custom_Actions_for_PCmanFM-Qt.html). Some custom actions are available [here](https://github.com/stefonarch/custom-actions).
