@@ -149,6 +149,7 @@ In order to meet all mutual dependencies the various components have to be compi
 * [libfm-qt](https://github.com/lxqt/libfm-qt)
 * [lxqt-themes](https://github.com/lxqt/lxqt-themes)
 * [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin)
+* [obconf-qt](https://github.com/lxqt/obconf-qt)
 * [pavucontrol-qt](https://github.com/lxqt/pavucontrol-qt)
 * [qtermwidget](https://github.com/lxqt/qtermwidget)
 
@@ -156,6 +157,7 @@ In order to meet all mutual dependencies the various components have to be compi
 * [lximage-qt](https://github.com/lxqt/lximage-qt)
 * [lxqt-about](https://github.com/lxqt/lxqt-about)
 * [lxqt-admin](https://github.com/lxqt/lxqt-admin)
+* [lxqt-archiver](https://github.com/lxqt/lxqt-archiver)
 * [lxqt-config](https://github.com/lxqt/lxqt-config)
 * [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys)
 * [lxqt-notificationd](https://github.com/lxqt/lxqt-notificationd)
