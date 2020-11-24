@@ -20,5 +20,5 @@ Brief introduction to concepts of the configuration.
 Miscellaneous pages about development.   
 Bug reporting, hints for potential contributors, how to contribute to [[Translation]] as well as some pages collecting ideas about future development.
 
-### How to make a new Release
+#### How to make a new Release
 A very simple guide on how to make a new release. 
