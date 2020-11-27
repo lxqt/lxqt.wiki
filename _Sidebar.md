@@ -21,14 +21,16 @@
 [[Contributing code|Contributing-code]]   
 [[Admin tools|Admin-tools]]   
 [[KF5 usage in LXQt|KF5-usage-in-LXQt]]   
-[[LXQt 0.11|LXQt-0.11]]   
 [[Maintaining a good new dev experience|Maintaining-a-good-new-dev-experience]]   
-[[Release Announcements|Release-Announcements]]   
-[[Roadmap]]   
 [[Tarballs]]   
-[[Thoughts on Pootle|Thoughts-on-Pootle]]   
 [[TODO for Wayland|TODO-for-Wayland]]   
 [[Infrastructure Fellows|Infrastructure-Fellows]]   
 
 # Release process
 [[How To Release A New Version of LXQt]]
+
+# Archived Pages
+[[Release Announcements|Release-Announcements]]   
+[[Thoughts on Pootle|Thoughts-on-Pootle]]   
+[[LXQt 0.11|LXQt-0.11]]  
+[[Roadmap]]   
