@@ -1,6 +1,6 @@
 ## Overview
 
-Since October 2020 the LXQt project uses again an own [Weblate instance](https://translate.lxqt-project.org) for translations. We are working on a solution that include desktop files too on the same platform. Potential translators should choose Weblate as the preferred translation tool.
+As of October 2020 the LXQt Project uses again an [Weblate instance](https://translate.lxqt-project.org) for translations. We are working on a solution that include desktop files too on the same platform. Potential translators should choose Weblate as the preferred translation tool.
 
 Local translations using QtLinguist are possible downloading and re-uploading *.ts files using the Weblate platform. 
 
@@ -9,7 +9,7 @@ Direct Pull Requests to Github for *.ts files are still possible but not recomme
 ## General approach
 
 Create an account on [translate.lxqt-project.org](https://translate.lxqt-project.org/accounts/login/?next=/) or login with your existing Github, Ubuntu, Fedora or OpenSuse account. It is also possible to add suggestions for strings _without_ having any account.
-The LXQt project is split up in 3 groups:
+The LXQt Project is split up in 3 groups:
 
 * [LXQt-Desktop](https://translate.lxqt-project.org/projects/lxqt-desktop): Contains applications and main components.
 * [LXQt-Configuration](https://translate.lxqt-project.org/projects/lxqt-configuration): Groups all configuration settings.
@@ -19,16 +19,15 @@ There can be selected watched projects, preferred languages, email notifications
 
 ## Desktop Entry Files
 
-Those are comprised in distinct components' repositories like the one of PCManFM-Qt where they reside in a folder "translations". Translations are handled by snippets like pcmanfm-qt_de.desktop comprising nothing but the respective translation. 
-At the moment the most reasonable way to edit desktop entry files is forking the repository, using an text editor and making a Pull Request.
+Those are comprised in distinct components' repositories like the one of PCManFM-Qt where they reside in a folder "translations". Translations are handled by snippets like pcmanfm-qt_de.desktop.yaml comprising nothing but the respective translation. 
+Most of the `*desktop.yaml` files are now handled in LXQt Weblate. 
+It is still possible to edit desktop entry files forking the repository, using an text editor and making a Pull Request but it is not recommended.
 
 ### Panel Desktop Entry Files
 
-The names and descriptions of the panel plugins  are *.desktop files  in /lxqt/lxqt-panel/plugin-foo/translations/.
+The names and descriptions of the panel plugins  are *.desktop.yaml files  in /lxqt/lxqt-panel/plugin-foo/translations/.
 
-Translations for some menu categories are *.directory files in /lxqt-panel/menu/translations/.
-
-As mentioned above there is work in progress to use the [LXQt-Menu-Files](https://translate.lxqt-project.org/projects/lxqt-menu/) project on the platform for those translations in future.
+Translations for some menu categories are *.directory.yaml files in /lxqt-panel/menu/translations/
 
 
 ## Language vs. country specific translations
