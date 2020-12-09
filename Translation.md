@@ -2,7 +2,7 @@
 
 As of October 2020 the LXQt Project uses again an [Weblate instance](https://translate.lxqt-project.org) for translations. We are working on a solution that include desktop files too on the same platform. Potential translators should choose Weblate as the preferred translation tool.
 
-Local translations using QtLinguist are possible downloading and re-uploading *.ts files using the Weblate platform. 
+Local translations using QtLinguist are possible downloading and uploading *.ts files using the Weblate platform. 
 
 Direct Pull Requests to Github for *.ts files are still possible but not recommended as they can lead to merge conflicts.
 
@@ -16,6 +16,7 @@ The LXQt Project is split up in 3 groups:
 * [LXQt-Panel](https://translate.lxqt-project.org/projects/lxqt-panel): Translations for the panel and its plugins.
 
 There can be selected watched projects, preferred languages, email notifications and else in the account's profile settings. 
+Please note that for adding language files that are not already present [contacting  administrators](https://translate.lxqt-project.org/contact/) is needed.
 
 ## Desktop Entry Files
 
