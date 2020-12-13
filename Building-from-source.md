@@ -5,7 +5,9 @@ While using precompiled binary packages will be appropriate most of the time com
 If running latest development snapshots is your intent please note that these can be compiled in a very convenient way on Arch Linux using its [AUR](https://aur.archlinux.org) and that corresponding repositories exist in Debian and openSUSE as well, see [[Binary packages|Binary-packages]].   
 
 We'll try to be verbose yet basic knowledge about working on the shell, package management and how to compile using CMake and GNU make is needed. You may just want to give it a try.   
-The descriptions stated below should work on any operating system of the *ix ecosystem, that is on all current Linux distributions as well as on BSD. For now distinct packages of Arch Linux, Debian / Ubuntu, Fedora and openSUSE are stated only. Additional distributions may be added.   
+The descriptions stated below should work on any operating system of the *ix ecosystem, that is on all current Linux distributions as well as on BSD. For now distinct packages of Arch Linux, Debian / Ubuntu, Fedora and openSUSE are stated only. Additional distributions may be added.
+ 
+As for Debian to build the current release 0.16.x Debian version 11 ("bullseye") is mandatory.
 
 ## Prerequisites
 
@@ -26,7 +28,7 @@ pacman --needed -S base-devel cmake git
 #### Debian, Derivates
 
 ```
-apt-get install build-essential cmake git
+apt install build-essential cmake git
 ```
 
 #### Fedora
@@ -57,7 +59,7 @@ pacman --needed -S qt5-base qt5-svg qt5-tools qt5-x11extras
 #### Debian, Derivates
 
 ```
-apt-get install qtbase5-private-dev libqt5svg5-dev qttools5-dev libqt5x11extras5-dev
+apt install qtbase5-private-dev libqt5svg5-dev qttools5-dev libqt5x11extras5-dev libpolkit-qt5-1-dev
 ```
 
 #### Fedora
@@ -109,7 +111,7 @@ pacman --needed -S bash libstatgrab alsa-lib libpulse lm_sensors libconfig mupar
 #### Debian, Derivates (Ubuntu see below)
 
 ```
-apt-get install bash libstatgrab-dev libudev-dev libasound2-dev libpulse-dev libsensors4-dev libconfig-dev libmuparser-dev libupower-glib-dev libpolkit-agent-1-dev libpolkit-qt5-1-dev sudo libexif-dev x11-utils libxss-dev libxcursor-dev libxcomposite-dev libxcb-damage0-dev libxcb-dpms0-dev libxcb-screensaver0-dev libxcb-util0-dev libxkbcommon-x11-dev libdbusmenu-qt5-dev libfm-dev libmenu-cache-dev lxmenu-data gtk-update-icon-cache hicolor-icon-theme xdg-utils xdg-user-dirs oxygen-icon-theme openbox-dev libxi-dev xserver-xorg-input-libinput-dev libxcb-randr0-dev libxdamage-dev libjson-glib-dev libx11-xcb-dev
+apt-get install bash libstatgrab-dev libudev-dev libasound2-dev libpulse-dev libsensors4-dev libconfig-dev libmuparser-dev libupower-glib-dev libpolkit-agent-1-dev libpolkit-qt5-1-dev sudo libexif-dev x11-utils libxss-dev libxcursor-dev libxcomposite-dev libxcb-damage0-dev libxcb-dpms0-dev libxcb-screensaver0-dev libxcb-util0-dev libxkbcommon-x11-dev libdbusmenu-qt5-dev libfm-dev libmenu-cache-dev lxmenu-data gtk-update-icon-cache hicolor-icon-theme xdg-utils xdg-user-dirs oxygen-icon-theme openbox-dev libxi-dev xserver-xorg-input-libinput-dev libxcb-randr0-dev libxdamage-dev libjson-glib-dev libx11-xcb-dev libjson-glib-dev
 ```
 
 #### Ubuntu
