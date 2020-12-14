@@ -26,7 +26,7 @@ Siduction used to provide repositories which could be used on Debian as well ear
 
 #### official repositories
 
-LXQt is available in the official repositories as of Ubuntu 18.04 "Xenial Xerus" and later. Note the current release 0.16 hasn't been included in Ubuntu so far and is expected to be available in 21.10 only. Newest version will be 0.15, available in Lubuntu 21.04.
+LXQt is available in the official repositories as of Ubuntu 18.04 "Xenial Xerus" and later. Note the current release 0.16 hasn't been included in Ubuntu so far and is expected to be available in 21.10 only. Newest version is 0.15, available in Lubuntu 20.10 "Groovy" and 21.04 "Hirsute".
 The metapackages are the same as in Debian.   
 
 #### PPAs
