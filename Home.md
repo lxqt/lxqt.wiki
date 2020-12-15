@@ -1,6 +1,6 @@
 This is the wiki of LXQt which is the fusion of the LXDE-Qt and Razor-qt projects, as well as the continuation of the LXDE project.
 
-For more information visit [our website](https://lxqt.github.io/).   
+For more information visit [our website](https://lxqt-project.org/).   
 Those interested in performance may have a look at this [blogpost](http://blog.lxde.org/?p=1333) by PCMan.   
 
 For now the available pages are sorted into these sections (see sidebar as well):
