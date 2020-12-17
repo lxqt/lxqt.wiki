@@ -179,6 +179,7 @@ In order to meet all mutual dependencies the various components have to be compi
 * audacious - advanced audio player
 * cmst - QT GUI for Connman
 * featherpad - plain text editor
+* gvfs - trash support, mounting with udisks and remote filesystems for PCManFm-Qt
 * juffed - advanced text editor
 * meteo-qt - weather status information
 * nomacs - image viewer
