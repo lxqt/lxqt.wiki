@@ -17,7 +17,7 @@ Next we need to install the dependencies to compile LXQt. These are the build en
 
 ### Build environment
 
-A CMake version ≥ 3.0.2 is required, see documentation of your distribution.   
+A CMake version ≥ 3.1.0 is required, see documentation of your distribution.   
 
 #### Arch Linux
 
