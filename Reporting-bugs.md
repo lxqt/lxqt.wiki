@@ -9,7 +9,6 @@ Some components and applications have their own issue tracker on GitHub:
               libsysstat (https://github.com/lxde/libsysstat/issues),
               menu-cache (https://github.com/lxde/menu-cache/issues)
 * GUI tools, applications:
-              ComptonConf (https://github.com/lxde/compton-conf/issues),
               ObConf-Qt (https://github.com/lxde/obconf-qt/issues),
               PCManFM-Qt (https://github.com/lxde/pcmanfm-qt/issues, note this tracker is covering libfm-qt as well),
               LXImage-Qt (https://github.com/lxde/lximage-qt/issues)
