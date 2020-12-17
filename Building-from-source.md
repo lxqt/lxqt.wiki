@@ -47,7 +47,7 @@ zypper install cmake git
 
 ### Qt
 
-Qt version ≥5.10 is required. This requirement is met by nearly all major Linux distributions so building Qt from source is hardly ever needed any more. On the other hand compiling Qt from its sources isn't exactly a trivial task and not within the scope of this document.   
+Qt version ≥5.12 is required. This requirement is met by nearly all major Linux distributions so building Qt from source is hardly ever needed any more. On the other hand compiling Qt from its sources isn't exactly a trivial task and not within the scope of this document.   
 So if you need to compile Qt you may want to look into the various sources addressing this topic (and optionally tell us about your experience).   
 
 #### Arch Linux
