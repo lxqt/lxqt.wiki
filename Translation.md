@@ -18,7 +18,7 @@ The LXQt Project is split up in 3 groups:
 There can be selected watched projects, preferred languages, email notifications and else in the account's profile settings. 
 Please note that for adding language files that are not already present [contacting  administrators](https://translate.lxqt-project.org/contact/) is needed.
 
-## Desktop Entry Files
+### Desktop Entry Files
 
 Those are comprised in distinct components' repositories like the one of PCManFM-Qt where they reside in a folder "translations". Translations are handled by snippets like pcmanfm-qt_de.desktop.yaml comprising nothing but the respective translation. 
 Most of the `*.desktop.yaml` files are now handled in LXQt Weblate. 
