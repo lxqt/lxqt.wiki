@@ -1,10 +1,15 @@
 # LXQt themes #
 LXQt themes are [qss stylesheets](http://doc.qt.io/qt-4.8/stylesheet.html). They are either located in `/usr/share/lxqt/themes/` or `~/.local/share/lxqt/themes`. User themes are currently not supported. So far the following themes are available:
 * Ambiance
+* Clearlooks
 * Dark
 * Frost
 * Kde-plasma
+* Kvantum
+* Leech
 * Light
+* System
+
 
 Some discussions about themes can be followed [here](https://github.com/lxde/lxqt/issues/572).
 
