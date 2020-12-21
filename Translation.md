@@ -21,7 +21,7 @@ Please note that for adding language files that are not already present [contact
 ### Desktop Entry Files
 
 Those are comprised in distinct components' repositories like the one of PCManFM-Qt where they reside in a folder "translations". Translations are handled by snippets like pcmanfm-qt_de.desktop.yaml comprising nothing but the respective translation. 
-Most of the `*.desktop.yaml` files are now handled in LXQt Weblate. 
+All of the `*.desktop.yaml` files are now handled in LXQt Weblate ("Menu Entry").
 
 * `Name=`: Name displayed in the menu, runner and pcmanfm-qt/applications
 * `GenericName`: Tooltip in the menu, explanation in runner
@@ -31,9 +31,9 @@ It is still possible to edit desktop entry files forking the repository, using a
 
 ### Panel Desktop Entry Files
 
-The names and descriptions of the panel plugins  are *.desktop.yaml files  in /lxqt/lxqt-panel/plugin-foo/translations/.
+The names and descriptions of the panel plugins  are *.desktop.yaml files  in `/lxqt/lxqt-panel/plugin-foo/translations/`.
 
-Translations for some menu categories are *.directory.yaml files in /lxqt-panel/menu/translations/
+Translations for two menu categories are *.directory.yaml files in `/lxqt-panel/menu/translations/`.
 
 
 ## Language vs. country specific translations
