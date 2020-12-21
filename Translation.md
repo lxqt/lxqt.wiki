@@ -35,8 +35,11 @@ The names and descriptions of the panel plugins  are *.desktop.yaml files  in `/
 
 Translations for two menu categories are *.directory.yaml files in `/lxqt-panel/menu/translations/`.
 
+### Credits
 
-## Language vs. country specific translations
+Credits for translations (displayed in LXQt-About) can be inserted in [lxqt/lxqt-about/tree/master/translatorsinfo/translators_XY.info](https://github.com/lxqt/lxqt-about/tree/master/translatorsinfo) by forking the and making a PR.
+
+### Language vs. country specific translations
 
 The Qt translation framework allows for distinguishing language from country specific translations which does have some implications that should get considered by translators.
 
