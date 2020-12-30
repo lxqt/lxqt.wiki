@@ -5,7 +5,7 @@ used.
 
 The main configuration files are
 
-| LXQt component | configuration file |
+| LXQt Component | Configuration File |
 |----------------|--------------------|
 | lxqt | lxqt.conf |
 | panel | panel.conf|
