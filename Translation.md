@@ -59,7 +59,7 @@ This can get handled by Qt Linguist, too (menu `Edit` - `Translation File Settin
 Frequently these aren't needed at all. E. g. German gets spoken in several countries and plenty of differences exist. But these do not affect the technical terms used by LXQt in any way.   
 In Portuguese many of the technical terms used by LXQt are different in Brazil or Portugal, though. Corresponding country specific variants are hence needed.
 
-So first of all a translator should think about the need of country specific translations. Questions can be asked in the Pull Request's comment and be discussed with other native speakers.   
+So first of all a translator should think about the need of country specific translations. Questions can be asked in [Discussions[(https://github.com/lxqt/lxqt/discussions) and so be discussed with other native speakers.   
 If country specific translations aren't needed a single language specific translation like `de` will do (and the next paragraph doesn't matter any longer).
 
 ### Country specific translations vs. system locale
