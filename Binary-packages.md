@@ -1,4 +1,4 @@
-As of Dezember 2020 pre-compiled binary packages are provided by all major Linux distributions.   
+As of December 2020 pre-compiled binary packages are provided by all major Linux distributions.   
 
 Basic knowledge of the respective package management tools is required and not within the scope of this wiki. Please refer to the documentation of the distribution you're using.   
 
