@@ -10,3 +10,5 @@ To guarantee sustainability, all services in the LXQt should be accessible by at
 | DNS Console Hetzner                      | stefonarch, file in /root                         |        
 | IRC voiced                               | yan12125                                          |
 | LXQtBot GitHub account                   | yan12125 stefonarch, file in /root                |                            |
+| Matrix                                   | paulolieuthier                                    |
+| Telegram                                 | telmo2141                                         |
