@@ -11,4 +11,4 @@ To guarantee sustainability, all services in the LXQt should be accessible by at
 | IRC voiced                               | yan12125                                          |
 | LXQtBot GitHub account                   | yan12125 stefonarch, file in /root                |                            |
 | Matrix                                   | paulolieuthier                                    |
-| Telegram                                 | telmo2141                                         |
+| Telegram                                 | telmo1241                                         |
