@@ -8,9 +8,10 @@ To guarantee sustainability, all services in the LXQt should be accessible by at
 | Weblate VPS project on Hetzner           | stefonarch, yan12125                              |
 | Domain Client Account on Hetzner         | stefonarch, file in /root                         |
 | DNS Console Hetzner                      | stefonarch, file in /root                         |        
+| Opencollective.com/lxqt                  | yan12125                                          |
 | IRC voiced                               | yan12125                                          |
-| LXQtBot GitHub account                   | yan12125 stefonarch, file in /root                |
-| Matrix                                   | paulolieuthier                                    |
-| Telegram                                 | telmo1241                                         |
-
+| LXQtBot GitHub account                   | yan12125, stefonarch, file in /root               |
+| Matrix                                   | paulolieuthier,                                   |
+| Telegram                                 | telmo1241,                                        |
+| Twitter                                  | tsimonq2,                                         |
 To see current IRC nicknames with `CHANOP` or `MASTER` role, run `/msg chanserv access #lxqt list` and `/msg chanserv access #lxqt-dev list` after connecting to OFTC. The table above only lists active ones.
