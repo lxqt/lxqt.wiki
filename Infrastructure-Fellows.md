@@ -14,4 +14,5 @@ To guarantee sustainability, all services in the LXQt should be accessible by at
 | Matrix                                   | paulolieuthier,                                   |
 | Telegram                                 | telmo1241,                                        |
 | Twitter                                  | tsimonq2,                                         |
+
 To see current IRC nicknames with `CHANOP` or `MASTER` role, run `/msg chanserv access #lxqt list` and `/msg chanserv access #lxqt-dev list` after connecting to OFTC. The table above only lists active ones.
