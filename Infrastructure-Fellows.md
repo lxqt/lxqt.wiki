@@ -7,11 +7,11 @@ To guarantee sustainability, all services in the LXQt should be accessible by at
 | Weblate VPS project on Hetzner     | stefonarch, yan12125                              | https://github.com/lxqt/lxqt/issues/1495       |
 | Domain Client Account on Hetzner   | stefonarch, file in /root                         | https://github.com/lxqt/lxqt/issues/1829       |
 | DNS Console Hetzner                | stefonarch, file in /root                         | https://github.com/lxqt/lxqt/issues/1829       |
-| Opencollective.com/lxqt            | yan12125                                          | https://github.com/lxqt/lxqt/issues/1846       |
+| Opencollective.com/lxqt            | yan12125,telmo1241                                | https://github.com/lxqt/lxqt/issues/1846       |
 | IRC voiced                         | yan12125                                          |                                                |
 | LXQtBot GitHub account             | yan12125, stefonarch, file in /root               | https://github.com/lxqt/lxqt/issues/1495       |
 | Matrix                             | paulolieuthier,                                   | https://github.com/lxqt/lxqt/discussions/1923  |
-| Telegram                           | telmo1241,                                        | https://github.com/lxqt/lxqt/discussions/1949  |
+| Telegram                           | telmo1241,stefonarch,paololieuthier               | https://github.com/lxqt/lxqt/discussions/1949  |
 | Twitter                            | tsimonq2,                                         | https://github.com/lxqt/lxqt/issues/1490#issuecomment-390446909 |
 
 To see current IRC nicknames with `CHANOP` or `MASTER` role, run `/msg chanserv access #lxqt list` and `/msg chanserv access #lxqt-dev list` after connecting to OFTC. The table above only lists active ones.
