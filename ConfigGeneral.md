@@ -23,6 +23,18 @@ The main configuration files are
 
 User settings are stored in ` ~/.config/pcmanfm-qt/lxqt/`
 
+
 Custom actions can be created in` ~/.local/share/file-manager/actions/`
 
-For details see [Wiki manjaro](https://www.linuxsecrets.com/manjaro-wiki/index.php%3Ftitle=Custom_Actions_for_PCmanFM-Qt.html). Some custom actions are available [here](https://github.com/stefonarch/custom-actions).
+More details in [Wiki manjaro](https://www.linuxsecrets.com/manjaro-wiki/index.php%3Ftitle=Custom_Actions_for_PCmanFM-Qt.html). Some custom actions are available [here](https://github.com/stefonarch/custom-actions).
+
+For all details see [PcManFm-qt Wiki](https://github.com/lxqt/pcmanfm-qt/wiki)
+
+
+### PavuControl-qt
+
+User settings are stored in `~/.config/pavucontrol-qt/`
+
+### LXimage-qt
+
+User settings are stored in `~/.config/lximage-qt/`
