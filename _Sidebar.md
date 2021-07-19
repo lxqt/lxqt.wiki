@@ -11,7 +11,8 @@
 # Configuration
 [[General|ConfigGeneral]]   
 [[Launching LXQt sessions|ConfigLaunch]]   
-[[Window managers|ConfigWindowManagers]]   
+[[Window managers|ConfigWindowManagers]]
+[[Screensavers/Locker|ConfigScreensavers]   
 [[Miscellaneous|ConfigMiscellaneous]]   
 [[Themes]]   
 
