@@ -14,9 +14,11 @@ The main configuration files are
 | globalkeys | globalkeyshortcuts.conf |
 | powermanagement | lxqt-powermanagement.conf |
 | appearance | lxqt-config-appearance.conf |
+| monitor | lxqt-config-monitor.conf |
 | locale | lxqt-config-locale.conf |
 | filedialog | filedialog.conf |
 | notifications | notifications.conf |
+| archiver | lxqt-config-archiver.conf |
 
  
 ### Pcmanfm-qt 
