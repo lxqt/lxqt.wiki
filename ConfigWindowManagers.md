@@ -16,8 +16,9 @@ It can be chosen in configuration dialogue [LXQt Session Settings](https://githu
 
 ### Openbox
 
-Configuration is handled by a configuration file [rc.xml](http://openbox.org/wiki/Help:Configuration), the user specific copy of which is normally in `~/.config/openbox/`.   
-LXQt is using a specific copy of this file, see [LXQt specific configuration of window manager Openbox](https://github.com/lxde/lxqt-common#lxqt-specific-configuration-of-window-manager-openbox), and the project is maintaining a GUI [ObConf-Qt](https://github.com/lxde/obconf-qt) to edit this file.   
+Configuration is handled by a configuration file [rc.xml](http://openbox.org/wiki/Help:Configuration), the user specific copy of which is normally found in `~/.config/openbox/`.   
+
+**Note**: Prior to version 0.17 LXQt was using a specific copy of this file` ~/.config/openbox/lxqt-rc.xml` and the project is maintaining a GUI [ObConf-Qt](https://github.com/lxde/obconf-qt) to edit this file. Users using openbox and upgrading to version 0.17 can copy the deprecated file to `~/.config/openbox/rc.xml` in order to preserve their customizations. Keyboard shortcuts can only be edited, added or removed editing `~/.config/openbox/rc.xml`
 
 ### KWin
 
@@ -30,4 +31,12 @@ Three tools are provided to configure this window manager.
 * Window Manager Tweaks: Additional / advanced settings. Binary `xfwm4-tweaks-settings`, desktop entry file `xfce-wmtweaks-settings.desktop`.
 * Workspaces: Configures the virtual desktops. Binary `xfwm4-workspace-settings`, desktop entry file `xfce-workspaces-settings.desktop`.
 
-All desktop entry files mentioned above have by default key `OnlyShowIn=XFCE;` and will thus not be visible in LXQt sessions including the panel's main menu. In order to use these desktop entry files in LXQt sessions remove this line either in the system copy of the files, normally in `/usr/share/applications/`, or in a user specific copy which has to be placed in `~/.local/share/applications/` most of the time.   
+<!--All desktop entry files mentioned above have by default key `OnlyShowIn=XFCE;` and will thus not be visible in LXQt sessions including the panel's main menu. In order to use these desktop entry files in LXQt sessions remove this line either in the system copy of the files, normally in `/usr/share/applications/`, or in a user specific copy which has to be placed in `~/.local/share/applications/` most of the time.   -->
+
+### Other window manager
+
+A comprehensive list can be found in the [Arch Wiki](https://wiki.archlinux.org/title/Window_manager#List_of_window_managers).
+
+### Keyboard shortcuts
+
+Please note that all window manager related shortcuts (raise/lower, maximize/minimize, desktop switching and so on) are handled by their configuration tools or configuration file and not by [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys) and therefore conflicts are possible which will be notified at session startup.
