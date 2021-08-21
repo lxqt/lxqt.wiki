@@ -18,7 +18,7 @@ Plugins can be configured either by right click or by Panel Settings → Plugin 
 
 #### Plugin-keyboard indicator
 
-It is possible to show country flags instead of the  ISO code  for the keyboard layout installing `iso-flags-svg` or `iso-flags-png` if provided by the distribution in use. An independent set can be found [here](https://github.com/hampusborgos/country-flags). The path to the folder containing the flags has to be configured manually. 
+It is possible to show country flags instead of the  ISO code  for the keyboard layout installing `iso-flags-svg` or `iso-flags-png` if provided by the distribution in use. An independent set can be found [here](https://github.com/hampusborgos/country-flags). The path to the folder containing the flags has to be configured manually, example `/usr/share/iso-flags-svg/country-4x3/%1.svg`. 
 
 ### LibreOffice / OpenOffice vs. environment variable SAL_USE_VCLPLUGIN
 
