@@ -10,6 +10,16 @@ These files can be handled manually or from configuration dialogue [LXQt Session
 For an explanation of terms "Global Autostart" and "LXQt Autostart" see section [Autostart](https://github.com/lxqt/lxqt-session/blob/master/README.md#autostart) in the repository's `README.md`.   
 Note this distinction is currently suffering from a problem addressed in issue [lxqt#746](https://github.com/lxqt/lxqt/issues/746).   
 
+### LXQt Panel
+
+Settings are accessible by right click on free space on the panel or its  plugins (except window buttons in task manager) and can be blocked completely checking the last item to prevent accidental changes or removals of plugins.
+
+Plugins can be configured either by right click or by Panel Settings → Plugin → ... icon
+
+#### Plugin-keyboard indicator
+
+It is possible to show country flags instead of the  ISO code  for the keyboard layout installing `iso-flags-svg` or `iso-flags-png` if provided by the distribution in use. An independent set can be found [here](https://github.com/hampusborgos/country-flags). The path to the folder containing the flags has to be configured manually. 
+
 ### LibreOffice / OpenOffice vs. environment variable SAL_USE_VCLPLUGIN
 
 Both office suites do not use one of the well-known widget toolkits like GTK or Qt but stick with their custom "Visual Component*s* Library (VCL)". Integrating with the former is handled by components called `plugins`.   
