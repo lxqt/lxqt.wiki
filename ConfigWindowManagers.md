@@ -22,7 +22,7 @@ Configuration is handled by a configuration file [rc.xml](http://openbox.org/wik
 
 ### KWin
 
-The only GUI to configure KWin in LXQt sessions still is [System Settings](https://userbase.kde.org/System_Settings) of KDE. Unfortunately this represents a drawback of using KWin as a large part of KDE is needed to get this tool to work reasonably in LXQt sessions.   
+The only GUI to configure KWin in LXQt sessions still is [System Settings](https://userbase.kde.org/System_Settings) of KDE. Unfortunately this represents a drawback of using KWin as a large part of KDE is needed to get this tool to work reasonably in LXQt sessions. 
 
 ### Xfwm4
 
@@ -31,7 +31,7 @@ Three tools are provided to configure this window manager.
 * Window Manager Tweaks: Additional / advanced settings. Binary `xfwm4-tweaks-settings`, desktop entry file `xfce-wmtweaks-settings.desktop`.
 * Workspaces: Configures the virtual desktops. Binary `xfwm4-workspace-settings`, desktop entry file `xfce-workspaces-settings.desktop`.
 
-<!--All desktop entry files mentioned above have by default key `OnlyShowIn=XFCE;` and will thus not be visible in LXQt sessions including the panel's main menu. In order to use these desktop entry files in LXQt sessions remove this line either in the system copy of the files, normally in `/usr/share/applications/`, or in a user specific copy which has to be placed in `~/.local/share/applications/` most of the time.   -->
+All desktop entry files mentioned above have by default key `OnlyShowIn=XFCE;` and will thus not be visible in LXQt sessions when using kwin including the panel's main menu. In order to use these desktop entry files in LXQt sessions remove this line either in the system copy of the files, normally in `/usr/share/applications/`, or in a user specific copy which has to be placed in `~/.local/share/applications/` most of the time. 
 
 ### Other window manager
 
@@ -39,4 +39,6 @@ A comprehensive list can be found in the [Arch Wiki](https://wiki.archlinux.org/
 
 ### Keyboard shortcuts
 
-Please note that all window manager related shortcuts (raise/lower, maximize/minimize, desktop switching and so on) are handled by their configuration tools or configuration file and not by [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys) and therefore conflicts are possible which will be notified at session startup.
+Please note that all window manager related shortcuts (raise/lower, maximize/minimize, desktop switching and so on) are handled by their configuration tools or configuration file and not by [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys) and therefore conflicts are possible which will be notified at session startup. 
+
+Please note that assigning Super_L ("Windows" key) for opening the main menu in the panel or switching keyboard layout disables the use of this key as a modifier, disabling eventually some of the default keybindings in the window manager.
