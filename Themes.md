@@ -13,7 +13,7 @@ LXQt themes are [qss stylesheets](http://doc.qt.io/qt-4.8/stylesheet.html). They
 
 
 Some discussions about themes can be followed [here](https://github.com/lxde/lxqt/issues/572). 
-Please note that using "system" theme with the Qt widget styles breeze, oxygen or qtcurve  results in uncut text in taskmanager buttons.
+Please note that using "System" theme with Qt widget styles Breeze, Oxygen or Qtcurve results in uncut text in task manager buttons.
 
 
 
@@ -39,8 +39,8 @@ For theming Qt you need to create Qt widget themes. So far the following are ava
 You can install Qt widget themes using your package manager.
 
 # Theming the environment #
-* Palette colors can be modified in lxqt-appearence > appearance. In themes like Frost, Dark and Light palette colors are used at some extent.
-* Window decoration, titlebar, buttons can be configured in the settings of the Window Manager in use.
+* Palette colors can be modified in lxqt-config-appearence > Widget Style > Qt Palette. In themes like Frost, Dark and Light palette colors are used at some extent.
+* Window decoration, titlebar and window buttons can be configured in the settings of the Window Manager in use.
 
 
 For some infos about how to create a nice looking environment take a look at this [Manjaro Wiki entry](https://wiki.manjaro.org/index.php/LXQt#Theming).
