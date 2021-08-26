@@ -1,4 +1,4 @@
-# LXQt themes #
+## LXQt themes
 LXQt themes are [qss stylesheets](http://doc.qt.io/qt-4.8/stylesheet.html). They are either located in `/usr/share/lxqt/themes/` or `~/.local/share/lxqt/themes`. User themes are currently not supported. So far the following themes are available:
 * Ambiance
 * Clearlooks
@@ -26,7 +26,7 @@ If anybody is interested in how the environment would look without a custom them
 
 Then choose the Notheme in `lxqt-config-appearance`.
 
-# Qt #
+## Qt 
 For theming Qt you need to create Qt widget themes. So far the following are available:
 * Breeze
 * Oxygen
@@ -38,20 +38,32 @@ For theming Qt you need to create Qt widget themes. So far the following are ava
 
 You can install Qt widget themes using your package manager.
 
-# Theming the environment #
+## Theming the environment #
 * Palette colors can be modified in lxqt-config-appearence > Widget Style > Qt Palette. In themes like Frost, Dark and Light palette colors are used at some extent.
 * Window decoration, titlebar and window buttons can be configured in the settings of the Window Manager in use.
 
 
 For some infos about how to create a nice looking environment take a look at this [Manjaro Wiki entry](https://wiki.manjaro.org/index.php/LXQt#Theming).
 
-# Icons and Artwork #
+## Icons and Artwork #
 You can find the LXQt Logo done by Caig in [his repo](https://github.com/Caig/LXQt-graphics).
 
-# Official themes
+Icon sets can be installed using the package manager of the distribution. Suitable among others are
+* Papirus, Papirus Dark, Papirus Light
+* Breeze, Breeze Dark
+* Oxygen
+* Faenza, Faenza Dark
+* Tangerine
+* Tango
+
+### GTK2/3 Themes
+
+To achieve unified look between Qt and  GTK applications installing corresponding gtk themes (example breeze-gtk-theme) is recommended. The GTK themes can be set in lxqt-config-appearance > Widget Style > Set GTK Themes.
+
+## Official themes
 Official themes can be found in the [lxqt/lxqt-themes](https://github.com/lxqt/lxqt-themes) repository.
 
-# Community created themes #
+## Community created themes #
 If you create a theme and put it on GitHub it is recommended to tag it so GitHub creates a release for it once you are finished. Like this users can see what changes you did in a later version and the chances of your theme being added to a distribution are higher.
 
 * [lush](https://github.com/Val67/lush-lxqt-theme) by @Val67
@@ -66,5 +78,5 @@ If you create a theme and put it on GitHub it is recommended to tag it so GitHub
 
 Some of them can be found in the opendesktop.org category [LXQt Themes](https://www.opendesktop.org/browse/cat/446/).
 
-# Press
+## Press
 [pcsuggest](https://www.pcsuggest.com/best-lxqt-themes/) has an article about LXQt themes which also mentions a few other ones.
