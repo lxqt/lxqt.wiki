@@ -58,7 +58,7 @@ Icon sets can be installed using the package manager of the distribution. Suitab
 
 ### GTK2/3 Themes
 
-To achieve unified look between Qt and  GTK applications installing corresponding gtk themes (example breeze-gtk-theme) is recommended. The GTK themes can be set in lxqt-config-appearance > Widget Style > Set GTK Themes.
+To achieve uniformed look between Qt and  GTK applications installing corresponding gtk themes (example breeze-gtk-theme) is recommended. The GTK themes can be set in lxqt-config-appearance > Widget Style > Set GTK Themes.
 
 ## Official themes
 Official themes can be found in the [lxqt/lxqt-themes](https://github.com/lxqt/lxqt-themes) repository.
