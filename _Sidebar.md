@@ -14,7 +14,7 @@
 [[Window managers|ConfigWindowManagers]]  
 [[Screensavers/Locker|ConfigScreensavers]]     
 [[Miscellaneous|ConfigMiscellaneous]]   
-[[Themes]]   
+[[Theming|Theming]]   
 
 # Development
 [[Reporting bugs|Reporting-bugs]]   
