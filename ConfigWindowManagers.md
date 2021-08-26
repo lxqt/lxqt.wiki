@@ -41,4 +41,4 @@ A comprehensive list can be found in the [Arch Wiki](https://wiki.archlinux.org/
 
 Please note that all window manager related shortcuts (raise/lower, maximize/minimize, desktop switching and so on) are handled by their configuration tools or configuration file and not by [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys) and therefore conflicts are possible which will be notified at session startup. 
 
-Please note that assigning Super_L ("Windows" key) for opening the main menu in the panel or switching keyboard layout disables the use of this key as a modifier, disabling eventually some of the default keybindings in the window manager.
+Please note that assigning Super_L ("Windows" or "Meta" key) for opening the main menu in the panel or switching keyboard layout disables the use of this key as a modifier, disabling eventually some of the default keybindings in the window manager.
