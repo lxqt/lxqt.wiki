@@ -14,6 +14,11 @@ window_manager=xfwm4
 
 It can be chosen in configuration dialogue [LXQt Session Settings](https://github.com/lxde/lxqt-session#lxqt-session-settings) of [lxqt-session](https://github.com/lxde/lxqt-session).
 
+### Known Window Managers
+
+Listed in '/usr/share/lxqt/windowmanagers.conf' shipped by in [LXQt Session](https://github.com/lxqt/lxqt-session/blob/master/config/windowmanagers.conf) and will be shown in Session Settings > Window Manager. Window manager not listed can be set by their path.
+### Keyboard Shortcuts
+
 Window manager related shortcuts (raise/lower, maximize/minimize, desktop and window switching and else) are handled by their configuration and not by [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys). Therefore conflicts are possible, some of them will be notified at session startup. Avoiding identical shortcuts is recommended.
 
 **Note**: Assigning Super_L ("Windows" or "Meta" key) for opening the main menu in the panel or switching keyboard layout disables the use of this key as a modifier, disabling eventually some of the default keybindings in the window manager in use.
