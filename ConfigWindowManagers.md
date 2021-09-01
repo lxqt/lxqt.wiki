@@ -14,10 +14,10 @@ window_manager=xfwm4
 
 It can be chosen in configuration dialogue [LXQt Session Settings](https://github.com/lxde/lxqt-session#lxqt-session-settings) of [lxqt-session](https://github.com/lxde/lxqt-session).
 
-### Known Window Managers
+#### Known Window Managers
 
 Listed in `/usr/share/lxqt/windowmanagers.conf` shipped by in [LXQt Session](https://github.com/lxqt/lxqt-session/blob/master/config/windowmanagers.conf) and if installed are shown in _Session Settings > Window Manager_. Window manager not listed can be set by their path.
-### Keyboard Shortcuts
+#### Keyboard Shortcuts
 
 Window manager related shortcuts (raise/lower, maximize/minimize, desktop and window switching and else) are handled by their configuration and not by [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys). Therefore conflicts are possible, some of them will be notified at session startup. Avoiding identical shortcuts is recommended.
 
