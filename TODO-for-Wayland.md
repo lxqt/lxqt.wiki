@@ -10,3 +10,4 @@ System tray | lxqt-panel's tray | -
 Set cursor theme | lxqt-config-input | -
 Global shortcuts | lxqt-globalkeys | -
 Take screenshots | lximage-qt | -
+Global shortcut for drop-down terminals | qterminal | -
