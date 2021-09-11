@@ -83,3 +83,22 @@ E. g. if two translations `pt_BR` and `pt` are available and a system's locale i
 
 As a consequence a country agnostic translation like `pt` should be provided even if country specific translations are basically needed as long as not all of them are available yet.   
 This should be done in order to have a fallback as depicted above. It's still better to use a translation that eventually doesn't fit the country of a running system's locale than no translation at all resulting in an English GUI.
+
+### Resolving Weblate rebase failures
+
+For most LXQt repositories on GitHub, a [webhook](https://docs.github.com/en/developers/webhooks-and-events/webhooks/about-webhooks) is configured so that the Weblate server receives notifications about new commits of a repository from GitHub.
+Weblate will rebase local commits on top of the latest upstream (GitHub) commit.
+
+However, from time to time, rebase failed [for various reasons](https://github.com/lxqt/lxqt/issues/1919).
+Rebase failures can be fixed by logging onto the server via SSH and fix commits with the `git` command.
+The Weblate documentation also mentions the `wlc` command line tool, but I haven't not tried it out yet.
+
+Here are steps about fixing failures via SSH:
+
+1. `ssh weblate@translate.lxqt-project.org` (ask [stefonarch](https://github.com/stefonarch) or [yan12125](https://github.com/yan12125) for SSH access)
+2. `cd data/vcs/<git path>`.
+    Here the git path can be checked from the _Repository containing Weblate translations_ field on the _Repository Maintenance_ page on the Weblate website.
+    For example, on https://translate.lxqt-project.org/projects/lxqt-configuration/lxqt-admin-user-menu-entry/#repository, it is shown that the git path is `lxqt-configuration/lxqt-admin-user`.
+    Note that for [linked components](https://docs.weblate.org/en/latest/vcs.html#weblate-internal-urls), the git path can be different from the URL.
+3. Resolve rebase failures (**needs more explanation**)
+4. Hit the _Rebase_ button on the _Repository Maintenance_ page, and the Weblate component (as long as linked ones) will be unlocked.
