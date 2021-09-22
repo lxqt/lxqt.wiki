@@ -1,7 +1,28 @@
-As of December 2020 pre-compiled binary packages are provided by all major Linux distributions.   
+As of June 2021 pre-compiled binary packages are provided by all major Linux distributions.   
 
 Basic knowledge of the respective package management tools is required and not within the scope of this wiki. Please refer to the documentation of the distribution you're using.   
 
+|Distribution|Version of LXQt|
+|---|---|
+|ALT Linux|0.17.0|
+|Arch Linux / Manjaro|0.17.0|
+|Artix|0.17.0|
+|Debian|0.16.0 (Bullseye)|
+|Devuan|0.15.0 (Devuan 3) / 0.16.0 (Devuan 4*)|
+|Ubuntu|0.16.0 (Ubuntu 21.04) / 0.17.0 (Ubuntu 21.10*)|
+|Fedora|0.17.0|
+|FreeBSD|0.17.0|
+|Gentoo|0.17.0|
+|Mageia|0.16.0|
+|OpenMandriva|0.17.0|
+|openSUSE|0.17.0|
+|ROSA Linux|0.14.0|
+|Void Linux|0.17.0|
+
+*-Not yet released
+
+***If your distribution has an older package version, please do not report bugs on Github, but rather on their respective bug trackers.
+If you want the latest LXQt on such a distro you can build it using the instructions [here](https://github.com/lxqt/lxqt/wiki/Building-from-source).***
 ## Arch Linux
 
 The stable release is available in community repo, packages' names are the same as upstream. A group `lxqt` exists and pulls all relevant ones.
@@ -16,7 +37,7 @@ Nearly identical as Arch Linux. Note that prebuilt packages from the archlinuxcn
 
 ### Debian
 
-The stable release of LXQt 0.14.x is available in Debian's official repositories as of Debian 10 "buster". There are metapackages `lxqt-core` providing core features and `lxqt` providing LXQt as a whole plus some additional applications.   
+The stable release of LXQt 0.16.x is available in Debian's official repositories as of Debian 11 "bullseye". There are metapackages `lxqt-core` providing core features and `lxqt` providing LXQt as a whole plus some additional applications.   
 
 ### Siduction
 
@@ -37,6 +58,10 @@ At the moment no ppa repositories are recommended, existing ones are outdated.
 
 LXQt is included in the official repositories. A corresponding group "lxqt" is available as well.   
 
+## FreeBSD
+
+LXQt is available in the official repositories. You can find information about installing [here](https://wiki.freebsd.org/LXQt).
+
 ## Gentoo
 
 LXQt stable is available in official portage tree (gentoo repository). To install, "emerge lxqt-meta".   
@@ -44,17 +69,14 @@ ebuild files for git snapshots can be found in qt overlay. If you need, do "laym
 
 ## Mageia
 
-A meta-package to install LXQt on Mageia's latest release can be found on [http://mageia.madb.org/package/show/application/0/name/task-lxqt](http://mageia.madb.org/package/show/application/0/name/task-lxqt).   
+A meta-package to install LXQt on Mageia's latest release can be found [here](http://mageia.madb.org/package/show/application/0/name/task-lxqt).   
 
 ## ROSA Linux
 
 LXQt is available in ROSA Desktop Fresh as of R6. From a running instance LXQt can be installed by `task-lxqt`, ISO images providing LXQt are available, too. See https://wiki.rosalab.ru/en/index.php/LXQt.   
 
-## Slackware
-
-SlackBuilds for git snapshots are available on Ponce's `slackbuilds.org` fork for -current (https://github.com/Ponce/slackbuilds). `AlienBob`'s repository (http://taper.alienbase.nl/mirrors/people/alien/slackbuilds/lxqt/) also offers 14.1 and -current binary packages for the latest stable 0.7.0 release and an unified SlackBuild for building all components from source.   
-
 ## openSUSE
 
 Stable versions are maintained in `X11:LXQt` and included in openSUSE Leap 42.1 and Tumbleweed. LXQt can be installed via the LXQt pattern: `zypper in -t pattern lxqt`, or via clicking on the pattern in YaST Sofware or by installing every component individually. More information can be found in the [openSUSE Wiki](https://en.opensuse.org/LXQT).   
 Git snapshots are available in `X11:LXQt:git`.   
+
