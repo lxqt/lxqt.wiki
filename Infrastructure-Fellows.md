@@ -8,7 +8,7 @@ To guarantee sustainability, all services in the LXQt should be accessible by at
 | Domain Client Account on Hetzner   | stefonarch, file in /root                         | https://github.com/lxqt/lxqt/issues/1829       |
 | DNS Console Hetzner                | stefonarch, file in /root                         | https://github.com/lxqt/lxqt/issues/1829       |
 | Opencollective.com/lxqt            | yan12125,telmo1241                                | https://github.com/lxqt/lxqt/issues/1846       |
-| IRC voiced                         | yan12125                                          |                                                |
+| IRC MASTER                         | yan12125                                          |                                                |
 | LXQtBot GitHub account             | yan12125, stefonarch, file in /root               | https://github.com/lxqt/lxqt/issues/1495       |
 | Matrix                             | paulolieuthier, stefonarch                         | https://github.com/lxqt/lxqt/discussions/1923  |
 | Telegram                           | telmo1241,stefonarch,paololieuthier               | https://github.com/lxqt/lxqt/discussions/1949  |
