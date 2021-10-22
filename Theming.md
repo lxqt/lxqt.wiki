@@ -15,6 +15,8 @@ LXQt themes are [qss stylesheets](http://doc.qt.io/qt-4.8/stylesheet.html). They
 Some discussions about themes can be followed [here](https://github.com/lxde/lxqt/issues/572). 
 Please note that using "System" theme with Qt widget styles Breeze, Oxygen or Qtcurve results in uncut text in task manager buttons.
 
+For transparency in some themes a compositor is needed. Only Breeze, Oxygen and Kvantum widget styles support transparency in all panel menus.
+
 
 
 If anybody is interested in how the environment would look without a custom theme, create the following files (if \<prefix\> is /usr):
