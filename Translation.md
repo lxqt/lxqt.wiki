@@ -102,3 +102,9 @@ Here are steps about fixing failures via SSH:
     Note that for [linked components](https://docs.weblate.org/en/latest/vcs.html#weblate-internal-urls), the git path can be different from the URL.
 3. Resolve rebase failures (**needs more explanation**)
 4. Hit the _Rebase_ button on the _Repository Maintenance_ page, and the Weblate component (as long as linked ones) will be unlocked.
+
+### Refresh the GitHub token for Weblate
+
+1. Login to LXQtBot GitHub account and [regenerate a token](https://github.blog/2021-04-05-behind-githubs-new-authentication-token-formats/)
+2. Update `GITHUB_TOKEN = ` line in `~/settings.py` and `oauth_token: ` line in `~/.config/hub`
+3. Restart the Weblate service by `sudo systemctl reload celery-weblate.service`
