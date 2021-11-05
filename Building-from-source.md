@@ -147,7 +147,6 @@ In order to meet all mutual dependencies the various components have to be compi
 * [libsysstat](https://github.com/lxqt/libsysstat)
 
 #### III    
-* [compton-conf](https://github.com/lxqt/compton-conf)
 * [libfm-qt](https://github.com/lxqt/libfm-qt)
 * [lxqt-themes](https://github.com/lxqt/lxqt-themes)
 * [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin)
