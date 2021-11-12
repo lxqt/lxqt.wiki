@@ -174,6 +174,7 @@ In order to meet all mutual dependencies the various components have to be compi
 * [lxqt-powermanagement](https://github.com/lxqt/lxqt-powermanagement)
 * [lxqt-runner](https://github.com/lxqt/lxqt-runner)
 
+<!-- this is out of place here 
 #### Misc Recommendations  
 * audacious - advanced audio player
 * cmst - QT GUI for Connman
@@ -185,15 +186,14 @@ In order to meet all mutual dependencies the various components have to be compi
 * [qlipper](https://github.com/pvanek/qlipper) - clipboard manager
 * [qps](https://github.com/QtDesktop/qps) - process manager
 * quassel - distributed IRC client
-* [screengrab](https://github.com/QtDesktop/screengrab) (depends on QtXdg) - screenshot tool
 * sddm - X11 and Wayland display manager (QML-based)
 * sddm-config-editor
 * trojita - IMAP e-mail client
-* vokoscreen - screencast creator
+* vokoscreen - screencast creator 
 
-These groups must be processed in this order but the order of components within the each group does not matter.   
+-->
 
-*Repository [lxqt-l10n](https://github.com/lxqt/lxqt-l10n) summarizes the localization files of all components maintained by the LXQt project. By default all other components are pulling their translations from this repository at build time so there's no need to build the repository itself. If you do want to compile the repository itself it belongs to group III. For detailed instructions as well as pros and cons see the repository's `README.md`.   
+These groups must be processed in this order but the order of components within the each group does not matter.     
 
 All components are compiled using CMake and GNU make.   
 It is strongly advised to do the builds out of source tree.   
