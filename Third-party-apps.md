@@ -34,18 +34,17 @@ Panel plugin (widget) to control [NetworkManager](https://wiki.gnome.org/Project
 
 ## Miscellaneous
 
-#### Qlipper
-
-Clipboard management. https://github.com/pvanek/qlipper
-
-#### QDirStat
-
-Qt-based directory statistics. KDirStat without any KDE. https://github.com/shundhammer/qdirstat
-
-#### Qarma
-
-A Qt utility for displaying dialog boxes from shell scripts or command line. https://github.com/luebking/qarma
-
-#### qvkbd
-
-A virtual keyboard written in Qt. https://github.com/KivApple/qvkbd
+* **Qlipper**  - Clipboard management. https://github.com/pvanek/qlipper
+* **QDirStat** -  Qt-based directory statistics. KDirStat without any KDE. https://github.com/shundhammer/qdirstat
+* **Qarma**  - Qt utility for displaying dialog boxes from shell scripts or command line. https://github.com/luebking/qarma
+* **qvkbd**  - virtual keyboard written in Qt. https://github.com/KivApple/qvkbd
+* **audacious** - Advanced audio player
+* **featherpad** -  Text editor with many features
+* **juffed** - Advanced text editor
+* **gvfs** - Trash support, mounting with udisks and remote filesystems for PCManFm-Qt
+* **meteo-qt** - Weather status information
+* **nomacs** - Image viewer
+* **qlipper**] - Clipboard manager
+* **quassel** - Distributed IRC client
+* **trojita** - IMAP e-mail client
+* **vokoscreen** - Screencast creator 
