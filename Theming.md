@@ -44,7 +44,7 @@ You can install Qt widget themes using your package manager.
 ## Theming the environment #
 
 * Qt Palette colors can be modified in lxqt-config-appearence > Widget Style > Qt Palette. In themes like Frost, Dark and Light palette colors are used at some extent. In LXQt 1.0.0 and later customized palettes can be saved and loaded; they are saved in `~/.local/share/lxqt/palettes/` .
-* Window decoration, titlebar and window buttons can be configured in the settings of the  in use.
+* Window decoration, titlebar and window buttons can be configured in the settings of the [window manager](https://github.com/lxqt/lxqt/wiki/ConfigWindowManagers) used.
 
 
 For some infos about how to create a nice looking environment take a look at this [Manjaro Wiki entry](https://wiki.manjaro.org/index.php/LXQt#Theming).
@@ -65,9 +65,11 @@ Icon sets can be installed using the package manager of the distribution. Suitab
 To achieve uniformed look between Qt and  GTK applications installing corresponding gtk themes (example breeze-gtk-theme) is recommended. The GTK themes can be set in lxqt-config-appearance > Widget Style > Set GTK Themes.
 
 ## Official themes
-Official themes can be found in the [lxqt/lxqt-themes](https://github.com/lxqt/lxqt-themes) repository.
+
+Official themes can be found in the [lxqt/lxqt-themes](https://github.com/lxqt/lxqt-themes) repository and they can be used in any LXQt version just downloading the .zip file and unzip the content of the "themes" directory to `~/.local/share/lxqt/themes/`.
 
 ## Community created themes #
+
 If you create a theme and put it on GitHub it is recommended to tag it so GitHub creates a release for it once you are finished. Like this users can see what changes you did in a later version and the chances of your theme being added to a distribution are higher.
 
 * [lush](https://github.com/Val67/lush-lxqt-theme) by @Val67
@@ -79,6 +81,7 @@ If you create a theme and put it on GitHub it is recommended to tag it so GitHub
 * [QTStep Gradient](https://www.opendesktop.org/p/1211693/) by abgr
 * [Debian/Ubuntu themes](https://salsa.debian.org/lxqt-team/lxqt-themes-extra) by @agaida and @tsimonq
 * [arc dark](https://gitlab.com/isseigx/lxqt-arc-dark-theme) by Gabriel Ibáñez
+* [Materia](https://gitlab.com/isseigx/lxqt-materia-theme) by Gabriel Ibáñez
 
 Some of them can be found in the opendesktop.org category [LXQt Themes](https://www.opendesktop.org/browse/cat/446/).
 
