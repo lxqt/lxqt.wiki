@@ -1,12 +1,12 @@
-As of June 2021 pre-compiled binary packages are provided by all major Linux distributions.   
+As of November 2021 pre-compiled binary packages are provided by all major Linux distributions.   
 
 Basic knowledge of the respective package management tools is required and not within the scope of this wiki. Please refer to the documentation of the distribution you're using.   
 
 |Distribution|Version of LXQt|
 |---|---|
-|ALT Linux|0.17.0|
-|Arch Linux / Manjaro|0.17.0|
-|Artix|0.17.0|
+|ALT Linux|1.0.0|
+|Arch Linux / Manjaro|1.0.0|
+|Artix|1.0.0|
 |Debian|0.16.0 (Bullseye)|
 |Devuan|0.15.0 (Devuan 3) / 0.16.0 (Devuan 4*)|
 |Ubuntu|0.16.0 (Ubuntu 21.04) / 0.17.0 (Ubuntu 21.10*)|
@@ -17,7 +17,7 @@ Basic knowledge of the respective package management tools is required and not w
 |OpenMandriva|0.17.0|
 |openSUSE|0.17.0|
 |ROSA Linux|0.14.0|
-|Void Linux|0.17.0|
+|Void Linux|1.0.0|
 
 *-Not yet released
 
@@ -47,7 +47,7 @@ Siduction used to provide repositories which could be used on Debian as well ear
 
 #### official repositories
 
-LXQt is available in the official repositories as of Ubuntu 18.04 "Bionic Beaver" and later. Note the current release 0.17 hasn't been included in Ubuntu so far and is expected to be available in 21.10 only. Newest version is 0.16, available in Lubuntu 21.04 "Hirsute".
+LXQt is available in the official repositories as of Ubuntu 18.04 "Bionic Beaver" and later. Note that the current release 1.0.0 hasn't been included in Ubuntu so far and is expected to be available in 22.04 LTS only. Newest version is 0.17, available in Lubuntu 21.10 "Impish".
 The metapackages are the same as in Debian.   
 
 #### PPAs
