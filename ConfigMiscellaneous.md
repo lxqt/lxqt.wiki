@@ -12,7 +12,7 @@ Note this distinction is currently suffering from a problem addressed in issue [
 
 #### LXQt Modules
 
-Under "Session settings" it is possible to start/stop and enable/disable single modules. Any application which contains `X-LXQt-Module=true` in its `.desktop` file will be handled as a module. This can be useful for applications like compositors (compton or picom) and similar.
+Under "Session settings" it is possible to start/stop and enable/disable single modules. Any application which contains `X-LXQt-Module=true` in its `.desktop` file in `/usr/share/applications` or `~/.local/share/applications` will be handled as a module. This can be useful for applications like compositors (compton or picom) and similar.
 
 ### LXQt Panel
 
