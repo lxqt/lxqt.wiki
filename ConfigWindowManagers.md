@@ -23,6 +23,13 @@ Window manager related shortcuts (raise/lower, maximize/minimize, desktop and wi
 
 **Note**: Assigning Super_L ("Windows" or "Meta" key) for opening the main menu in the panel or switching keyboard layout disables the use of this key as a modifier, disabling eventually some of the default keybindings in the window manager in use.
 
+#### Compositor
+
+For desktop effects, shadows, transparency and else a compositor has to be enabled. Kwin and Xfwm4 provide their own compositor, for openbox or other Window Managers 'picom' (active fork of compton) can be used.
+
+A configuration tool for picom is in development: [https://github.com/redtide/picom-conf/](picom.conf)
+
+
 ### Openbox
 
 Configuration is handled by a configuration file [rc.xml](http://openbox.org/wiki/Help:Configuration), the user specific copy of which is normally found in `~/.config/openbox/`.   
@@ -76,6 +83,9 @@ Shortcuts can be modified in _Preferences > Window Manager >  Keyboard_ , binary
 
 
 A comprehensive list can be found in the [Arch Wiki](https://wiki.archlinux.org/title/Window_manager#List_of_window_managers).
+
+
+
   
 
 
