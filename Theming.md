@@ -1,5 +1,5 @@
 ## LXQt themes
-LXQt themes are [qss stylesheets](http://doc.qt.io/qt-4.8/stylesheet.html). They are either located in `/usr/share/lxqt/themes/` or `~/.local/share/lxqt/themes`. User themes are currently not supported. So far the following themes are available:
+LXQt themes are [qss stylesheets](http://doc.qt.io/qt-4.8/stylesheet.html). They are either located in `/usr/share/lxqt/themes/` or `~/.local/share/lxqt/themes`. So far the following themes are available:
 * Ambiance
 * Arch Colors
 * Clearlooks
@@ -41,7 +41,13 @@ For theming Qt you need to create Qt widget themes. So far the following are ava
 
 You can install Qt widget themes using your package manager.
 
-## Theming the environment #
+#### Kvantum
+
+If `Kvantum` as Qt Style is selected to achieve an unique overall look the "system" theme can be selected.
+
+Kvantum appearance can be configured in "Kvantum Manager".
+
+## Theming the environment 
 
 * Qt Palette colors can be modified in lxqt-config-appearence > Widget Style > Qt Palette. In themes like Frost, Dark and Light palette colors are used at some extent. In LXQt 1.0.0 and later customized palettes can be saved and loaded; they are saved in `~/.local/share/lxqt/palettes/` .
 * Window decoration, titlebar and window buttons can be configured in the settings of the [window manager](https://github.com/lxqt/lxqt/wiki/ConfigWindowManagers) used.
@@ -56,6 +62,7 @@ Icon sets can be installed using the package manager of the distribution. Suitab
 * Papirus, Papirus Dark, Papirus Light
 * Breeze, Breeze Dark
 * Oxygen
+* Norse
 * Faenza, Faenza Dark
 * Tangerine
 * Tango
