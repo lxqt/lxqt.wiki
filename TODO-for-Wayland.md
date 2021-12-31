@@ -11,3 +11,4 @@ Set cursor theme | lxqt-config-input | -
 Global shortcuts | lxqt-globalkeys | -
 Take screenshots | lximage-qt | -
 Global shortcut for drop-down terminals | qterminal | -
+Absolute positions of windows | lxqt-panel/lxqt-notificationd | [Richard-Rogalski's config files for Sway](https://github.com/Richard-Rogalski/LXQt-and-Sway) give good hints
