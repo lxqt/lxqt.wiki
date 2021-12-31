@@ -1,11 +1,11 @@
 The following features are still X11-only in our codebase:
 
-Feature | Component | Pull request
+Feature | Component | PoC/WIP/Pull request
 ------- | --------- | ------------
 Activate NumLock keyboard modifier | lxqt-session | -
 Set keyboard layout | lxqt-session/lxqt-config | -
 Display keyboard layout | lxqt-panel's kbindicator | -
-Close windows | lxqt-panel's taskbar | -
+Window management (list, maximize/minimize, close,...) | lxqt-panel's taskbar | [Mutter fork for KWindowSystem](https://gitlab.gnome.org/Mark_4158/mutter/-/tree/kwindowsystem), [corresponding KWindowSystem patch](https://invent.kde.org/markx/kwindowsystem)
 System tray | lxqt-panel's tray | -
 Set cursor theme | lxqt-config-input | -
 Global shortcuts | lxqt-globalkeys | -
