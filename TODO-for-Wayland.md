@@ -9,7 +9,7 @@ Window management (list, maximize/minimize, close,...) | lxqt-panel's taskbar | 
 System tray | lxqt-panel's tray | - | -
 Set cursor theme | lxqt-config-input | - | -
 Global shortcuts | lxqt-globalkeys | - | -
-Take screenshots | lximage-qt | - | -
+Take screenshots | lximage-qt/screengrab | - | [Screenshot protocol in xdg-desktop-portal](https://github.com/flatpak/xdg-desktop-portal/blob/master/data/org.freedesktop.portal.Screenshot.xml)
 Global shortcut for drop-down terminals | qterminal | - | -
 Absolute positions of windows | lxqt-panel/lxqt-notificationd | [Richard-Rogalski's config files for Sway](https://github.com/Richard-Rogalski/LXQt-and-Sway) give good hints | [wlr-layer-shell plugin from KDE](https://github.com/KDE/layer-shell-qt)
 Screen/display management | lxqt-config-monitor (via libkscreen) | - | [Disman](https://gitlab.com/kwinft/disman)
