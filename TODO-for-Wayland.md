@@ -11,5 +11,5 @@ Set cursor theme | lxqt-config-input | - | -
 Global shortcuts | lxqt-globalkeys | - | -
 Take screenshots | lximage-qt | - | -
 Global shortcut for drop-down terminals | qterminal | - | -
-Absolute positions of windows | lxqt-panel/lxqt-notificationd | [Richard-Rogalski's config files for Sway](https://github.com/Richard-Rogalski/LXQt-and-Sway) give good hints | -
+Absolute positions of windows | lxqt-panel/lxqt-notificationd | [Richard-Rogalski's config files for Sway](https://github.com/Richard-Rogalski/LXQt-and-Sway) give good hints | [wlr-layer-shell plugin from KDE](https://github.com/KDE/layer-shell-qt)
 Screen/display management | lxqt-config-monitor (via libkscreen) | - | [Disman](https://gitlab.com/kwinft/disman)
