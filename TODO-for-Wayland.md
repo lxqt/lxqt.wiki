@@ -8,8 +8,7 @@ Display keyboard layout | lxqt-panel's kbindicator | - | -
 Window management (list, maximize/minimize, close,...) | lxqt-panel's taskbar | [Mutter fork for KWindowSystem](https://gitlab.gnome.org/Mark_4158/mutter/-/tree/kwindowsystem), [corresponding KWindowSystem patch](https://invent.kde.org/markx/kwindowsystem) | [damianatorrpm's wayfire-plugin_dbus_interface](https://github.com/damianatorrpm/wayfire-plugin_dbus_interface)
 System tray | lxqt-panel's tray | - | -
 Set cursor theme | lxqt-config-input | - | -
-Global shortcuts | lxqt-globalkeys | - | -
+Global shortcuts | lxqt-globalkeys/qterminal (for drop-down terminals) | - | -
 Take screenshots | lximage-qt/screengrab | - | [Screenshot protocol in xdg-desktop-portal](https://github.com/flatpak/xdg-desktop-portal/blob/master/data/org.freedesktop.portal.Screenshot.xml)
-Global shortcut for drop-down terminals | qterminal | - | -
 Absolute positions of windows | lxqt-panel/lxqt-notificationd | [Richard-Rogalski's config files for Sway](https://github.com/Richard-Rogalski/LXQt-and-Sway) give good hints | [wlr-layer-shell plugin from KDE](https://github.com/KDE/layer-shell-qt)
 Screen/display management | lxqt-config-monitor (via libkscreen) | - | [Disman](https://gitlab.com/kwinft/disman)
