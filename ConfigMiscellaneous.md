@@ -18,11 +18,17 @@ Under "Session settings" it is possible to start/stop and enable/disable single 
 
 Settings are accessible by right click on free space on the panel or its  plugins (except window buttons in task manager) and can be blocked completely checking the last item to prevent accidental changes or removals of plugins.
 
-Plugins can be configured either by right click or by Panel Settings → Plugin → ... icon
+Plugins can be configured either by right click or by Panel Settings → Plugin → icon "..."
 
-#### Plugin-keyboard indicator
+#### Plugin Keyboard-Indicator
 
 It is possible to show country flags instead of the  ISO code  for the keyboard layout installing `iso-flags-svg` or `iso-flags-png` if provided by the distribution in use. An independent set can be found [here](https://github.com/hampusborgos/country-flags). The path to the folder containing the flags has to be configured manually, example `/usr/share/iso-flags-svg/country-4x3/%1.svg`. 
+
+#### Add or modify Main Menu Entries
+
+* To  modify an existing menu entry  the application's `.desktop` file can be copied from `/usr/share/applications/` to `~/.local/share/applications/` and then edited. Changes will not be lost on updates.
+* To add a new menu entry `~/.local/share/applications/` can be opened in PcManFM-qt and by Tools → Create Launcher a new entry can be configured.
+
 
 ### LibreOffice / OpenOffice vs. environment variable SAL_USE_VCLPLUGIN
 
