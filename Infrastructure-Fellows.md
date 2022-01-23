@@ -11,7 +11,7 @@ To guarantee sustainability, all services in the LXQt should be accessible by at
 | IRC                                | yan12125 (MASTER), PhaseReverse (boost on IRC, CHANOP) |                                           |
 | LXQtBot GitHub account             | yan12125, stefonarch, file in /root               | https://github.com/lxqt/lxqt/issues/1495       |
 | Matrix                             | paulolieuthier, stefonarch                         | https://github.com/lxqt/lxqt/discussions/1923  |
-| Telegram                           | telmo1241,stefonarch,paololieuthier               | https://github.com/lxqt/lxqt/discussions/1949  |
+| Telegram                           | stefonarch (owner),paololieuthier               | https://github.com/lxqt/lxqt/discussions/1949  |
 | Twitter @LXQtofficial              | tsimonq2   | https://github.com/lxqt/lxqt/issues/1490#issuecomment-390446909<br>https://github.com/lxqt/lxqt/issues/2070 |
 | Twitter @lxqt_project              | stefonarch,                     |https://github.com/lxqt/lxqt/issues/2070#issuecomment-925563975 |
 | VK                                 | shlyakpavel                      | https://github.com/lxqt/lxqt/issues/2070#issuecomment-922707099 |
