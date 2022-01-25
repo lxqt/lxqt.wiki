@@ -59,6 +59,7 @@ For some infos about how to create a nice looking environment take a look at thi
 You can find the LXQt Logo done by Caig in [his repo](https://github.com/Caig/LXQt-graphics).
 
 Icon sets can be installed using the package manager of the distribution. Suitable among others are
+* Paper, Paper-Mono-Dark
 * Papirus, Papirus Dark, Papirus Light
 * Breeze, Breeze Dark
 * Oxygen
