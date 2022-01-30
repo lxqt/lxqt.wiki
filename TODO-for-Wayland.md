@@ -2,8 +2,8 @@ The following features are still X11-only in our codebase:
 
 Feature | Component | PoC/WIP/Pull request | Potentially useful tools/libraries
 ------- | --------- | ------------ |  --------- 
-Activate NumLock keyboard modifier | lxqt-session | - | -
-Set keyboard layout | lxqt-session/lxqt-config | - | -
+Activate NumLock keyboard modifier | lxqt-session | https://github.com/lxqt/lxqt-session/pull/368 | -
+Set keyboard layout | lxqt-session/lxqt-config | https://github.com/lxqt/lxqt-session/pull/368 | -
 Display keyboard layout | lxqt-panel's kbindicator | - | -
 Window management (list, maximize/minimize, close,...) | lxqt-panel's taskbar | Patches for LXQt on Mutter - [Mutter](https://gitlab.gnome.org/Mark_4158/mutter/-/tree/kwindowsystem), [KWindowSystem](https://invent.kde.org/markx/kwindowsystem), [qtwayland](https://github.com/Mark-4158/qtwayland), [lxqt-panel](https://github.com/Mark-4158/lwqt-panel) | [damianatorrpm's wayfire-plugin_dbus_interface](https://github.com/damianatorrpm/wayfire-plugin_dbus_interface), [taskmaid, which exports wlr-foreign-toplevel via D-Bus](https://github.com/lilydjwg/taskmaid)
 System tray | lxqt-panel's tray | - | -
