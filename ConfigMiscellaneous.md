@@ -14,6 +14,18 @@ Note this distinction is currently suffering from a problem addressed in issue [
 
 Under "Session settings" it is possible to start/stop and enable/disable single modules. Any application which contains `X-LXQt-Module=true` in its `.desktop` file in `/usr/share/applications` or `~/.local/share/applications` will be handled as a module. This can be useful for applications like compositors (compton or picom) and similar.
 
+#### LXQt Filedialog in GTK Applications
+
+Requires [xdg-desktop-portal-lxqt](https://github.com/lxqt/xdg-desktop-portal-lxqt/).
+
+* Firefox:  In the address bar `about:config`,`widget.use-xdg-desktop-portal` has to be set to `true`.
+* Thunderbird: Preferences > Configuration Editor - as above
+* Other GTK applications can be started with `GTK_USE_PORTAL=1 <application>`
+
+A general use of `GTK_USE_PORTAL=1` in `~/.profile` or `/etc/profile` can lead to issues and
+ is not recommended. Please note that at the moment portals present in  `/usr/share/xdg-desktop-portal/portals/` will be used in alphabetical order.
+
+
 ### LXQt Panel
 
 Settings are accessible by right click on free space on the panel or its  plugins (except window buttons in task manager) and can be blocked completely checking the last item to prevent accidental changes or removals of plugins.
