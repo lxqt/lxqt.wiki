@@ -23,7 +23,7 @@ Requires [xdg-desktop-portal-lxqt](https://github.com/lxqt/xdg-desktop-portal-lx
 * Other GTK applications can be started with `GTK_USE_PORTAL=1 <application>`
 
 A general use of `GTK_USE_PORTAL=1` in `~/.profile` or `/etc/profile` can lead to issues and
- is not recommended. Please note that at the moment portals present in  `/usr/share/xdg-desktop-portal/portals/` will be used in alphabetical order.
+ is not recommended. Please note that [at the moment](https://github.com/flatpak/xdg-desktop-portal/issues/656) portals present in  `/usr/share/xdg-desktop-portal/portals/` will be used in alphabetical order.
 
 
 ### LXQt Panel
