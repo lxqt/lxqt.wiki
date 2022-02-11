@@ -1,4 +1,4 @@
-As of November 2021 pre-compiled binary packages are provided by all major Linux distributions.   
+As of February 2022 pre-compiled binary packages are provided by all major Linux distributions.   
 
 Basic knowledge of the respective package management tools is required and not within the scope of this wiki. Please refer to the documentation of the distribution you're using.   
 
@@ -8,15 +8,14 @@ Basic knowledge of the respective package management tools is required and not w
 |Arch Linux / Manjaro|1.0.0|
 |Artix|1.0.0|
 |Debian|0.16.0 (Bullseye)|
-|Devuan|0.15.0 (Devuan 3) / 0.16.0 (Devuan 4*)|
-|Ubuntu|0.16.0 (Ubuntu 21.04) / 0.17.0 (Ubuntu 21.10)|
+|Devuan|0.16.0 |
+|Ubuntu|0.17.0  (Ubuntu 21.10)|
 |Fedora|0.17.0|
 |FreeBSD|1.0.0|
 |Gentoo|0.17.0|
 |Mageia|0.16.0|
-|OpenMandriva|0.17.0|
-|openSUSE|0.17.0|
-|ROSA Linux|0.14.0|
+|OpenMandriva|1.0.0|
+|openSUSE|1.0.0|
 |Void Linux|1.0.0|
 
 *-Not yet released
