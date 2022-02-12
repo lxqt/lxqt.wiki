@@ -18,10 +18,10 @@ Basic knowledge of the respective package management tools is required and not w
 |openSUSE|1.0.0|
 |Void Linux|1.0.0|
 
-*-Not yet released
 
 ***If your distribution has an older package version, please do not report bugs on Github, but rather on their respective bug trackers.
-If you want the latest LXQt on such a distro you can build it using the instructions [here](https://github.com/lxqt/lxqt/wiki/Building-from-source).***
+If you want the latest LXQt on such a distribution you can build it using the instructions [here](https://github.com/lxqt/lxqt/wiki/Building-from-source).***
+
 ## Arch Linux
 
 The stable release is available in community repo, packages' names are the same as upstream. A group `lxqt` exists and pulls all relevant ones.
