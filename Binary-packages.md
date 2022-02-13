@@ -10,7 +10,7 @@ Basic knowledge of the respective package management tools is required and not w
 |Debian|0.16.0 (Bullseye)|
 |Devuan|0.16.0 |
 |Ubuntu|0.17.0  (Ubuntu 21.10)|
-|Fedora|0.17.0|
+|Fedora|0.17.0; 1.0.0 (Fedora rawhide)|
 |FreeBSD|1.0.0|
 |Gentoo|0.17.0|
 |Mageia|0.16.0|
