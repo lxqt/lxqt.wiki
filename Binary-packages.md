@@ -16,6 +16,7 @@ Basic knowledge of the respective package management tools is required and not w
 |Mageia|0.16.0|
 |OpenMandriva|1.0.0|
 |openSUSE|1.0.0|
+|Rosa Linux|1.0.0|
 |Void Linux|1.0.0|
 
 
@@ -70,9 +71,9 @@ ebuild files for git snapshots can be found in qt overlay. If you need, do "laym
 
 A meta-package to install LXQt on Mageia's latest release can be found [here](http://mageia.madb.org/package/show/application/0/name/task-lxqt).   
 
-<!--## ROSA Linux
+ROSA Linux
 
-LXQt is available in ROSA Desktop Fresh as of R6. From a running instance LXQt can be installed by `task-lxqt`, ISO images providing LXQt are available, too. See https://wiki.rosalab.ru/en/index.php/LXQt.   -->
+LXQt is available in ROSA Desktop Fresh as of R12. From a running instance LXQt can be installed by `task-lxqt`, ISO images providing LXQt are available, too. See http://wiki.rosalab.ru/en/index.php/ROSA_Release.   
 
 ## openSUSE
 
