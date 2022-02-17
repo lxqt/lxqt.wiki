@@ -51,8 +51,10 @@ Keyboard shortcuts can be modified using KDE's `systemsettings`, configuration f
 
 KWin does not distinguish PcManFm-qt windows from the desktop which is drawn by PcManFm-qt. Eventually open file manager windows will therefore not be minimized but only blurred. To have "Show Desktop" fully working following steps are necessary:
 * In `lxqt-globalshortcuts` "Show Desktop" keybinding is disabled
+* No "Show Desktop" plugin on any panel
 * In _KDE Systemsettings > Window Managment > KWin Scripts_ "MinimizeAll" is activated
 * In _KDE Systemsettings > Shortcuts_ searching for "MinimizeAll" a shortcut is set
+
 
 `~/.config/kglobalshortcutsrc`
 
