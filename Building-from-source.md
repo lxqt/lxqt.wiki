@@ -59,7 +59,7 @@ pacman --needed -S qt5-base qt5-svg qt5-tools qt5-x11extras
 #### Debian, Derivates
 
 ```
-apt install qtbase5-private-dev libqt5svg5-dev qttools5-dev libqt5x11extras5-dev libpolkit-qt5-1-dev
+apt install qtbase5-private-dev libqt5svg5-dev qttools5-dev libqt5x11extras5-dev libpolkit-qt5-1-dev libxcb-composite0-dev libxcb-image0-dev libxtst-dev
 ```
 
 #### Fedora
