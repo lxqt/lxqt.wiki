@@ -7,7 +7,7 @@ Let's get you started.
 Due to its modular approach, you do not have to have every bit of LXQt compiled and installed by hand in order to work on it. As long as you have a recent version of [liblxqt](https://github.com/lxde/liblxqt), you can likely use a prepackaged version of LXQt as your day-to-day Desktop Environment. The [Arch Linux AUR](https://aur.archlinux.org/packages/lxqt-desktop-git/) makes this very easy and is the preferred distribution for LXQt developers.
 
 [KDevelop](https://www.kdevelop.org/) is an excellent Qt-based IDE for C++ and due to it being a KDE project, integrates really well with Qt projects.
-However, you will find that you do not necessarily need a full-blown IDE to contribute. Several developers work on LXQt off their favourite text editor - JuffEd, Kate, or even Vim.
+However, you will find that you do not necessarily need a full-blown IDE to contribute. Several developers work on LXQt off their favourite text editor - FeatherPad, JuffEd, Kate, or even Vim.
 
 Say for example you want to contribute to [lxqt-runner](https://github.com/lxde/lxqt-runner). It is as simple as cloning the repository, then running:
 
@@ -32,7 +32,7 @@ Eventually, the developer will recognize your PR as "Good To Merge" ("GTM"). Dep
 
 If you regularly contribute good code and are interested in joining the developer team, you will eventually get commit access. Keep at it!
 
-### New commiter
+### New committer
 Once you got commit access don't run loose.
 Take care to not break something. In case of small changes you can just push them, but if you are not totally sure then rather file a PR and get at least one "GTM" from another developer. For big changes maybe even wait for three *GTMs*.
 
