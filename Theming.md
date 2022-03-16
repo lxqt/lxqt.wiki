@@ -30,7 +30,7 @@ If anybody is interested in how the environment would look without a custom them
 Then choose the Notheme in `lxqt-config-appearance`.
 
 ## Qt 
-For theming Qt you need to create Qt widget themes. So far the following are available:
+Theming Qt is achieved by Qt widget themes. So far the following are available:
 * Breeze
 * Oxygen
 * QtCurve
@@ -39,13 +39,13 @@ For theming Qt you need to create Qt widget themes. So far the following are ava
 * Fusion
 * Kvantum
 
-You can install Qt widget themes using your package manager.
+You can install Qt widget themes using your package manager. `Oxygen` widget theme can cause DND issues from mainmenu to the desktop or the "quicklaunch" panel widget, see [lxqt-panel/issues/1750](https://github.com/lxqt/lxqt-panel/issues/1750).
 
 #### Kvantum
 
-If `Kvantum` as Qt Style is selected to achieve an unique overall look the "system" theme can be selected.
+If `Kvantum` as Qt Style is selected to achieve an unique overall look the `System` theme can be selected.
 
-Kvantum appearance can be configured in "Kvantum Manager".
+Kvantum appearance can be configured in `Kvantum Manager`.
 
 ## Theming the environment 
 
