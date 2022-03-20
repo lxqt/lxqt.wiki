@@ -4,7 +4,7 @@ Let's get you started.
 
 ## Development environment
 
-Due to its modular approach, you do not have to have every bit of LXQt compiled and installed by hand in order to work on it. As long as you have a recent version of [liblxqt](https://github.com/lxde/liblxqt), you can likely use a prepackaged version of LXQt as your day-to-day Desktop Environment. The [Arch Linux AUR](https://aur.archlinux.org/packages/lxqt-desktop-git/) makes this very easy and is the preferred distribution for LXQt developers.
+Due to its modular approach, you do not have to have every bit of LXQt compiled and installed by hand in order to work on it. As long as you have up-to-date git-version of [lxqt-build-tools](https://github.com/lxqt/lxqt-build-tools), [libqtxdg](https://github.com/lxqt/libqtxdg), [liblxqt](https://github.com/lxqt/liblxqt) and [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin) you can likely use a prepackaged version of LXQt as your day-to-day Desktop Environment. The [Arch Linux AUR](https://aur.archlinux.org/packages/lxqt-desktop-git/) makes this very easy and is the preferred way for LXQt developers.
 
 [KDevelop](https://www.kdevelop.org/) is an excellent Qt-based IDE for C++ and due to it being a KDE project, integrates really well with Qt projects.
 However, you will find that you do not necessarily need a full-blown IDE to contribute. Several developers work on LXQt off their favourite text editor - FeatherPad, JuffEd, Kate, or even Vim.
@@ -23,9 +23,9 @@ We use [git](http://git-scm.com/). Our repositories are on [GitHub](https://gith
 
 Still with our earlier lxqt-runner example, let's say you want to implement a new feature.
 
-Your first step should be to see if there is an [existing issue](https://github.com/lxde/lxqt/issues) for it. If there is, make sure to leave a note that you want to work on it.
+Your first step should be to see if there is an [existing issue](https://github.com/lxqt/issues) for it. If there is, make sure to leave a note that you want to work on it.
 Once you have written the code for it, you will have to [fork the repository](https://help.github.com/articles/fork-a-repo/), commit your changes and push them to your fork.
-Your next step will then be to [file a pull request](https://help.github.com/articles/using-pull-requests/) ("PR") with the LXDE repository ("upstream").
+Your next step will then be to [file a pull request](https://help.github.com/articles/using-pull-requests/) ("PR") with the LXQt repository ("upstream").
 There, your changes will be reviewed by a developer and you may be asked to change or fix a few things. You do so by continuing to commit (or modifying existing commits) on your fork, and then running `git push` as you normally would - the pull request will be automatically updated. (Note that if you modified existing commits in your PR, you will have to run `git push --force`.)
 
 Eventually, the developer will recognize your PR as "Good To Merge" ("GTM"). Depending on the size of the changes, it will then be merged straight away or it will require the input of more developers.
@@ -56,16 +56,18 @@ To help getting your changes merged, please make sure your commits are clean!
  * **Tip**: Learn, use and abuse [`git rebase --interactive`](https://help.github.com/articles/about-git-rebase/). It will help you edit, clean and squash your existing commits. There are lots of [excellent tutorials](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase/) on how to use it.
 * Make sure to set your [`git config --global user.name`](https://help.github.com/articles/setting-your-username-in-git/) and [`user.email`](https://help.github.com/articles/setting-your-email-in-git/) so that your real name and email can be available in the commit logs.
 
-## Notes for usage of specific features
+<!--## Notes for usage of specific features
  * We **don't use Qt's [QStringLiteral](http://doc.qt.io/qt-5/qstring.html#QStringLiteral) in plugins**, because QString objects constructed this way can "leak out of plugin boundaries" and cause application crash (Qt < 5.6) or unnecessary memory usage (Qt >= 5.6). See [QTBUG-49061](https://bugreports.qt.io/browse/QTBUG-49061), [Qt discussion](http://lists.qt-project.org/pipermail/development/2015-November/023681.html), [our discussion](https://github.com/lxde/lxqt-panel/pull/256).
+-->
 
 ## Getting help
 
 Feeling lost? Need mentoring? Do not hesitate to ask for help. There are several points of contact, all of which you should monitor if your goal is to be active on LXQt.
 
-* The [lxde-list mailing list](https://lists.sourceforge.net/lists/listinfo/lxde-list). All LXDE and LXQt matters are discussed there, it is both a user and developer list.
-* The [#lxqt channel on OFTC](https://webchat.oftc.net/?channels=#lxqt) and the [#lxqt-dev channel on OFTC](https://webchat.oftc.net/?channels=#lxqt-dev). The former is intended to be a user channel and the latter is for developers.
-* The [LXQt issue tracker](https://github.com/lxde/lxqt/issues) itself. Every developer monitors it and you should not hesitate to ask for help, feedback and general input on issues there. It also helps a lot in keeping track of who is working on what.
-
+<!--
+ * The [lxde-list mailing list](https://lists.sourceforge.net/lists/listinfo/lxde-list). All LXDE and LXQt matters are discussed there, it is both a user and developer list. 
+-->
+* [LXQt Discussions](https://github.com/lxqt/discussions) is monitored by developers. Do not hesitate to ask for help, feedback and general input on issues or planned features there. It can also help a lot in keeping track of who is working on what.
+* The [#lxqt channel on OFTC](https://webchat.oftc.net/?channels=#lxqt), [Telegram](https://t.me/lxqtofficial) or [Matrix](https://matrix.to/#/#lxqt:matrix.org) (which are all bridged among them) and the [#lxqt-dev channel on OFTC](https://webchat.oftc.net/?channels=#lxqt-dev). The former is intended to be a user channel and the latter is for developers.
 
 Good luck!
