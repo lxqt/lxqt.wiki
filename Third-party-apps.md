@@ -17,14 +17,16 @@ in the desktop environment itself (yet).
 
 ### UI
 
+
+#### [sddm-conf]
+
+GUI for editing SDDM configuration.
+
 #### [lxqt-appswitcher]
 
 Alternate application (window) switcher meant to be more configurable and
 featureful than e. g. its counterpart provided by Openbox.
 
-#### [lxqt-qt5ct]
-
-Adjust Qt settings from LXQt sessions.
 
 ### Networking
 
@@ -76,5 +78,6 @@ unlike its preexisting counterparts written in Qt.
 [Quassel]:          https://github.com/quassel/quassel
 [QVKbd]:            https://github.com/KivApple/qvkbd
 [SDDM]:             https://github.com/sddm/sddm
+[sddm-conf]         https://github.com/redtide/sddm-conf
 [Trojita]:          http://trojita.flaska.net/
 [vokoscreen]:       https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html
