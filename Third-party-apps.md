@@ -78,6 +78,6 @@ unlike its preexisting counterparts written in Qt.
 [Quassel]:          https://github.com/quassel/quassel
 [QVKbd]:            https://github.com/KivApple/qvkbd
 [SDDM]:             https://github.com/sddm/sddm
-[sddm-conf]         https://github.com/redtide/sddm-conf
+[sddm-conf]:        https://github.com/redtide/sddm-conf
 [Trojita]:          http://trojita.flaska.net/
 [vokoscreen]:       https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html
