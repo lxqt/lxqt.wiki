@@ -168,6 +168,7 @@ In order to meet all mutual dependencies the various components have to be compi
 * [lxqt-sudo](https://github.com/lxqt/lxqt-sudo)
 * [pcmanfm-qt](https://github.com/lxqt/pcmanfm-qt)
 * [qterminal](https://github.com/lxqt/qterminal)
+* [xdg-desktop-portal-lxqt](https://github.com/lxqt/xdg-desktop-portal-lxqt)
 
 #### V   
 * [lxqt-panel](https://github.com/lxqt/lxqt-panel)
