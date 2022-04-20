@@ -17,4 +17,8 @@ To guarantee sustainability, all services in the LXQt should be accessible by at
 | VK                                 | shlyakpavel                      | https://github.com/lxqt/lxqt/issues/2070#issuecomment-922707099 |
 | Email *@lxqt-project.org           | stefonarch, file in /root                         |                                                |
 
-To see current IRC nicknames with `CHANOP` or `MASTER` role, run `/msg chanserv access #lxqt list` and `/msg chanserv access #lxqt-dev list` after connecting to OFTC. The table above only lists active ones.
+### Handy IRC commands
+
+* To see current IRC nicknames with `CHANOP` or `MASTER` role, run `/msg chanserv access #lxqt list` and `/msg chanserv access #lxqt-dev list` after connecting to OFTC. The table above only lists active ones.
+* Make/cancel myself as OP: `/msg ChanServ op #lxqt yan12125`, `/msg ChanServ deop #lxqt yan12125`
+* Ask ChanServ to change the mode lock (MLOCK) for a channel: `/msg ChanServ set #lxqt-dev MLOCK -ncR+ts`. [Here](https://oftc.net/ChannelModes/) is the list of supported channel modes on OFTC. Note that `/mode` does not work here as channel modes will be reverted immediately by ChanServ once changed.
