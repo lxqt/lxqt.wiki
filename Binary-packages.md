@@ -9,11 +9,12 @@ Basic knowledge of the respective package management tools is required and not w
 |Artix|1.0.0|
 |Debian|0.16.0 (Bullseye)|
 |Devuan|0.16.0 |
-|Ubuntu|0.17.0  (Ubuntu 21.10)|
+|Ubuntu|0.17.0  (Ubuntu 21.10/22.04)|
 |Fedora|0.17.0; 1.0.0 (Fedora rawhide)|
 |FreeBSD|1.0.0|
 |Gentoo|0.17.0|
 |Mageia|0.16.0|
+|NetBSD|1.1.0|
 |OpenMandriva|1.0.0|
 |openSUSE|1.0.0|
 |Rosa Linux|1.0.0|
@@ -39,6 +40,8 @@ Nearly identical as Arch Linux. Note that prebuilt packages from the archlinuxcn
 
 The stable release of LXQt 0.16.x is available in Debian's official repositories as of Debian 11 "bullseye". There are metapackages `lxqt-core` providing core features and `lxqt` providing LXQt as a whole plus some additional applications.   
 
+Unofficial LXQt 1.1.x packages for **Debian testing** are [available](https://github.com/severusseptimius/lxqt-1.1-debian) on Github.
+
 ### Siduction
 
 Siduction used to provide repositories which could be used on Debian as well earlier but these have been abandoned in favour of the official Debian repositories.   
@@ -52,7 +55,7 @@ The metapackages are the same as in Debian.
 
 #### PPAs
 
-At the moment no ppa repositories are recommended, existing ones are outdated.
+A ppa with LXQt 1.1.x packages for Ubuntu _Jammy Jellyfish_ 22.04 LTS  ia [available](sudo add-apt-repository ppa:severusseptimius/lxqt) now.
 
 ## Fedora
 
