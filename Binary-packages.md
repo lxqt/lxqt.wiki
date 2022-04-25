@@ -55,7 +55,7 @@ The metapackages are the same as in Debian.
 
 #### PPAs
 
-A ppa with LXQt 1.1.x packages for Ubuntu _Jammy Jellyfish_ 22.04 LTS  ia [available](sudo add-apt-repository ppa:severusseptimius/lxqt) now.
+A ppa with LXQt 1.1.x packages for Ubuntu _Jammy Jellyfish_ 22.04 LTS  is [available](sudo add-apt-repository ppa:severusseptimius/lxqt) now.
 
 ## Fedora
 
