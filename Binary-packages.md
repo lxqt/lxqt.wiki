@@ -50,7 +50,7 @@ Siduction used to provide repositories which could be used on Debian as well ear
 
 #### official repositories
 
-LXQt is available in the official repositories as of Ubuntu 18.04 "Bionic Beaver" and later. Note that the current release 1.0.0 hasn't been included in Ubuntu so far and is expected to be available in 22.04 LTS only. Newest version is 0.17, available in Lubuntu 21.10 "Impish".
+LXQt is available in the official repositories as of Ubuntu 18.04 "Bionic Beaver" and later. Note that the current release 1.0.0 hasn't been included in Ubuntu so far and is expected to be available in 22.10 only. Newest version is 0.17, available in Lubuntu 21.10 "Impish" and 22.04 "Jammy".
 The metapackages are the same as in Debian.   
 
 #### PPAs
