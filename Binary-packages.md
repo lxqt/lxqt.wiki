@@ -18,7 +18,7 @@ Basic knowledge of the respective package management tools is required and not w
 |OpenMandriva|1.0.0|
 |openSUSE|1.0.0|
 |Rosa Linux|1.0.0|
-|Void Linux|1.0.0|
+|Void Linux|1.1.0|
 
 
 ***If your distribution has an older package version, please do not report bugs on Github, but rather on their respective bug trackers.
@@ -80,6 +80,6 @@ LXQt is available in ROSA Desktop Fresh as of R12. From a running instance LXQt 
 
 ## openSUSE
 
-Stable versions are maintained in `X11:LXQt` and included in openSUSE Leap 42.1 and Tumbleweed. LXQt can be installed via the LXQt pattern: `zypper in -t pattern lxqt`, or via clicking on the pattern in YaST Sofware or by installing every component individually. More information can be found in the [openSUSE Wiki](https://en.opensuse.org/LXQT).   
+Stable versions are maintained in `X11:LXQt` and included in openSUSE Leap 15.3 and Tumbleweed. LXQt can be installed via the LXQt pattern: `zypper in -t pattern lxqt`, or via clicking on the pattern in YaST Sofware or by installing every component individually. More information can be found in the [openSUSE Wiki](https://en.opensuse.org/LXQT).   
 Git snapshots are available in `X11:LXQt:git`.   
 
