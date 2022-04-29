@@ -26,6 +26,7 @@ Preparing and releasing of LXQt components can be done in this order (only impor
   qterminal
   lxqt-openssh-askpass
   lxqt-admin
+  xdg-desktop-portal-lxqt 
   pavucontrol-qt
   screengrab
   qps
