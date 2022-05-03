@@ -145,6 +145,7 @@ In order to meet all mutual dependencies the various components have to be compi
 #### II   
 * [liblxqt](https://github.com/lxqt/liblxqt)
 * [libsysstat](https://github.com/lxqt/libsysstat)
+* [qtxdg-tools](https://github.com/lxqt/qtxdg-tools)
 
 #### III    
 * [libfm-qt](https://github.com/lxqt/libfm-qt)
