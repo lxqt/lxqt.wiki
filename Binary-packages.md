@@ -16,7 +16,7 @@ Basic knowledge of the respective package management tools is required and not w
 |Mageia|0.16.0|
 |NetBSD|1.1.0|
 |OpenMandriva|1.0.0|
-|openSUSE|1.0.0|
+|openSUSE|1.1.0|
 |Rosa Linux|1.0.0|
 |Void Linux|1.1.0|
 
