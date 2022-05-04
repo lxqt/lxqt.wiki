@@ -4,7 +4,7 @@ Basic knowledge of the respective package management tools is required and not w
 
 |Distribution|Version of LXQt|
 |---|---|
-|ALT Linux|1.0.0|
+|ALT Linux|1.1.0|
 |Arch Linux, Manjaro, derivatives|1.1.0|
 |Artix|1.0.0|
 |Debian|0.16.0 (Bullseye)|
@@ -15,7 +15,7 @@ Basic knowledge of the respective package management tools is required and not w
 |Gentoo|1.0.0|
 |Mageia|0.16.0|
 |NetBSD|1.1.0|
-|OpenMandriva|1.0.0|
+|OpenMandriva|1.1.0|
 |openSUSE|1.1.0|
 |Rosa Linux|1.0.0|
 |Void Linux|1.1.0|
