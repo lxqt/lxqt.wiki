@@ -12,7 +12,7 @@ Basic knowledge of the respective package management tools is required and not w
 |Ubuntu|0.17.0  (Ubuntu 21.10/22.04)|
 |Fedora|0.17.0; 1.0.0 (Fedora rawhide)|
 |FreeBSD|1.0.0|
-|Gentoo|0.17.0|
+|Gentoo|1.0.0|
 |Mageia|0.16.0|
 |NetBSD|1.1.0|
 |OpenMandriva|1.0.0|
@@ -50,7 +50,7 @@ Siduction used to provide repositories which could be used on Debian as well ear
 
 #### official repositories
 
-LXQt is available in the official repositories as of Ubuntu 18.04 "Bionic Beaver" and later. Note that the current release 1.0.0 hasn't been included in Ubuntu so far and is expected to be available in 22.10 only. Newest version is 0.17, available in Lubuntu 21.10 "Impish" and 22.04 "Jammy".
+LXQt is available in the official repositories as of Ubuntu 18.04 "Bionic Beaver" and later. Note that the current release 1.1.0 hasn't been included in Ubuntu so far and is expected to be available in 22.10 only. Newest version is 0.17, available in Lubuntu 21.10 "Impish" and 22.04 "Jammy".
 The metapackages are the same as in Debian.   
 
 #### PPAs
@@ -67,8 +67,10 @@ LXQt is available in the official repositories. You can find information about i
 
 ## Gentoo
 
-LXQt stable is available in official portage tree (gentoo repository). To install, "emerge lxqt-meta".   
-ebuild files for git snapshots can be found in qt overlay. If you need, do "layman -a qt" and emerge them.   
+LXQt stable releases are made available via the official Gentoo repository.  You can find information about installing [here](https://wiki.gentoo.org/wiki/LXQt).
+
+Additionally, "live ebuilds" using git commits can be found from the Qt overlay.
+
 
 ## Mageia
 
