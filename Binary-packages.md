@@ -6,7 +6,7 @@ Basic knowledge of the respective package management tools is required and not w
 |---|---|
 |ALT Linux|1.1.0|
 |Arch Linux, Manjaro, derivatives|1.1.0|
-|Artix|1.0.0|
+|Artix|1.1.0|
 |Debian|0.16.0 (Bullseye)|
 |Devuan|0.16.0 |
 |Ubuntu|0.17.0  (Ubuntu 21.10/22.04)|
