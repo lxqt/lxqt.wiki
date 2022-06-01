@@ -11,7 +11,7 @@ Basic knowledge of the respective package management tools is required and not w
 |Devuan|0.16.0 |
 |Ubuntu|0.17.0  (Ubuntu 21.10/22.04)|
 |Fedora|0.17.0; 1.0.0 (Fedora rawhide)|
-|FreeBSD|1.0.0|
+|FreeBSD|1.1.0|
 |Gentoo|1.0.0|
 |Mageia|0.16.0|
 |NetBSD|1.1.0|
