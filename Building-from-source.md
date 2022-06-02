@@ -136,7 +136,7 @@ zypper install bash libstatgrab-devel alsa-devel libpulse-devel libsensors4-deve
 
 In order to meet all mutual dependencies the various components have to be compiled in a particular order which is summed up below.
 
-#### 0
+#### 0 (1 package)
 * [lxqt-build-tools](https://github.com/lxqt/lxqt-build-tools)
 
 #### I (1 package)
