@@ -139,15 +139,15 @@ In order to meet all mutual dependencies the various components have to be compi
 #### 0
 * [lxqt-build-tools](https://github.com/lxqt/lxqt-build-tools)
 
-#### I
+#### I (1 package)
 * [libqtxdg](https://github.com/lxqt/libqtxdg)
 
-#### II   
+#### II (3 packages)
 * [liblxqt](https://github.com/lxqt/liblxqt)
 * [libsysstat](https://github.com/lxqt/libsysstat)
 * [qtxdg-tools](https://github.com/lxqt/qtxdg-tools)
 
-#### III    
+#### III (6 packages)
 * [libfm-qt](https://github.com/lxqt/libfm-qt)
 * [lxqt-themes](https://github.com/lxqt/lxqt-themes)
 * [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin)
@@ -155,7 +155,7 @@ In order to meet all mutual dependencies the various components have to be compi
 * [pavucontrol-qt](https://github.com/lxqt/pavucontrol-qt)
 * [qtermwidget](https://github.com/lxqt/qtermwidget)
 
-#### IV  
+#### IV (14 packages)
 * [lximage-qt](https://github.com/lxqt/lximage-qt)
 * [lxqt-about](https://github.com/lxqt/lxqt-about)
 * [lxqt-admin](https://github.com/lxqt/lxqt-admin)
@@ -171,7 +171,7 @@ In order to meet all mutual dependencies the various components have to be compi
 * [qterminal](https://github.com/lxqt/qterminal)
 * [xdg-desktop-portal-lxqt](https://github.com/lxqt/xdg-desktop-portal-lxqt)
 
-#### V   
+#### V (3 packages)
 * [lxqt-panel](https://github.com/lxqt/lxqt-panel)
 * [lxqt-powermanagement](https://github.com/lxqt/lxqt-powermanagement)
 * [lxqt-runner](https://github.com/lxqt/lxqt-runner)
