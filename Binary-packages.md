@@ -2,24 +2,7 @@ As of February 2022 pre-compiled binary packages are provided by all major Linux
 
 Basic knowledge of the respective package management tools is required and not within the scope of this wiki. Please refer to the documentation of the distribution you're using.   
 
-|Distribution|Version of LXQt|
-|---|---|
-|ALT Linux|1.1.0|
-|Arch Linux, Manjaro, derivatives|1.1.0|
-|Artix|1.1.0|
-|Debian|0.16.0 (Bullseye)|
-|Devuan|0.16.0 |
-|Ubuntu|0.17.0  (Ubuntu 21.10/22.04)|
-|Fedora|0.17.0; 1.0.0 (Fedora rawhide)|
-|FreeBSD|1.1.0|
-|Gentoo|1.0.0|
-|Mageia|0.16.0|
-|NetBSD|1.1.0|
-|OpenMandriva|1.1.0|
-|openSUSE|1.1.0|
-|Rosa Linux|1.0.0|
-|Void Linux|1.1.0|
-
+For a list of LXQt versions on various distributions, please check https://repology.org/project/lxqt-session/versions.
 
 ***If your distribution has an older package version, please do not report bugs on Github, but rather on their respective bug trackers.
 If you want the latest LXQt on such a distribution you can build it using the instructions [here](https://github.com/lxqt/lxqt/wiki/Building-from-source).***
