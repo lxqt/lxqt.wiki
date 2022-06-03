@@ -1,4 +1,4 @@
-As of February 2022 pre-compiled binary packages are provided by all major Linux distributions.   
+As of JUne 2022 pre-compiled binary packages are provided by all major Linux and BSD distributions.   
 
 Basic knowledge of the respective package management tools is required and not within the scope of this wiki. Please refer to the documentation of the distribution you're using.   
 
