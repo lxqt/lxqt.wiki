@@ -42,7 +42,7 @@ Keyboard shortcuts can only be changed, added or removed editing directly `~/.co
 
 ### KWin
 
-The only GUI to configure KWin in LXQt sessions is [System Settings](https://userbase.kde.org/System_Settings) of KDE. Unfortunately this represents a drawback of using KWin as a large part of KDE is needed to get this tool to work reasonably in LXQt sessions. 
+The only GUI to configure KWin in LXQt sessions is [System Settings](https://userbase.kde.org/System_Settings) of KDE. Unfortunately this represents a drawback of using KWin as a large part of KDE is needed to get this tool to work reasonably in LXQt sessions. A minimal working setup to configure KWin can be achieved installing only `systemsettings kitemmodels plasma-workspace`.
 
 #### Shortcuts
 Keyboard shortcuts can be modified using KDE's `systemsettings`, configuration file `~/.config/kglobalshortcutsrc`. Unfortunately the "Shortcuts" module is provided only by `plasma-desktop` package. 
