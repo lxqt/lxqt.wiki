@@ -18,9 +18,10 @@ Under "Session settings" it is possible to start/stop and enable/disable single 
 
 Requires [xdg-desktop-portal-lxqt](https://github.com/lxqt/xdg-desktop-portal-lxqt/).
 
-* Firefox:  In the address bar `about:config`,`widget.use-xdg-desktop-portal` has to be set to `true`.
-* Thunderbird: Preferences > Configuration Editor - as above
-* Other GTK applications can be started with `GTK_USE_PORTAL=1 <application>`
+* Firefox version 98 and higher:  Open in the address bar `about:config`, search for "portal" and set both `widget.use-xdg-desktop-portal.file-picker` and `widget.use-xdg-desktop-portal.mime-handler`  from `2` to `1`. 
+Older versions of Firefox use the same setting as Thunderbird.
+* Thunderbird: Preferences > Configuration Editor `widget.use-xdg-desktop-portal` has to be set to `true`. 
+* Some other GTK applications can be started with `GTK_USE_PORTAL=1 application`
 
 A general use of `GTK_USE_PORTAL=1` in `~/.profile` or `/etc/profile` can lead to issues and
  is not recommended. Please note that [at the moment](https://github.com/flatpak/xdg-desktop-portal/issues/656) portals present in  `/usr/share/xdg-desktop-portal/portals/` will be used in alphabetical order.
