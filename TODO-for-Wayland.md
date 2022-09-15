@@ -20,7 +20,7 @@ Tested on wayfire and labwc.
  Component | To fix | Issue/WIP/PR     | Notes 
 -----------|--------|-----------|-----------
 lxqt-panel      | position of the panel; Plugins not working: desktop switch, taskbar, kbindicator (is prevented from adding),show desktop, colorpicker     |    -  | Plugins working: sysstat, cpu monitor, network monitor, notification area, worldclock, main menu, wing menu, quicklauch, mount, spacer, custom command, backlight. 
-lxqt-panel/volume   | Opens at wrong position | - |code from backlight plugin works
+lxqt-panel/volume   | Opens at wrong position | https://github.com/lxqt/lxqt-panel/issues/1815- |code from backlight plugin works
 lxqt-powermanagement| Button settings; Brightness dimming  |- | -
 lxqt-notificationd  | Position; preview often only a fraction of seconds |  - | -
 lxqt-runner         | displays window title; does not close on lost focus ||workaround possible in shortcut
