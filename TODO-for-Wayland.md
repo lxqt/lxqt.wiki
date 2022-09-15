@@ -24,6 +24,6 @@ lxqt-panel/volume   | Opens at wrong position | https://github.com/lxqt/lxqt-pan
 lxqt-powermanagement| Button settings; Brightness dimming  |- | -
 lxqt-notificationd  | Position; preview often only a fraction of seconds |  - | -
 lxqt-runner         | displays window title; does not close on lost focus ||workaround possible in shortcut
-PCmanFm-qt          | split view, copy/move dialog in wrong position; desktop in background | - | -
+PCmanFm-qt          | split view, copy/move dialog in wrong position; desktop has to be in background | - | -
 QTerminal           | qterminal dropdown segfaults |  - |   -
 
