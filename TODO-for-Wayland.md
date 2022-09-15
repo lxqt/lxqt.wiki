@@ -1,4 +1,4 @@
-### The following features are still X11-only in our codebase:
+The following features are still X11-only in our codebase:
 
 Feature | Component | PoC/WIP/Pull request | Potentially useful tools/libraries
 ------- | --------- | ------------ |  --------- 
@@ -13,7 +13,7 @@ Take screenshots | lximage-qt/screengrab | - | <ul><li>[Screenshot protocol in x
 Absolute positions of windows | lxqt-panel/lxqt-notificationd | [Richard-Rogalski's config files for Sway](https://github.com/Richard-Rogalski/LXQt-and-Sway) give good hints | <ul><li>[wlr-layer-shell plugin from KDE](https://github.com/KDE/layer-shell-qt)</li><li>[wlrootsqt from DesQ project](https://gitlab.com/wlrootsqt/wlrootsqt)</li></ul>
 Screen/display management | lxqt-config-monitor (via libkscreen) | - | [Disman](https://gitlab.com/kwinft/disman)
 
-### Results from testing already working components
+#### Results from testing already working components
 
 Tested on wayfire and labwc.
 
