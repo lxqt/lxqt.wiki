@@ -1,4 +1,4 @@
-The following features are still X11-only in our codebase:
+### The following features are still X11-only in our codebase:
 
 Feature | Component | PoC/WIP/Pull request | Potentially useful tools/libraries
 ------- | --------- | ------------ |  --------- 
@@ -7,8 +7,24 @@ Set keyboard layout | lxqt-session/lxqt-config | https://github.com/lxqt/lxqt-se
 Display keyboard layout | lxqt-panel's kbindicator | - | -
 Window management (list, maximize/minimize, close,...) | lxqt-panel's taskbar | Patches for LXQt on Mutter - [Mutter](https://gitlab.gnome.org/Mark_4158/mutter/-/tree/kwindowsystem), [KWindowSystem](https://invent.kde.org/markx/kwindowsystem), [qtwayland](https://github.com/Mark-4158/qtwayland), [lxqt-panel](https://github.com/Mark-4158/lwqt-panel) | <ul><li>[damianatorrpm's wayfire-plugin_dbus_interface](https://github.com/damianatorrpm/wayfire-plugin_dbus_interface)</li><li>[dbusqt from DesQ project](https://gitlab.com/wayfireplugins/dbusqt)</li><li>[taskmaid, which exports wlr-foreign-toplevel via D-Bus](https://github.com/lilydjwg/taskmaid)</li></ul>
 System tray | lxqt-panel's tray | - | -
-Set cursor theme | lxqt-config-input | - | -
+Set cursor theme | lxqt-config-input | - | (working in lxqt-config-appearance)
 Global shortcuts | lxqt-globalkeys/qterminal (for drop-down terminals) | - | -
-Take screenshots | lximage-qt/screengrab | - | [Screenshot protocol in xdg-desktop-portal](https://github.com/flatpak/xdg-desktop-portal/blob/master/data/org.freedesktop.portal.Screenshot.xml)
+Take screenshots | lximage-qt/screengrab | - | <ul><li>[Screenshot protocol in xdg-desktop-portal](https://github.com/flatpak/xdg-desktop-portal/blob/master/data/org.freedesktop.portal.Screenshot.xml)</li><li>[grim](https://github.com/emersion/grim)</li><li>[slurp](https://github.com/emersion/slurp)</li></ul>
 Absolute positions of windows | lxqt-panel/lxqt-notificationd | [Richard-Rogalski's config files for Sway](https://github.com/Richard-Rogalski/LXQt-and-Sway) give good hints | <ul><li>[wlr-layer-shell plugin from KDE](https://github.com/KDE/layer-shell-qt)</li><li>[wlrootsqt from DesQ project](https://gitlab.com/wlrootsqt/wlrootsqt)</li></ul>
 Screen/display management | lxqt-config-monitor (via libkscreen) | - | [Disman](https://gitlab.com/kwinft/disman)
+
+### Results from testing already working components
+
+Tested on wayfire and labwc.
+
+ Component | To fix | Issue/WIP/PR     | Notes 
+-----------|--------|-----------|-----------
+lxqt-panel          | position |    -  | __Plugins working__: sysstat, cpu monitor, network monitor, notification area, worldclock, main menu, wing menu, quicklauch, mount, spacer, custom command, backlight. __Plugins not working__: desktop switch, taskbar, kbindicator (is prevented from adding),show desktop, colorpicker
+lxqt-panel/volume   | Opens at wrong position | - |code from backlight plugin works
+lxqt-powermanagement| Button settings; Brightness dimming  |- | -
+lxqt-notificationd  | Position; preview often only a fraction of seconds |  - | -
+lxqt-runner         | displays window title; does not close on lost focus ||workaround possible in shortcut
+lxqt-config-locale   | has no effect on sessions | |/etc/locale is considered?
+PCmanFm-qt          | split view, copy/move dialog in wrong position; desktop in background | - | -
+QTerminal           | qterminal dropdown segfaults |  - |   -
+
