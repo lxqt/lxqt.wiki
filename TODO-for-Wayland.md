@@ -19,12 +19,11 @@ Tested on wayfire and labwc.
 
  Component | To fix | Issue/WIP/PR     | Notes 
 -----------|--------|-----------|-----------
-lxqt-panel          | position |    -  | __Plugins working__: sysstat, cpu monitor, network monitor, notification area, worldclock, main menu, wing menu, quicklauch, mount, spacer, custom command, backlight. __Plugins not working__: desktop switch, taskbar, kbindicator (is prevented from adding),show desktop, colorpicker
+lxqt-panel      | position of the panel; Plugins not working: desktop switch, taskbar, kbindicator (is prevented from adding),show desktop, colorpicker     |    -  | Plugins working: sysstat, cpu monitor, network monitor, notification area, worldclock, main menu, wing menu, quicklauch, mount, spacer, custom command, backlight. 
 lxqt-panel/volume   | Opens at wrong position | - |code from backlight plugin works
 lxqt-powermanagement| Button settings; Brightness dimming  |- | -
 lxqt-notificationd  | Position; preview often only a fraction of seconds |  - | -
 lxqt-runner         | displays window title; does not close on lost focus ||workaround possible in shortcut
-lxqt-config-locale   | has no effect on sessions | |/etc/locale is considered?
 PCmanFm-qt          | split view, copy/move dialog in wrong position; desktop in background | - | -
 QTerminal           | qterminal dropdown segfaults |  - |   -
 
