@@ -22,7 +22,7 @@ Tested on wayfire and labwc.
 lxqt-panel      | position of the panel; Plugins not working: desktop switch, taskbar, kbindicator (is prevented from adding),show desktop, colorpicker     |    -  | Plugins working: sysstat, cpu monitor, network monitor, notification area, worldclock, main menu, wing menu, quicklauch, mount, spacer, custom command, backlight. 
 lxqt-panel/volume   | Opens at wrong position | https://github.com/lxqt/lxqt-panel/issues/1815- |code from backlight plugin works
 lxqt-powermanagement| Button settings; Brightness dimming  |- | -
-lxqt-notificationd  | Position; preview often only a fraction of seconds |  - | -
+lxqt-notificationd  | Position always center; preview often only a fraction of seconds |  - |Position can be set with window rule
 lxqt-runner         | displays window title; does not close on lost focus ||workaround possible in shortcut
 PCmanFm-qt          | split view, copy/move dialog in wrong position; desktop has to be in background | - | -
 QTerminal           | qterminal dropdown segfaults |  - | It crashes when qterminal attemps to register an X11 global shortcut for toggling the terminal.
