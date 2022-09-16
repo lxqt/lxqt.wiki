@@ -11,7 +11,7 @@ Set cursor theme | lxqt-config-input | - | (working in lxqt-config-appearance)
 Global shortcuts | lxqt-globalkeys/qterminal (for drop-down terminals) | - | -
 Take screenshots | lximage-qt/screengrab | - | <ul><li>[Screenshot protocol in xdg-desktop-portal](https://github.com/flatpak/xdg-desktop-portal/blob/master/data/org.freedesktop.portal.Screenshot.xml)</li><li>[grim](https://github.com/emersion/grim)</li><li>[slurp](https://github.com/emersion/slurp)</li></ul>
 Absolute positions of windows | lxqt-panel/lxqt-notificationd | [Richard-Rogalski's config files for Sway](https://github.com/Richard-Rogalski/LXQt-and-Sway) give good hints | <ul><li>[wlr-layer-shell plugin from KDE](https://github.com/KDE/layer-shell-qt)</li><li>[wlrootsqt from DesQ project](https://gitlab.com/wlrootsqt/wlrootsqt)</li></ul>
-Screen/display management | lxqt-config-monitor (via libkscreen) | - | [Disman](https://gitlab.com/kwinft/disman)
+Screen/display management | lxqt-config-monitor (via libkscreen) | - | <ul><li>[Disman](https://gitlab.com/kwinft/disman)</li><li>[kanshi](https://sr.ht/~emersion/kanshi/)</li></ul>
 
 #### Results from testing already working components
 
@@ -22,8 +22,8 @@ Tested on wayfire and labwc.
 lxqt-panel      | position of the panel; Plugins not working: desktop switch, taskbar, kbindicator (is prevented from adding),show desktop, colorpicker     |    -  | Plugins working: sysstat, cpu monitor, network monitor, notification area, worldclock, main menu, wing menu, quicklauch, mount, spacer, custom command, backlight. 
 lxqt-panel/volume   | Opens at wrong position | https://github.com/lxqt/lxqt-panel/issues/1815- |code from backlight plugin works
 lxqt-powermanagement| Button settings; Brightness dimming  |- | -
-lxqt-notificationd  | Position always center; preview often only a fraction of seconds |  - |Position can be set with window rule
+lxqt-notificationd  | Position always center; preview often only a fraction of seconds |  - |Position set with window rule: [example](https://github.com/stefonarch/LXQt-Wayland-files/blob/39601ba7ea43fafb0056a8025bbebae2a0dd51d7/wayfire/wayfire.ini#L356)
 lxqt-runner         | displays window title; does not close on lost focus ||workaround possible in shortcut
 PCmanFm-qt          | split view, copy/move dialog in wrong position; desktop has to be in background | - | -
-QTerminal           | qterminal dropdown segfaults |  - | It crashes when qterminal attemps to register an X11 global shortcut for toggling the terminal.
+QTerminal           | qterminal dropdown segfaults |  - | It crashes when qterminal attemps to register an X11 global shortcut for toggling the terminal. Disabling the shortcut works, but it closes completely when loosing focus.
 
