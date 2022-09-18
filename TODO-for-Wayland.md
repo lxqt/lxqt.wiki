@@ -4,7 +4,7 @@ Feature | Component | PoC/WIP/Pull request | Potentially useful tools/libraries
 ------- | --------- | ------------ |  --------- 
 Activate NumLock keyboard modifier | lxqt-session | https://github.com/lxqt/lxqt-session/pull/368 | -
 Set keyboard layout | lxqt-session/lxqt-config | https://github.com/lxqt/lxqt-session/pull/368 | -
-Display keyboard layout | lxqt-panel's kbindicator | - | -
+Display keyboard layout | lxqt-panel's kbindicator | - | For Caps & Numlock get info from: `/sys/class/leds/input3\\:\\:capslock/brightness` ?
 Window management (list, maximize/minimize, close,...) | lxqt-panel's taskbar | Patches for LXQt on Mutter - [Mutter](https://gitlab.gnome.org/Mark_4158/mutter/-/tree/kwindowsystem), [KWindowSystem](https://invent.kde.org/markx/kwindowsystem), [qtwayland](https://github.com/Mark-4158/qtwayland), [lxqt-panel](https://github.com/Mark-4158/lwqt-panel) | <ul><li>[damianatorrpm's wayfire-plugin_dbus_interface](https://github.com/damianatorrpm/wayfire-plugin_dbus_interface)</li><li>[dbusqt from DesQ project](https://gitlab.com/wayfireplugins/dbusqt)</li><li>[taskmaid, which exports wlr-foreign-toplevel via D-Bus](https://github.com/lilydjwg/taskmaid)</li></ul>
 System tray | lxqt-panel's tray | - | -
 Set cursor theme | lxqt-config-input | - | (working in lxqt-config-appearance)
@@ -19,7 +19,7 @@ Tested on wayfire and labwc.
 
  Component | To fix | Issue/WIP/PR     | Notes 
 -----------|--------|-----------|-----------
-lxqt-panel      | position of the panel; Plugins not working: desktop switch, taskbar, kbindicator (is prevented from adding),show desktop, colorpicker     |    -  | Plugins working: sysstat, cpu monitor, network monitor, notification area, worldclock, main menu, wing menu, quicklauch, mount, spacer, custom command, backlight. 
+lxqt-panel      | position of the panel; Plugins not working: desktop switch, taskbar, kbindicator (is prevented from adding),show desktop, colorpicker     |    -  | Plugins working: sysstat, cpu monitor, network monitor, notification area, worldclock, main menu, wing menu, quicklauch, mount, spacer, custom command, backlight, volume. 
 lxqt-powermanagement| Button settings?; dumps core when trying to lock screen  |- | -
 lxqt-notificationd  | Position always center; preview often only a fraction of seconds |  - |Position set with window rule: [example](https://github.com/stefonarch/LXQt-Wayland-files/blob/39601ba7ea43fafb0056a8025bbebae2a0dd51d7/wayfire/wayfire.ini#L356)
 lxqt-runner         | displays window title; does not close on lost focus ||workaround possible in shortcut
