@@ -80,7 +80,7 @@ Official themes can be found in the [lxqt/lxqt-themes](https://github.com/lxqt/l
 
 If you create a theme and put it on GitHub it is recommended to tag it so GitHub creates a release for it once you are finished. Like this users can see what changes you did in a later version and the chances of your theme being added to a distribution are higher.
 
-* [LXQt-Breeze](https://gitlab.com/M4he/lxqt-theme-breeze)
+* [LXQt-Breeze](https://gitlab.com/M4he/lxqt-theme-breeze) by @Mahe
 * [lush](https://github.com/Val67/lush-lxqt-theme) by @Val67
 * [LXQt-themes](https://github.com/stefonarch/lxqt-themes) by @stefonarch 
 * [openSUSE-default](https://github.com/jubalh/lxqt-theme-openSUSE-default) by @jubalh
