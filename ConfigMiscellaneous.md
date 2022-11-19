@@ -16,7 +16,9 @@ Under "Session settings" it is possible to start/stop and enable/disable single 
 
 #### Default Applications
 
-Using `lxqt-config-file-associations` default applications for mimetypes and for browser, client email and file manager can be set. LXQt uses `qtxdg-mat` provided by [qtxdg-tools](https://github.com/lxqt/qtxdg-tools) as tool for mimeapps. See `qtxdg-mat --help` for details.
+The default browser, email client and file manager can be set by using File Associations dialog (`lxqt-config-file-associations`) → Default Applications.
+
+LXQt's command-line tool for manipulating MIME type associations and default applications is `qtxdg-mat`, provided by [qtxdg-tools](https://github.com/lxqt/qtxdg-tools). It can also set the default terminal. See `qtxdg-mat --help` for details.
 
 #### LXQt Filedialog in GTK Applications
 
