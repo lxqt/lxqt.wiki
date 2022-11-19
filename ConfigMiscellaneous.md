@@ -20,6 +20,8 @@ The default browser, email client and file manager can be set by using File Asso
 
 LXQt's command-line tool for manipulating MIME type associations and default applications is `qtxdg-mat`, provided by [qtxdg-tools](https://github.com/lxqt/qtxdg-tools). It can also set the default terminal. See `qtxdg-mat --help` for details.
 
+NOTE: The default terminal used by PCManFM-Qt should be set in its Preferences dialog → Advanced.
+
 #### LXQt Filedialog in GTK Applications
 
 Requires [xdg-desktop-portal-lxqt](https://github.com/lxqt/xdg-desktop-portal-lxqt/).
