@@ -1,6 +1,6 @@
 ## Miscellaneous
 
-### Autostart Applications on Login
+#### Autostart Applications on Login
 
 Launching applications at the beginning of LXQt sessions is implemented according to the to the XDG [Autostart Specification](https://www.freedesktop.org/wiki/Specifications/autostart-spec/).   
 
@@ -13,6 +13,10 @@ Note this distinction is currently suffering from a problem addressed in issue [
 #### LXQt Modules
 
 Under "Session settings" it is possible to start/stop and enable/disable single modules. Any application which contains `X-LXQt-Module=true` in its `.desktop` file in `/usr/share/applications` or `~/.local/share/applications` will be handled as a module. This can be useful for applications like compositors (compton or picom) and similar.
+
+#### Default Applications
+
+Using `lxqt-config-file-associations` default applications for mimetypes and for browser, client email and file manager can be set. LXQt uses `qtxdg-mat` provided by [qtxdg-tools](https://github.com/lxqt/qtxdg-tools) as tool for mimeapps. See `qtxdg-mat --help` for details.
 
 #### LXQt Filedialog in GTK Applications
 
