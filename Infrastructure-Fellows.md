@@ -13,7 +13,7 @@ To guarantee sustainability, all services in the LXQt should be accessible by at
 | Matrix                             | paulolieuthier, stefonarch                         | https://github.com/lxqt/lxqt/discussions/1923  |
 | Telegram                           | stefonarch (owner),paololieuthier               | https://github.com/lxqt/lxqt/discussions/1949  |
 | Twitter @lxqt_project              | stefonarch,                     |https://github.com/lxqt/lxqt/issues/2070#issuecomment-925563975 |
-| Mastodon @LXQt@mastodon.social     | stefonarch,                     ||
+| Mastodon @LXQt@mastodon.social     | stefonarch,                     |https://github.com/lxqt/lxqt/issues/2070#issuecomment-1126789491 |
 | VK                                 | shlyakpavel                      | https://github.com/lxqt/lxqt/issues/2070#issuecomment-922707099 |
 | Email *@lxqt-project.org           | stefonarch, file in /root                         |                                                |
 
