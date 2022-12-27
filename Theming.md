@@ -5,12 +5,13 @@ LXQt themes are [qss stylesheets](http://doc.qt.io/qt-4.8/stylesheet.html). They
 * Clearlooks
 * Dark
 * Frost
-* Kde-plasma
+* KDE-Plasma
 * Kvantum
 * Leech
 * Light
 * Silver
 * System (plain widget theme)
+* Valendas
 
 
 Some discussions about themes can be followed [here](https://github.com/lxde/lxqt/issues/572). 
@@ -82,7 +83,6 @@ If you create a theme and put it on GitHub it is recommended to tag it so GitHub
 
 * [LXQt-Breeze](https://gitlab.com/M4he/lxqt-theme-breeze) by @Mahe
 * [lush](https://github.com/Val67/lush-lxqt-theme) by @Val67
-* [LXQt-themes](https://github.com/stefonarch/lxqt-themes) by @stefonarch 
 * [openSUSE-default](https://github.com/jubalh/lxqt-theme-openSUSE-default) by @jubalh
 * [openSUSE-leaper](https://github.com/jubalh/lxqt-theme-openSUSE-leaper) by @jubalh
 * [openSUSE-light](https://github.com/jubalh/lxqt-theme-openSUSE-light) by @jubalh
