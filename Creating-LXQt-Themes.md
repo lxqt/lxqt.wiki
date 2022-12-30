@@ -95,4 +95,4 @@ LXQt includes many widgets derived from the base Qt classes, which are generally
 ## The Status Notifier Area
 ### `#StatusNotifierPlugin (deprecates #Tray and #TrayIcon)`
 * The backdrop of the system tray area. Note that LXQt now merges the older system tray widget into the status notifier; as such, there are no longer any themeable settings for it, but you must explicitly add the system tray widget after the status notifier in your panel.
-# TODO: ADD MISSING WIDGETS AND THEIR SUBCONTROLS/PSEUDOSTATES. ANY AND ALL HELP IS APPRECIATED; PLEASE KEEP TO GENERAL STYLE ABOVE FOR READABILITY AND CONSISTENCY -- Hazuki 
+### TODO: ADD MISSING WIDGETS AND THEIR SUBCONTROLS/PSEUDOSTATES. ANY AND ALL HELP IS APPRECIATED; PLEASE KEEP TO GENERAL STYLE ABOVE FOR READABILITY AND CONSISTENCY -- Hazuki 
