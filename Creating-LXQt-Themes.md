@@ -31,4 +31,68 @@ The syntax of .qss stylesheets should be immediately familiar to anyone who has 
 
 As a quick refresher: QSS operates on an "outside-in" model, whereby more general selectors are overridden by more specific ones. The hypothetical case `* { color: #00ff00; background: #000000; } QMenu { color: #ffff00; background: #000040; }` will produce green text on a pure black background everywhere _except_ standard Qt menus, which will have yellow text on a navy-blue background.
 
-LXQt includes many widgets derived from the base Qt classes, which are generally addressed with a `#` to denote that they are identifiers, rather than classes or class families of widgets; for example, `#MainMenu` references the "Start Menu" plugin of the LXQt panel, while `#MainMenu QMenu { some_option: something; }` will theme only those widgets of type QMenu that descend from (that is, which are created by and embedded in) the `#MainMenu` plugin itself. 
+## The LXQt Panel and its Plugins
+While it is not mandatory to theme any specific widget or plugin inside any specific file, it is best practice to group them logically. As such, the majority of any given LXQt theme will likely exist in `lxqt-panel.qss`, which _is_ mandatory.
+
+The LXQt panel consists of a base executable which draws a horizontal (or vertical) area onto the screen, optionally and by default reserving space for itself so as not to be covered by application windows. Everything we normally associate with a panel - application menu, taskbar, system tray, clock, and so forth - is a plugin, a small self-contained applet which is drawn in a specific position on the panel and which may be interacted with via mouse, keyboard, touch, etc.
+
+LXQt includes many widgets derived from the base Qt classes, which are generally addressed with a `#` to denote that they are identifiers, rather than classes or class families of widgets; for example, `#MainMenu` references the "Start Menu" plugin of the LXQt panel, while `#MainMenu QMenu { some_option: something; }` will theme only those widgets of type QMenu that descend from (that is, which are created by and embedded in) the `#MainMenu` plugin itself.
+
+# List of Addressable Widgets, Subcontrols, and Pseudostates
+## The Panel
+### `LXQtPanel #BackgroundWidget`
+* This is the backdrop of the panel, what we see between plugins or in areas of empty space.
+## The Main Menu
+### `#MainMenu`
+* This is the "start menu," which opens a standard FreeDesktop.org menu hierarchy when clicked. Has pseudostates `:pressed` and `:hover`.
+### `#MainMenu QMenu`
+* This will theme _all_ menus and submenus that are spawned as a result of a click on the area of the panel occupied by the plugin; if you wish to have separate settings specifically for the list of application categories, you may directly theme the `#TopLevelMainMenu` widget, in which case these settings will only apply to submenus.
+### `#MainMenu QMenu::icon`
+* Themes the space behind/around category and app icons, to the left of the name of the program or category. Has `:selected` pseudostate.
+### `#MainMenu QMenu::item`
+* Themes the names of categories/programs when not selected. Has `:selected` and `:disabled` pseudostates.
+### `#MainMenu QLineEdit`
+* This is the search bar, which allows you to filter and select applications easily by typing part or all of their names.
+### `#MainMenu ActionView`
+* This is the window that shows filtered results when using the search bar. Has subcontrol `::item`, which itself has pseudostates `:hover`, `:selected`, and `:selected:hover`.
+### `#TopLevelMainMenu` 
+* See above for how to use this selector. Can be useful for faking a Windows 9x/2000-style banner, as seen in <a href=https://github.com/pixelocdguy/windows-classic>PixelDocGuy's Windows Classic theme</a>.
+* Has `::item` and `::separator` subcontrols.
+## Menus and Submenus
+### `QMenu`
+* Notice there is no leading `#` here; theming QMenu will directly change the appearance of the base Qt widget class, which is used in its unaltered form for submenus and popups on the panel.
+* Has subcontrols. Lots of them. 
+* * `::item` (with pseudostates `:selected` and `:disabled`). 
+* * `::left-arrow` and `::right-arrow` (with pseudostate `:selected`). 
+* * `::indicator` (with lots of pseudostates - `:exclusive`, `:non-exclusive`, `:exclusive:checked`, `:non-exclusive:checked`, `:exclusive:checked:selective`, `:non-exclusive:checked:selected`, and possibly more. 
+* Note that "exclusive" will act like a radio button and non-exclusive like a checkbox, and that these should _all_ be themed with `image: url(path/to/some/image.ext;)`. 
+* **TODO: ADD ANY MISSING SUBCONTROLS/PSEUDOSTATES HERE** 
+### `QMenu QToolButton`
+* This one is a bit strange; theming it will actually alter menu and submenu _headers,_ which are implemented as vanilla QToolButtons.
+## The Taskbar
+### `#TaskBar`
+* The backdrop of the taskbar.
+### `#TaskBar QToolButton`
+* The base state of a task in the taskbar, when it is not active, being hovered over, urgently asking for attention, etc. 
+* Has pseudostates `:on` (active task), `:hover`, `:pressed`, `:on:hover`, and `[urgent="true"]` - note the lack of leading : on this one! 
+## The Desktop Switcher
+### `#DesktopSwitch`
+* The backdrop of the virtual desktop tracker/switcher.
+### `#DesktopSwitch QToolButton`
+* The base state of a button representing a virtual desktop the user is _not_ currently viewing.
+* Much like the taskbar's buttons, pseudostates `:on` (current desktop), `:hover`, `:pressed`, `:on:hover`, and `[urgent="true"]`.
+* If you wish the desktop switcher to have the same appearance as the taskbar, you may specify `#TaskBar QToolButton, #DesktopSwitch QToolButton { ... setting: value; ... }` and their pseudostates to save effort and space.
+## The Quicklauncher
+### `#QuickLaunchPlaceHolder`
+* Themes the "Drop application icons here" placeholder. Generally a `color` and `background` are enough here.
+### `#QuickLaunch QToolButton`
+* The individual icons for applications in the launcher. Has pseudostates `:hover` and `:pressed`.
+## The Clock
+### `#WorldClock (deprecates #Clock)`
+* The backdrop of the clock plugin.
+### `#WorldClockContent`
+* The caption (time/date display) of the clock.
+## The Status Notifier Area
+### `#StatusNotifierPlugin (deprecates #Tray and #TrayIcon)`
+* The backdrop of the system tray area. Note that LXQt now merges the older system tray widget into the status notifier; as such, there are no longer any themeable settings for it, but you must explicitly add the system tray widget after the status notifier in your panel.
+# TODO: ADD MISSING WIDGETS AND THEIR SUBCONTROLS/PSEUDOSTATES. ANY AND ALL HELP IS APPRECIATED; PLEASE KEEP TO GENERAL STYLE ABOVE FOR READABILITY AND CONSISTENCY -- Hazuki 
