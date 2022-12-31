@@ -123,8 +123,22 @@ Most window managers have the ability to implement virtual desktops, and this wi
 The Quicklaunch plugin provides a space for the user to drag-and-drop icons from the main menu, enabling simple one-click access to them.
 * `#QuickLaunch QToolButton` will theme the individual app buttons that have been dragged-and-dropped into the launcher dock.
 
-### #QuickLaunchPlaceHolder* 
+### #QuickLaunchPlaceHolder 
 * `#QuickLaunchPlaceHolder` themes the "drop application icons here" area and caption of a default (empty) Quicklaunch toolbar.
+
+## The World Clock
+### #WorldClock (deprecates #Clock)
+The LXQt WorldClock plugin is able to display time, date, and timezone in a fully-localizable, standards-compliant manner. It also displays a calender when clicked, about which see below.
+* `#WorldClock` themes the area of the panel reserved for the clock widget as a whole.
+* `#WorldClockContent` specifically themes the caption of the clock widget.
+
+## The Calendar
+### QCalendarWidget
+* **TODO: Please document the many, many, _many_ options for the QCalendarWidget plugin here.** The <a href=https://github.com/lxqt/lxqt-themes/blob/master/themes/kvantum/lxqt-panel.qss>Kvantum theme</a> may be a good place to look. 
+
+
+
+
 
 
 
