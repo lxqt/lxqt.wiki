@@ -75,6 +75,180 @@ While it is not mandatory to theme any specific widget or plugin in any specific
 # The LXQt Panel (`$PATH/lxqt-panel`)
 * The LXQt panel consists of a base executable which draws a horizontal (or vertical) area onto the screen, optionally and by default reserving space for itself so as not to be covered by application windows. Everything we normally associate with a panel - application menu, taskbar, system tray, clock, and so forth - is a plugin, a small self-contained applet which is drawn in a specific position on the panel and which may be interacted with via mouse, keyboard, touch, etc.
 ## List of widgets themeable in `lxqt-panel.qss`
+## Menus and Submenus
+### #MainMenu
+The "start menu" button plugin, visible on the panel
+* Add an icon with `qproperty-icon: url(path/to/image.ext);`
+* Theme submenus with `#MainMenu QMenu`
+* * `#TopLevelMainMenu` lets you explicitly theme _only_ the initial menu popup; useful for faking a Win9x/2000-style banner, as seen <a href=https://github.com/pixelocdguy/windows-classic>here</a>
+* Theme the search entry with `#MainMenu QMenu QLineEdit`
+* Theme the search results with`#MainMenu ActionView`
+
+
+### #Backlight
+*
+
+### #CapsLockLabel
+*
+
+### #ColorPicker
+*
+
+### #ColorPickerClearAction
+*
+
+### #ColorPickerColorButton
+*
+
+### #ColorPickerMenu
+*
+
+### #ColorPickerPickerButton
+*
+
+### #CpuLoad
+*
+
+### #CpuLoadConfigurationWindow
+*
+
+### #Custom
+*
+
+### #CustomButton
+*
+
+### #DesktopSwitch
+*
+
+### #DesktopSwitchConfigurationWindow
+*
+
+### #DirectoryMenu
+*
+
+### #DirectoryMenuConfigurationWindow
+*
+
+### #DiskButton
+*
+
+### #Dom
+*
+
+### #EjectButton
+*
+
+### #LayoutLabel
+*
+
+### #LXQtCpuLoad
+*
+
+### #LXQtMount
+*
+
+### #LXQtMountPopup
+*
+
+### #MainMenu
+*
+
+### #MainMenuConfigurationWindow
+*
+
+### #MixerLink
+*
+
+### #NetworkMonitor
+*
+
+### #NetworkMonitorConfigurationWindow
+*
+
+### #NoDiskLabel
+*
+
+### #NumLockLabel
+*
+
+### #QuickLaunch
+*
+
+### #QuickLaunchPlaceHolder
+*
+
+### #ScrollLockLabel
+*
+
+### #Sensors
+*
+
+### #SensorsConfigurationWindow
+*
+
+### #ShowDesktop
+*
+
+### #Spacer
+*
+
+### #SpacerConfigurationWindow
+*
+
+### #StatusNotifier
+*
+
+### #StatusNotifierConfigurationWindow
+*
+
+### #StatusNotifierMenu
+*
+
+### #SysStat
+*
+
+### #SysStatConfigurationWindow
+*
+
+### #SysStat_Graph
+*
+
+### #TaskBar
+*
+
+### #TaskbarConfigurationWindow
+*
+
+### #TopLevelMainMenu
+*
+
+### #Tray
+*
+
+### #Volume
+*
+
+### #WorldClock
+*
+
+### #WorldClockCalendar
+*
+
+### #WorldClockConfigurationManualFormatWindow
+*
+
+### #WorldClockConfigurationTimeZonesWindow
+*
+
+### #WorldClockConfigurationWindow
+*
+
+### #WorldClockContent
+*
+
+### #WorldClockPopup
+*
 
 # The LXQt Runner  (`$PATH/lxqt-runner`)
 * The LXQt Runner is a self-contained dropdown widget, similar to KDE Plasma's `krunner`, which accepts text input and updates search results in real time. It is accessible by pressing `Alt + F2` (by default) in a running LXQt session.
