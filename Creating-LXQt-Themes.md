@@ -75,180 +75,58 @@ While it is not mandatory to theme any specific widget or plugin in any specific
 # The LXQt Panel (`$PATH/lxqt-panel`)
 * The LXQt panel consists of a base executable which draws a horizontal (or vertical) area onto the screen, optionally and by default reserving space for itself so as not to be covered by application windows. Everything we normally associate with a panel - application menu, taskbar, system tray, clock, and so forth - is a plugin, a small self-contained applet which is drawn in a specific position on the panel and which may be interacted with via mouse, keyboard, touch, etc.
 ## List of widgets themeable in `lxqt-panel.qss`
+
+## The Panel Itself
+### LXQtPanel #BackgroundWidget
+The groundmass of the panel, which will show below/around any other widgets
+
 ## Menus and Submenus
 ### #MainMenu
-The "start menu" button plugin, visible on the panel
+The "start menu" button plugin, visible on the panel.
 * Add an icon with `qproperty-icon: url(path/to/image.ext);`
 * Theme submenus with `#MainMenu QMenu`
 * * `#TopLevelMainMenu` lets you explicitly theme _only_ the initial menu popup; useful for faking a Win9x/2000-style banner, as seen <a href=https://github.com/pixelocdguy/windows-classic>here</a>
 * Theme the search entry with `#MainMenu QMenu QLineEdit`
 * Theme the search results with`#MainMenu ActionView`
 
+### QMenu
+Themes standard QMenu child widgets of the panel, such as the right-click menus.
+* Has subcontrols `::(item,left-arrow,right-arrow,indicator)`
+* * All subcontrols may be in `:(hover,selected,disabled)` pseudostates
+* * * The `::indicator` subcontrol also has the radiobutton-like `:exclusive:checked`/`:exclusive:unchecked` and checkbox-like `:non-exclusive:checked`/`:non-exclusive:unchecked` pseudostates. You may theme these with `image: url(path/to/image.ext);` directives.
+* `QMenu QToolButton` allows you to theme the _headers_ of menus, which are implemented as QToolButton objects.
 
-### #Backlight
-*
-
-### #CapsLockLabel
-*
-
-### #ColorPicker
-*
-
-### #ColorPickerClearAction
-*
-
-### #ColorPickerColorButton
-*
-
-### #ColorPickerMenu
-*
-
-### #ColorPickerPickerButton
-*
-
-### #CpuLoad
-*
-
-### #CpuLoadConfigurationWindow
-*
-
-### #Custom
-*
-
-### #CustomButton
-*
-
-### #DesktopSwitch
-*
-
-### #DesktopSwitchConfigurationWindow
-*
-
-### #DirectoryMenu
-*
-
-### #DirectoryMenuConfigurationWindow
-*
-
-### #DiskButton
-*
-
-### #Dom
-*
-
-### #EjectButton
-*
-
-### #LayoutLabel
-*
-
-### #LXQtCpuLoad
-*
-
-### #LXQtMount
-*
-
-### #LXQtMountPopup
-*
-
-### #MainMenu
-*
-
-### #MainMenuConfigurationWindow
-*
-
-### #MixerLink
-*
-
-### #NetworkMonitor
-*
-
-### #NetworkMonitorConfigurationWindow
-*
-
-### #NoDiskLabel
-*
-
-### #NumLockLabel
-*
-
-### #QuickLaunch
-*
-
-### #QuickLaunchPlaceHolder
-*
-
-### #ScrollLockLabel
-*
-
-### #Sensors
-*
-
-### #SensorsConfigurationWindow
-*
-
-### #ShowDesktop
-*
-
-### #Spacer
-*
-
-### #SpacerConfigurationWindow
-*
-
-### #StatusNotifier
-*
-
-### #StatusNotifierConfigurationWindow
-*
-
-### #StatusNotifierMenu
-*
-
-### #SysStat
-*
-
-### #SysStatConfigurationWindow
-*
-
-### #SysStat_Graph
-*
-
+## The Taskbar
 ### #TaskBar
-*
+The background of the taskbar. May be set to `background: transparent;` to inherit the color from `LXQtPanel #BackgroundWidget` if desired.
 
-### #TaskbarConfigurationWindow
-*
+Taskbar buttons are addressed with `#TaskBar QToolButton` and have the following pseudostates:
 
-### #TopLevelMainMenu
-*
+* `#TaskBar QToolButton:on` is the active state, corresponding to the focused application's button.
+* `#TaskBar QToolButton:hover` is the appearance of an inactive task's button when the cursor is on top of it.
+* `#TaskBar QToolButton:pressed` is the appearance of a task button when receiving a left click event.
+* `#TaskBar QToolButton[urgent="true"]` is the appearance of a task button which has set the standard urgency hint. Note the lack of a leading `:` here.
 
-### #Tray
-*
+Logically-valid combinations of these states are possible, such as
+* `#TaskBar QToolButton:on:hover`, which is the appearance of the active task button when the cursor is on top of it.
 
-### #Volume
-*
+The pseudostates will derive their `padding`, `margin`, etc. values from the base `#TaskBar QToolButton` block, though you may alter these if desired.
 
-### #WorldClock
-*
+## The Virtual Desktop Switcher
+### #DesktopSwitch
+Most window managers have the ability to implement virtual desktops, and this widget produces a set of buttons to display, track, and allow switching between these. LXQt is designed to be WM-agnostic, so the plugin _should_ work with any compliant window manager's implementation of virtual desktops.
 
-### #WorldClockCalendar
-*
+* `#DesktopSwitch QToolButton` works exactly the same as its taskbar variant above, and it is possible and encouraged to declare them both together if you wish your theme to draw them identically; see <a href=https://github.com/lxqt/lxqt/wiki/Creating-LXQt-Themes/#theming-lxqt-applications>here</a> for how.
 
-### #WorldClockConfigurationManualFormatWindow
-*
+## The Quicklaunch Toolbar
+### #QuickLaunch
+The Quicklaunch plugin provides a space for the user to drag-and-drop icons from the main menu, enabling simple one-click access to them.
+* `#QuickLaunch QToolButton` will theme the individual app buttons that have been dragged-and-dropped into the launcher dock.
 
-### #WorldClockConfigurationTimeZonesWindow
-*
+### #QuickLaunchPlaceHolder* 
+* `#QuickLaunchPlaceHolder` themes the "drop application icons here" area and caption of a default (empty) Quicklaunch toolbar.
 
-### #WorldClockConfigurationWindow
-*
 
-### #WorldClockContent
-*
-
-### #WorldClockPopup
-*
 
 # The LXQt Runner  (`$PATH/lxqt-runner`)
 * The LXQt Runner is a self-contained dropdown widget, similar to KDE Plasma's `krunner`, which accepts text input and updates search results in real time. It is accessible by pressing `Alt + F2` (by default) in a running LXQt session.
