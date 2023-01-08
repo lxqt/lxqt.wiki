@@ -157,4 +157,14 @@ The LXQt WorldClock plugin is able to display time, date, and timezone in a full
 # The LXQt Leave Dialog (`$PATH/lxqt-leave`)
 * The LXQt leave dialog is a simple window that appears when the user selects Leave from the main menu or otherwise invokes it.
 ## List of widgets themeable in `lxqt-leave.qss`
-* **TODO: Currently there are very few addressable widgets for the leave dialog. Please document them here as they are discovered.**
+### QDialog
+* The main body of the Leave Dialog is a QDialog widget.
+### QLabel
+* Styles the "What would you like the computer to do?" and "Are you sure you want to {logout/shutdown/hibernate}?" captions.
+### QAbstractItemView
+* The six action icons are contained inside a QAbstractItemView widget.
+* * Notably, as of LXQt 1.2.x, `background: #RRGGBB;` and similar _do not work_; to get around this, create a 1x1 image file of the color you would like to apply behind the icons and apply it with `background-image: url(path/to/image.ext);`. You can still theme the captions (`color: #RRGGBB`) and apply borders, margins, etc., but for now the background does not accept simple colors.
+### QPushButton
+* The yes/no buttons on child dialogs are QPushButton widgets.
+### QToolButton
+* The "Cancel" button on the main dialog is a QToolButton. It may be wise to theme both together with `QPushButton, QToolButton { ... }`.
