@@ -145,11 +145,28 @@ The LXQt WorldClock plugin is able to display time, date, and timezone in a full
 # The LXQt Runner  (`$PATH/lxqt-runner`)
 * The LXQt Runner is a self-contained dropdown widget, similar to KDE Plasma's `krunner`, which accepts text input and updates search results in real time. It is accessible by pressing `Alt + F2` (by default) in a running LXQt session.
 ## List of widgets themeable in `lxqt-runner.qss`
-
+### #panel
+* This is the body of the LXQt Runner application
+### #closeButton
+* Clicking this closes the LXQt runner. Theme with `qproperty-icon: url(path/to/image.ext);`
+### #actionButton
+* Clicking this displays the logout/shutdown menu. Theme with `qproperty-icon: url(path/to/image.ext);`
+### #commandEd
+* This is the command-entry area, and takes the same options as a QLineEdit widget.
+### #commandList
+* The list of filtered items matching what is typed in the #commandEd above.
+* Has subcontrol `::item`, which has pseudostates `:alternate,:hover,:selected`.
+### QMenu
+* This is the logout/shutdown menu displayed when the user clicks the #actionButton widget.
 # The LXQt Notification Daemon (`$PATH/lxqt-notificationd`)
 * The LXQt Notification Daemon listens for standard FreeDesktop.org notification events and displays transient popups when these occur.
 ## List of widgets themeable in `lxqt-notificationd.qss`
-
+### Notification
+* This is the body of the notification message itself.
+### #closeButton
+* Appears in the corner of the notification. Style with `qproperty-icon: url(path/to/image.ext);`
+### #appLabel
+* Caption showing the name of the application that threw the notification in question.
 # The LXQt Configurator (`$PATH/lxqt-config`)
 * The LXQt Configurator is the central hub for configuring how LXQt operates. It is analagous to Xfce's `xfce4-settings-manager`, GNOME's `gnome-control-center`, KDE Plasma's `systemsettings5`, and so forth.
 ## List of widgets themeable in `lxqt-config.qss`
