@@ -23,7 +23,7 @@ lxqt-panel      | position of the panel; Plugins not working: desktop switch, ta
 lxqt-powermanagement| Button settings?; dumps core when trying to lock screen  |https://github.com/lxqt/lxqt-powermanagement/issues/342 | -
 lxqt-notificationd  | Position always center; preview often only a fraction of seconds |  - |Position set with window rule: [example](https://github.com/stefonarch/LXQt-Wayland-files/blob/39601ba7ea43fafb0056a8025bbebae2a0dd51d7/wayfire/wayfire.ini#L356)
 lxqt-runner         | displays window title; does not close on lost focus ||workaround possible in shortcut
-PCmanFm-qt          | split view, copy/move dialog in wrong position; desktop has to be in background | - | -
+PCManFM-Qt          | Desktop has to be in background | - | -
 QTerminal           | qterminal dropdown segfaults |  - | It crashes when qterminal attempts to register an X11 global shortcut for toggling the terminal. Disabling the shortcut works, but it closes completely when loosing focus.
 lxqt-leave          | "Leave session" greyed out; lockscreen does nothing |- |3 lockers are available atm: swaylock, waylock and gtklock
 
