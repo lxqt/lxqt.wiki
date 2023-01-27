@@ -25,6 +25,7 @@ lxqt-notificationd  | Position always center; preview often only a fraction of s
 lxqt-runner         | displays window title; does not close on lost focus ||workaround possible in shortcut
 PCManFM-Qt          | Desktop has to be in background | - | -
 QTerminal           | qterminal dropdown segfaults | https://github.com/lxqt/qterminal/issues/1026 | It crashes when QTerminal attempts to register an X11 global shortcut for toggling the terminal. Disabling the shortcut works, but it closes completely when loosing focus.
+QTerminal           | dropdown windows have borders | https://github.com/lxqt/qterminal/pull/593 | A similar trick to https://github.com/lxqt/qterminal/pull/664 may be needed
 lxqt-leave          | "Leave session" greyed out; lockscreen does nothing |- |3 lockers are available atm: swaylock, waylock and gtklock
 lxqt-session        | export settings like scale; different modules for X11 only/wayland only; panel with tray slows startup, integration with compositor; lock screen settings |  | Can be started in compositor's autostart; example [startlxqtwayfire](https://github.com/stefonarch/LXQt-Wayland-files/blob/main/wayfire/startlxqtwayfire) script
 
