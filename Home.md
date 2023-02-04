@@ -22,3 +22,7 @@ Bug reporting, hints for potential contributors, how to contribute to [[Translat
 
 #### How to make a new Release
 A very simple guide on how to make a new release. 
+
+
+<!-- link for verify Mastodon)-->
+<a rel="me" href="https://mastodon.social/@LXQt"> </a>
