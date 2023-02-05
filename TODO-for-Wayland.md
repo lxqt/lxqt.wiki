@@ -11,7 +11,7 @@ Set cursor theme | lxqt-config-input | - | (working in lxqt-config-appearance)
 Global shortcuts | lxqt-globalkeys/qterminal (for drop-down terminals) | - | -
 Take screenshots | lximage-qt/screengrab | - | <ul><li>[Screenshot protocol in xdg-desktop-portal](https://github.com/flatpak/xdg-desktop-portal/blob/master/data/org.freedesktop.portal.Screenshot.xml)</li><li>[grim](https://github.com/emersion/grim)</li><li>[slurp](https://github.com/emersion/slurp)</li></ul>
 Absolute positions of windows | lxqt-panel/lxqt-notificationd | [Richard-Rogalski's config files for Sway](https://github.com/Richard-Rogalski/LXQt-and-Sway) give good hints | <ul><li>[wlr-layer-shell plugin from KDE](https://github.com/KDE/layer-shell-qt)</li><li>[wlrootsqt from DesQ project](https://gitlab.com/wlrootsqt/wlrootsqt)</li></ul>
-Screen/display management | lxqt-config-monitor (via libkscreen) |https://github.com/lxqt/lxqt-config/issues/916 | <ul><li>[Disman](https://gitlab.com/kwinft/disman)</li><li>[kanshi](https://sr.ht/~emersion/kanshi/)</li></ul>
+Screen/display management | lxqt-config-monitor (via libkscreen) |https://github.com/lxqt/lxqt-config/issues/916 | <ul><li>[wdisplay GUI](https://github.com/artizirk/wdisplays)</li><li>[kanshi](https://sr.ht/~emersion/kanshi/)</li></ul>
 
 #### Results from testing already working components
 
@@ -27,5 +27,5 @@ PCManFM-Qt          | Desktop has to be in background | - | -
 QTerminal           | qterminal dropdown closes completely when lossing focus | - | -
 QTerminal           | dropdown windows have borders | https://github.com/lxqt/qterminal/pull/593 | A similar trick to https://github.com/lxqt/qterminal/pull/664 may be needed
 lxqt-leave          | "Close session" doesn't close wayland and foreign processes; lockscreen does nothing |- |3 lockers are available atm: swaylock, waylock and gtklock;WIP [lxqt-wlogout](https://github.com/stefonarch/lxqt-wlogout)
-lxqt-session        | different modules and autostart for X11 only/wayland only or both; integration with compositor; lock screen settings |  | Can be started in compositor's autostart; example [startlxqtwayfire](https://github.com/stefonarch/LXQt-Wayland-files/blob/main/wayfire/startlxqtwayfire) script
+lxqt-session        | different modules and autostart for X11 only/wayland only or both; integration with compositor; lock screen settings |  | Can be started in compositor's autostart; example [startlxqtwayfire](https://github.com/stefonarch/LXQt-Wayland-files/blob/main/start_scripts/startlxqtwayfire) script
 
