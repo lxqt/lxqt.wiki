@@ -1,13 +1,13 @@
 # Lxqt first of all is a fantastic DE, but when it comes to Gtk/Libadwaita apps whether Native or Flatpak (Ignoring Snaps) , we can see poor and ugly fonts which are not the same as of system fonts, the cursor and themes are also not the same as of system and thus results in Gtk/Libadwaita apps looking ugly.
 
 ## This Problem can be fixed in few easy steps as follows -:
-  i) Install Xsettingsd if not installed and do remember to logout.
+   _**i)**_ Install Xsettingsd if not installed and do remember to logout.
 
-  ii) Now,Check whether Xsettings is properly configured by typing 'xsettingsd' in the terminal, if the output is that no 
+  _**ii)**_   Now,Check whether Xsettings is properly configured by typing 'xsettingsd' in the terminal, if the output is that no 
       xsettingsd file found, and the command is quit, that means Xsettingsd isnt properly configured, you should then do the 
       following.
 
-  iii) Create Xsettingsd file by doing the following in your Terminal as follows -:
+  _**iii)**_ Create Xsettingsd file by doing the following in your Terminal as follows -:
 
           a) touch .xsettingsd
 
@@ -34,7 +34,9 @@
 
           e) After your .xsettingsd file is ready, save it.
 
-          f) Now go to Session settings of lxqt and in autostart tab, click add and when the tab appears in the command section   
-             type xsettingsd and name the auto start xsettings, click ok and exit.
+           
+ 
+  _**iv)**_ Now go to Session settings of lxqt and in autostart tab, click add and when the tab appears in the command section type 
+      xsettingsd and name the auto start xsettings, click ok and exit.
 
-          g) Logout or reboot, yipee Gtk apps will now look more beautiful and Native. 
+   _**v)**_ Logout or reboot,Gtk apps will now look more beautiful and Native.
