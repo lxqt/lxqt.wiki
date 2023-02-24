@@ -9,7 +9,7 @@
 
   iii) Create Xsettingsd file by doing the following in your Terminal as follows -:
 
-          a) sudo touch .xsettingsd
+          a) touch .xsettingsd
 
           b) featherpad .xsettingsd
 
