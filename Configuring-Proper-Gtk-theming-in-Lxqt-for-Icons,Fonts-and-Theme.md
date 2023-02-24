@@ -32,7 +32,7 @@
              only with the following -->  xdg-open ~/.config/lxqt/lxqt.conf  
             **(DONT SAVE ANYTHING OR TRY TO MODIFY THE CONFIG FILE ONLY COPY THE ICON AND FONT NAMES ETC.)
 
-          e) After your .xsettingsd file is ready, save it and enter password when asked.
+          e) After your .xsettingsd file is ready, save it.
 
           f) Now go to Session settings of lxqt and in autostart tab, click add and when the tab appears in the command section   
              type xsettingsd and name the auto start xsettings, click ok and exit.
