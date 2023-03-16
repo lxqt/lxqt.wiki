@@ -17,16 +17,17 @@ colorpicker| panel-plugin | - |<ul><li>[hyprpicker](https://github.com/lxqt/lxqt
 #### Results from testing already working components
 
 Tested on wayfire, sway and labwc.
+*Note*: On wayfire usingthe [lxqt-desktop-shell](https://gitlab.com/wayfireplugins/lxqt-desktop-shell/-/tree/main) plugin pcmanfm-qt desktop, notifications, panel and runner main issues are mostly fixed.
 
  Component | To fix | Issue/WIP/PR     | Notes 
 -----------|--------|-----------|-----------
 lxqt-panel      | position of the panel; Plugins not working: desktop switch, taskbar, kbindicator (is prevented from adding),show desktop, colorpicker     |    -  | Plugins working: sysstat, cpu monitor, network monitor, notification area, worldclock, main menu, wing menu, quicklaunch, mount, spacer, custom command, backlight, volume. 
 lxqt-powermanagement| Button settings; dumps core when trying to lock screen  |https://github.com/lxqt/lxqt-powermanagement/issues/342 | -
-lxqt-notificationd  | Position always center; preview often only a fraction of seconds (wayfire only); steals focus |  - |Position set with window rule: [example](https://github.com/stefonarch/LXQt-Wayland-files/blob/39601ba7ea43fafb0056a8025bbebae2a0dd51d7/wayfire/wayfire.ini#L356)
-lxqt-runner         | displays window title; does not close on lost focus ||workaround possible in shortcut
+lxqt-notificationd  | Position always center; view sometimes only a fraction of seconds (wayfire only); steals focus |  - |Position set with window rule: [example](https://github.com/stefonarch/LXQt-Wayland-files/blob/39601ba7ea43fafb0056a8025bbebae2a0dd51d7/wayfire/wayfire.ini#L356)
+lxqt-runner         | does not close on lost focus | - |-
 PCManFM-Qt          | Desktop has to be in background | - | -
-QTerminal           | qterminal dropdown closes completely when lossing focus | - | -
+QTerminal           | qterminal dropdown closes completely when loosing focus | - | -
 QTerminal           | dropdown windows have borders | https://github.com/lxqt/qterminal/pull/593 | A similar trick to https://github.com/lxqt/qterminal/pull/664 may be needed
-lxqt-leave          | "Close session" doesn't close wayland and foreign processes; lockscreen does nothing |- |3 lockers are available atm: swaylock, waylock and gtklock;WIP [lxqt-wlogout](https://github.com/stefonarch/lxqt-wlogout)
-lxqt-session        | different modules and autostart for X11 only/wayland only or both; integration with compositor; lock screen settings |  | Can be started in compositor's autostart; example [startlxqtwayfire](https://github.com/stefonarch/LXQt-Wayland-files/blob/main/start_scripts/startlxqtwayfire) script
+lxqt-leave          | "Close session" doesn't close compositor and foreign processes; lockscreen does nothing |- |3 lockers are available atm: swaylock, waylock and gtklock;WIP [lxqt-wlogout](https://github.com/stefonarch/lxqt-wlogout)
+lxqt-session        | different modules and autostart for X11 only/wayland only or both; integration with compositor; lock screen settings |  | Can be started in compositor's autostart settings 
 
