@@ -16,8 +16,9 @@ colorpicker| panel-plugin | - |<ul><li>[hyprpicker](https://github.com/lxqt/lxqt
 
 #### Results from testing already working components
 
-Tested on wayfire, sway and labwc.
-*Note*: On wayfire usingthe [lxqt-desktop-shell](https://gitlab.com/wayfireplugins/lxqt-desktop-shell/-/tree/main) plugin pcmanfm-qt desktop, notifications, panel and runner main issues are mostly fixed.
+Tested on wayfire, sway, hyprland and labwc.
+
+**Note**: On wayfire using the [lxqt-desktop-shell](https://gitlab.com/wayfireplugins/lxqt-desktop-shell/-/tree/main) plugin pcmanfm-qt desktop, notifications, panel and runner main issues are mostly fixed.
 
  Component | To fix | Issue/WIP/PR     | Notes 
 -----------|--------|-----------|-----------
