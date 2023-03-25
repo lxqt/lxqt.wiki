@@ -1,4 +1,4 @@
-# Lxqt first of all is a fantastic DE, but when it comes to Gtk/Libadwaita apps whether Native or Flatpak (Ignoring Snaps) , we can see poor and ugly fonts which are not the same as of system fonts, the cursor and themes are also not the same as of system and thus results in Gtk/Libadwaita apps looking ugly.
+# Lxqt first of all is a fantastic DE, but when it comes to Gtk/Libadwaita apps whether Native, Flatpak or Snaps, we can see poor and ugly fonts which are not the same as of system fonts, the cursor and themes are also not the same as of system and thus results in Gtk/Libadwaita apps looking ugly.
 
 ## This Problem can be fixed in few easy steps as follows -:
    _**i)**_ Install Xsettingsd if not installed and do remember to logout.
