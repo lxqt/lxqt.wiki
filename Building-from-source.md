@@ -153,7 +153,9 @@ In order to meet all mutual dependencies the various components have to be compi
 * [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin)
 * [obconf-qt](https://github.com/lxqt/obconf-qt)
 * [pavucontrol-qt](https://github.com/lxqt/pavucontrol-qt)
+* [qps](https://github.com/lxqt/qps)
 * [qtermwidget](https://github.com/lxqt/qtermwidget)
+* [screengrab](https://github.com/lxqt/screengrab)
 
 #### IV (14 packages)
 * [lximage-qt](https://github.com/lxqt/lximage-qt)
