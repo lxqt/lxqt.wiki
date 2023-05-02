@@ -17,7 +17,6 @@ in the desktop environment itself (yet).
 
 ### UI
 
-
 #### [sddm-conf]
 
 GUI for editing SDDM configuration.
@@ -27,6 +26,9 @@ GUI for editing SDDM configuration.
 Alternate application (window) switcher meant to be more configurable and
 featureful than e. g. its counterpart provided by Openbox.
 
+#### [Wing Menu]
+
+Advanced menu plugin for the LXQt Panel with favorites and different display options.
 
 ### Networking
 
@@ -81,3 +83,4 @@ unlike its preexisting counterparts written in Qt.
 [sddm-conf]:        https://github.com/redtide/sddm-conf
 [Trojita]:          http://trojita.flaska.net/
 [vokoscreen]:       https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html
+[Wing Menu]:        https://github.com/elviosak/plugin-wingmenu/
