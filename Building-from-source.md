@@ -139,8 +139,9 @@ In order to meet all mutual dependencies the various components have to be compi
 #### 0 (1 package)
 * [lxqt-build-tools](https://github.com/lxqt/lxqt-build-tools)
 
-#### I (1 package)
+#### I (2 package)
 * [libqtxdg](https://github.com/lxqt/libqtxdg)
+* [lxqt-menu-data](https://github.com/lxqt/lxqt-menu-data/)
 
 #### II (4 packages)
 * [liblxqt](https://github.com/lxqt/liblxqt)
