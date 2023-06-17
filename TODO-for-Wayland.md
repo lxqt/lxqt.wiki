@@ -16,15 +16,17 @@ colorpicker| panel-plugin | - |<ul><li>[hyprpicker](https://github.com/hyprwm/hy
 
 #### Results from testing already working components
 
-Tested on wayfire, sway, hyprland and labwc.
+Testing on wayfire, labwc, sway and hyprland.
 
-**Note**: On wayfire using the [lxqt-desktop-shell](https://gitlab.com/wayfireplugins/lxqt-desktop-shell/-/tree/main) plugin pcmanfm-qt desktop, notifications, panel and runner main issues are mostly fixed.
+**Note**: On wayfire using the [lxqt-desktop-shell](https://gitlab.com/wayfireplugins/lxqt-desktop-shell/-/tree/main) plugin pcmanfm-qt desktop, notifications, panel and runner main issues are fixed.
+
+Labwc has added some good support for LXQt (window rules and actions) recently: desktop, top and left panel and runner working using [window rules](https://github.com/stefonarch/LXQt-Wayland-files/blob/e8adaa6519d27b032ad2d77059d73a01116f4b08/lxqt-wayland/labwc/rc.xml#L68).
 
  Component | To fix | Issue/WIP/PR     | Notes 
 -----------|--------|-----------|-----------
 lxqt-panel      | position of the panel; Plugins not working: desktop switch, taskbar, kbindicator (is prevented from adding),show desktop, colorpicker     |    -  | Plugins working: sysstat, cpu monitor, network monitor, notification area, worldclock, main menu, wing menu, quicklaunch, mount, spacer, custom command, backlight, volume. 
 lxqt-powermanagement| Button settings; dumps core when trying to lock screen  |https://github.com/lxqt/lxqt-powermanagement/issues/342 | -
-lxqt-notificationd  | Position always center; view sometimes only a fraction of seconds (wayfire only); steals focus |  - |Position set with window rule: [example](https://github.com/stefonarch/LXQt-Wayland-files/blob/39601ba7ea43fafb0056a8025bbebae2a0dd51d7/wayfire/wayfire.ini#L356)
+lxqt-notificationd  | Position always center; steals focus |https://github.com/lxqt/lxqt-notificationd/pull/345 |Position and nofocus can be set with some compositors using window rules
 lxqt-runner         | does not close on lost focus | - |-
 PCManFM-Qt          | Desktop has to be in background | - | -
 QTerminal           | qterminal dropdown closes completely when loosing focus | - | -
