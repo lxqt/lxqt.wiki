@@ -52,6 +52,7 @@ unlike its preexisting counterparts written in Qt.
 * [nomacs]     - Image viewer
 * [Qarma]      - Qt utility for displaying dialog boxes from shell scripts or command line.
 * [QDirStat]   - Qt-based directory statistics. KDirStat without any KDE.
+* [Qtilities]  - Qt Utilities collection
 * [Qlipper]    - Clipboard management. 
 * [Quassel]    - Distributed IRC client
 * [QVKbd]      - virtual keyboard written in Qt.
@@ -77,10 +78,11 @@ unlike its preexisting counterparts written in Qt.
 [Qarma]:            https://github.com/luebking/qarma
 [QDirStat]:         https://github.com/shundhammer/qdirstat
 [Qlipper]:          https://github.com/pvanek/qlipper
+[Qtilities]:        https://github.com/qtilities/
 [Quassel]:          https://github.com/quassel/quassel
 [QVKbd]:            https://github.com/KivApple/qvkbd
 [SDDM]:             https://github.com/sddm/sddm
-[sddm-conf]:        https://github.com/redtide/sddm-conf
+[sddm-conf]:        https://github.com/qtilities/sddm-conf
 [Trojita]:          http://trojita.flaska.net/
 [vokoscreen]:       https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html
 [Wing Menu]:        https://github.com/elviosak/plugin-wingmenu/
