@@ -20,7 +20,7 @@ Testing on wayfire, labwc, sway and hyprland.
 
 **Note**: On wayfire using the [lxqt-desktop-shell](https://gitlab.com/wayfireplugins/lxqt-desktop-shell/-/tree/main) plugin pcmanfm-qt desktop, notifications, panel and runner main issues are fixed.
 
-Labwc has added some good support for LXQt (window rules and actions) recently: desktop, top and left panel and runner working using [window rules](https://github.com/stefonarch/LXQt-Wayland-files/blob/e8adaa6519d27b032ad2d77059d73a01116f4b08/lxqt-wayland/labwc/rc.xml#L68).
+Labwc has added some good support for LXQt (window rules and actions) recently: desktop, top and left panel and runner working using [window rules](https://github.com/stefonarch/LXQt-Wayland-files/blob/7fbcd954630ac6860c432a9c90deb22d0519f337/lxqt-wayland/labwc/rc.xml#L68).
 
  Component | To fix | Issue/WIP/PR     | Notes 
 -----------|--------|-----------|-----------
