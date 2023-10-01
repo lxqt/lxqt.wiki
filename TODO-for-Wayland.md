@@ -14,6 +14,10 @@ Absolute positions of windows | lxqt-panel/lxqt-notificationd | [Richard-Rogalsk
 Screen/display management | lxqt-config-monitor (via libkscreen) |https://github.com/lxqt/lxqt-config/issues/916 | <ul><li>[wdisplay GUI](https://github.com/artizirk/wdisplays)</li><li>[kanshi](https://sr.ht/~emersion/kanshi/)</li></ul>|
 colorpicker| panel-plugin | - |<ul><li>[hyprpicker](https://github.com/hyprwm/hyprpicker)</li></ul>
 
+#### Wayland status overview
+
+https://github.com/orgs/lxqt/projects/4/views/2
+
 #### Results from testing already working components
 
 Testing on wayfire, labwc, sway and hyprland.
