@@ -91,6 +91,7 @@ If you create a theme and put it on GitHub it is recommended to tag it so GitHub
 * [Debian/Ubuntu themes](https://salsa.debian.org/lxqt-team/lxqt-themes-extra) by @agaida and @tsimonq
 * [arc dark](https://gitlab.com/isseigx/lxqt-arc-dark-theme) by Gabriel Ibáñez
 * [Materia](https://gitlab.com/isseigx/lxqt-materia-theme) by Gabriel Ibáñez
+* [win-eleven-dark + sombre-et-rond](https://gitlab.com/Bapt17/lxqt-themes) by Baptiste Huchon
 
 Some of them can be found in the opendesktop.org category [LXQt Themes](https://www.opendesktop.org/browse/cat/446/).
 
