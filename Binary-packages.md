@@ -21,13 +21,7 @@ Nearly identical as Arch Linux. Note that prebuilt packages from the archlinuxcn
 
 ### Debian
 
-The stable release of LXQt 0.16.x is available in Debian's official repositories as of Debian 11 "bullseye". There are metapackages `lxqt-core` providing core features and `lxqt` providing LXQt as a whole plus some additional applications.   
-
-Unofficial LXQt 1.1.x packages for **Debian testing** are [available](https://github.com/severusseptimius/lxqt-1.1-debian) on Github.
-
-### Siduction
-
-Siduction used to provide repositories which could be used on Debian as well earlier but these have been abandoned in favour of the official Debian repositories.   
+LXQt is available in Debian's official repositories (LXQt 1.2.0 in Debian 12 "bookworm" and LXQt 0.16.x in Debian 11 "bullseye"). There are metapackages `lxqt-core` providing core features and `lxqt` providing LXQt as a whole plus some additional applications.   
 
 ### Ubuntu, Derivatives
 
