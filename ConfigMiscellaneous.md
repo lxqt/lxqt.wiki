@@ -32,7 +32,16 @@ Older versions of Firefox use the same setting as Thunderbird.
 * Some other GTK applications can be started with `GTK_USE_PORTAL=1 application`
 
 A general use of `GTK_USE_PORTAL=1` in `~/.profile` or `/etc/profile` can lead to issues and
- is not recommended. Please note that [at the moment](https://github.com/flatpak/xdg-desktop-portal/issues/656) portals present in  `/usr/share/xdg-desktop-portal/portals/` will be used in alphabetical order.
+ is not recommended. 
+
+If multiple xdg-desktop-portals are installed  to use the LXQt filedialog in a LXQt session the file
+`~/.config/xdg-desktop-portal/lxqt-portals.conf` has to be created containing:
+
+```
+[preferred]
+default=lxqt
+```
+For details see https://flatpak.github.io/xdg-desktop-portal/docs/portals.conf.html
 
 
 ### LXQt Panel
