@@ -95,5 +95,11 @@ If you create a theme and put it on GitHub it is recommended to tag it so GitHub
 
 Some of them can be found in the opendesktop.org category [LXQt Themes](https://www.opendesktop.org/browse/cat/446/).
 
+### Fix for invisible text in KDE Plasma Systemsettings with dark themes
+
+Choose both dark theme and color scheme in Plasma Settings and add `QT_QUICK_CONTROLS_STYLE=org.kde.desktop` in Session Configuration > Advanced:
+
+![screen_area_dom_15:54:33_](https://github.com/lxqt/lxqt/assets/10681413/e0acf32c-357b-401a-bb08-bab77156d2a3)
+
 ## Press
 [pcsuggest](https://www.pcsuggest.com/best-lxqt-themes/) has an article about LXQt themes which also mentions a few other ones.
