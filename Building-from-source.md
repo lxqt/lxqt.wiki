@@ -223,6 +223,8 @@ Directory `build` should be outside the directory of the sources. `cmake` and `m
 
 ### Scripts to build in one step
 
+## **NOTE: actually NOT working due to Qt6 port**
+
 Aside from hosting the main issue tracker repository [lxqt](https://github.com/lxqt/lxqt) provides some scripts to compile latest checkouts of the Git `master` development branch of all components in one step.   
 By default this repository does not contain any source code. Rather, source code is pulled by Git submodules, see below.   
 
@@ -263,3 +265,16 @@ So finally we can launch by running
 ```
 LXQT_PREFIX=/usr ./build_all_cmake_projects.sh
 ```
+
+### Qt5 Support
+
+The script will build only with Qt6. For filedialog, theming and else in Qt5-based applications following packages are needed, usually provided by your package manager.
+
+* [libqtxdg 3.12.0](https://github.com/lxqt/libqtxdg/releases/tag/3.12.0)
+* [libfm-qt 1.4.0](https://github.com/lxqt/libfm-qt/releases/tag/1.4.0)
+* [lxqt-qtplugin 1.4.0](https://github.com/lxqt/lxqt-qtplugin/releases/tag/1.4.0)
+
+
+For compiling them:
+* [lxqt-build-tools 0.13.0](https://github.com/lxqt/lxqt-build-tools/releases/tag/0.13.0)
+* [liblxqt 1.4.0](https://github.com/lxqt/liblxqt/releases/tag/1.4.0)
