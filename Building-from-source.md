@@ -53,13 +53,13 @@ So if you need to compile Qt you may want to look into the various sources addre
 #### Arch Linux
 
 ```
-pacman --needed -S qt6-base qt5-svg qt6-tools 
+pacman --needed -S qt6-base qt6-svg qt6-tools 
 ```
 
 #### Debian, Derivates
 
 ```
-apt install qtbase6-private-dev libqt5svg6-dev qttools6-dev libqt5x11extras6-dev libpolkit-qt6-1-dev
+apt install qtbase6-private-dev libqt6svg6-dev qttools6-dev libqt6x11extras6-dev libpolkit-qt6-1-dev
 ```
 
 #### Fedora
@@ -149,57 +149,37 @@ In order to meet all mutual dependencies the various components have to be compi
 * [qtxdg-tools](https://github.com/lxqt/qtxdg-tools)
 * [libfm-qt](https://github.com/lxqt/libfm-qt)
 
-#### III (7 packages)
+#### III (4 packages)
 
-
-
-* [lxqt-themes](https://github.com/lxqt/lxqt-themes)
+* [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys)
 * [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin)
-* [obconf-qt](https://github.com/lxqt/obconf-qt)
-* [pavucontrol-qt](https://github.com/lxqt/pavucontrol-qt)
-* [qps](https://github.com/lxqt/qps)
+* [libdbusmenu-lxqt](https://github.com/lxqt/libdbusmenu-lxqt)
 * [qtermwidget](https://github.com/lxqt/qtermwidget)
-* [screengrab](https://github.com/lxqt/screengrab)
 
-#### IV (14 packages)
-* [lximage-qt](https://github.com/lxqt/lximage-qt)
-* [lxqt-about](https://github.com/lxqt/lxqt-about)
-* [lxqt-admin](https://github.com/lxqt/lxqt-admin)
-* [lxqt-archiver](https://github.com/lxqt/lxqt-archiver)
-* [lxqt-config](https://github.com/lxqt/lxqt-config)
+#### IV - All remaining packages in any order
 
-* [lxqt-notificationd](https://github.com/lxqt/lxqt-notificationd)
-* [lxqt-openssh-askpass](https://github.com/lxqt/lxqt-openssh-askpass)
-* [lxqt-policykit](https://github.com/lxqt/lxqt-policykit)
-* [lxqt-session](https://github.com/lxqt/lxqt-session)
-* [lxqt-sudo](https://github.com/lxqt/lxqt-sudo)
+* [lxqt-panel](https://github.com/lxqt/lxqt-panel)
 * [pcmanfm-qt](https://github.com/lxqt/pcmanfm-qt)
 * [qterminal](https://github.com/lxqt/qterminal)
-* [xdg-desktop-portal-lxqt](https://github.com/lxqt/xdg-desktop-portal-lxqt)
-
-#### V (3 packages)
-* [lxqt-panel](https://github.com/lxqt/lxqt-panel)
 * [lxqt-powermanagement](https://github.com/lxqt/lxqt-powermanagement)
 * [lxqt-runner](https://github.com/lxqt/lxqt-runner)
+* [lxqt-themes](https://github.com/lxqt/lxqt-themes)
+* [lxqt-admin](https://github.com/lxqt/lxqt-admin)
+* [lxqt-notificationd](https://github.com/lxqt/lxqt-notificationd)
+* [lxqt-about](https://github.com/lxqt/lxqt-about)
+* [lxqt-config](https://github.com/lxqt/lxqt-config)
+* [lxqt-policykit](https://github.com/lxqt/lxqt-policykit)
+* [lxqt-sudo](https://github.com/lxqt/lxqt-sudo)
+* [lxqt-openssh-askpass](https://github.com/lxqt/lxqt-openssh-askpass)
+* [lxqt-session](https://github.com/lxqt/lxqt-session)
+* [pavucontrol-qt](https://github.com/lxqt/pavucontrol-qt)
+* [xdg-desktop-portal-lxqt](https://github.com/lxqt/xdg-desktop-portal-lxqt)
+* [lxqt-archiver](https://github.com/lxqt/lxqt-archiver)
+* [screengrab](https://github.com/lxqt/screengrab)
+* [lximage-qt](https://github.com/lxqt/lximage-qt)
+* [qps](https://github.com/lxqt/qps)
+* [obconf-qt](https://github.com/lxqt/obconf-qt)
 
-<!-- this is out of place here 
-#### Misc Recommendations  
-* audacious - advanced audio player
-* cmst - QT GUI for Connman
-* featherpad - plain text editor
-* gvfs - trash support, mounting with udisks and remote filesystems for PCManFm-Qt
-* juffed - advanced text editor
-* meteo-qt - weather status information
-* nomacs - image viewer
-* [qlipper](https://github.com/pvanek/qlipper) - clipboard manager
-* [qps](https://github.com/QtDesktop/qps) - process manager
-* quassel - distributed IRC client
-* sddm - X11 and Wayland display manager (QML-based)
-* sddm-config-editor
-* trojita - IMAP e-mail client
-* vokoscreen - screencast creator 
-
--->
 
 These groups must be processed in this order but the order of components within the each group does not matter.     
 
@@ -209,7 +189,7 @@ At least on some operating systems like Arch Linux and Debian LXQt doesn't seem 
 
 ### Compiling all components individually
 
-The repositories of all components maintained by the LXQt project as well as nearly all othes stated above come with a file `README.md` providing information how to install the respective component.   
+The repositories of all components maintained by the LXQt project as well as nearly all others stated above come with a file `README.md` providing information how to install the respective component.   
 This information applies to compiling the archive files of regular releases as well.   
 The names of all components in the synopsis [above](Building-from-source#general) are links to those repositories you may just follow.   
 
