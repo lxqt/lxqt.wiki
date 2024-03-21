@@ -7,7 +7,7 @@ If running latest development snapshots is your intent please note that these ca
 We'll try to be verbose yet basic knowledge about working on the shell, package management and how to compile using CMake and GNU make is needed. You may just want to give it a try.   
 The descriptions stated below should work on any operating system of the *ix ecosystem, that is on all current Linux distributions as well as on BSD. For now distinct packages of Arch Linux, Debian / Ubuntu, Fedora and openSUSE are stated only. Additional distributions may be added.
  
-As for Debian to build the current release 1.3.x Debian version 12 ("bookworm") is mandatory.
+As for Debian to build the current release 1.4.x Debian version 12 ("bookworm") is mandatory.
 
 ## Prerequisites
 
@@ -17,7 +17,7 @@ Next we need to install the dependencies to compile LXQt. These are the build en
 
 ### Build environment
 
-A CMake version ≥ 3.1.0 is required, see documentation of your distribution.   
+A CMake version ≥ 3.1.8 is required, see documentation of your distribution.   
 
 #### Arch Linux
 
@@ -47,31 +47,31 @@ zypper install cmake git
 
 ### Qt
 
-Qt version ≥5.15 is required. This requirement is met by nearly all major Linux distributions so building Qt from source is hardly ever needed any more. On the other hand compiling Qt from its sources isn't exactly a trivial task and not within the scope of this document.   
+Qt version ≥6.6 is required now. Compiling Qt from its sources isn't exactly a trivial task and not within the scope of this document.   
 So if you need to compile Qt you may want to look into the various sources addressing this topic (and optionally tell us about your experience).   
 
 #### Arch Linux
 
 ```
-pacman --needed -S qt5-base qt5-svg qt5-tools qt5-x11extras
+pacman --needed -S qt6-base qt5-svg qt6-tools 
 ```
 
 #### Debian, Derivates
 
 ```
-apt install qtbase5-private-dev libqt5svg5-dev qttools5-dev libqt5x11extras5-dev libpolkit-qt5-1-dev
+apt install qtbase6-private-dev libqt5svg6-dev qttools6-dev libqt5x11extras6-dev libpolkit-qt6-1-dev
 ```
 
 #### Fedora
 
 ```
-dnf install qt5-qtbase-devel qt5-qtsvg-devel qt5-qttools-devel qt5-qtx11extras-devel
+dnf install qt6-qtbase-devel qt6-qtsvg-devel qt6-qttools-devel
 ```
 
 #### openSUSE
 
 ```
-zypper install libqt5-qtbase-private-headers-devel libqt5-qtsvg-devel libqt5-qttools-devel libqt5-qtx11extras-devel
+zypper install libqt6-qtbase-private-headers-devel libqt6-qtsvg-devel libqt6-qttools-devel 
 ```
 
 ### KDE components (Frameworks, KScreen)
@@ -85,13 +85,13 @@ pacman --needed -S kguiaddons libkscreen kidletime kwindowsystem solid
 #### Debian, Derivates
 
 ```
-apt-get install libkf5guiaddons-dev libkf5idletime-dev libkf5screen-dev libkf5windowsystem-dev libkf5solid-dev
+apt-get install libkf6guiaddons-dev libkf6idletime-dev libkf6screen-dev libkf6windowsystem-dev libkf6solid-dev
 ```
 
 #### Fedora
 
 ```
-dnf install kf5-kguiaddons-devel libkscreen-qt5-devel kf5-kidletime-devel kf5-kwindowsystem-devel kf5-solid-devel
+dnf install kf6-kguiaddons-devel libkscreen-qt6-devel kf6-kidletime-devel kf6-kwindowsystem-devel kf6-solid-devel
 ```
 
 #### openSUSE
@@ -105,15 +105,14 @@ zypper install kguiaddons-devel libkscreen2-devel kidletime-devel kwindowsystem-
 #### Arch Linux
 
 ```
-pacman --needed -S bash libstatgrab alsa-lib libpulse lm_sensors libconfig muparser upower polkit-qt5 sudo xorg-xmessage libxss libxcursor libxcomposite libxcb libxkbcommon-x11 libdbusmenu-qt5 libfm menu-cache gtk-update-icon-cache hicolor-icon-theme xdg-utils xdg-user-dirs oxygen-icons openbox libxslt
+pacman --needed -S bash libstatgrab alsa-lib libpulse lm_sensors libconfig muparser upower polkit-qt5 sudo xorg-xmessage libxss libxcursor libxcomposite libxcb libxkbcommon-x11  libfm menu-cache gtk-update-icon-cache hicolor-icon-theme xdg-utils xdg-user-dirs oxygen-icons openbox libxslt
 ```
 
 #### Debian, Derivates (Ubuntu see below)
 
 ```
-apt install bash gtk-update-icon-cache hicolor-icon-theme libasound2-dev libconfig-dev libdbusmenu-qt5-dev libexif-dev libfm-dev libjson-glib-dev libmenu-cache-dev libmuparser-dev libpolkit-agent-1-dev libpolkit-qt5-1-dev libpulse-dev libsensors4-dev libstatgrab-dev libudev-dev libupower-glib-dev libx11-xcb-dev libxcb-composite0-dev libxcb-damage0-dev libxcb-dpms0-dev libxcb-image0-dev libxcb-randr0-dev libxcb-screensaver0-dev libxcb-util0-dev libxcomposite-dev libxcursor-dev libxdamage-dev libxi-dev libxkbcommon-x11-dev libxss-dev libxtst-dev openbox-dev oxygen-icon-theme sudo x11-utils xdg-user-dirs xdg-utils xserver-xorg-input-libinput-dev libprocps-dev libproc2-dev
+apt install bash gtk-update-icon-cache hicolor-icon-theme libasound2-dev libconfig-dev libdbusmenu-qt5-dev libexif-dev libfm-dev libjson-glib-dev libmenu-cache-dev libmuparser-dev libpolkit-agent-1-dev  libpulse-dev libsensors4-dev libstatgrab-dev libudev-dev libupower-glib-dev libx11-xcb-dev libxcb-composite0-dev libxcb-damage0-dev libxcb-dpms0-dev libxcb-image0-dev libxcb-randr0-dev libxcb-screensaver0-dev libxcb-util0-dev libxcomposite-dev libxcursor-dev libxdamage-dev libxi-dev libxkbcommon-x11-dev libxss-dev libxtst-dev openbox-dev oxygen-icon-theme sudo x11-utils xdg-user-dirs xdg-utils xserver-xorg-input-libinput-dev libproc2-dev
 ```
-(`libprocps-dev` is available in up to Debian 11 / Ubuntu 22.10 and `libproc2-dev` is available in Debian 12 / Ubuntu 23.04 and later so one of the last two commands will fail - ignore it.)
 
 #### Ubuntu
 
@@ -128,7 +127,7 @@ dnf install systemd-devel bash libstatgrab-devel alsa-lib-devel pulseaudio-libs-
 #### openSUSE
 
 ```
-zypper install bash libstatgrab-devel alsa-devel libpulse-devel libsensors4-devel libconfig-devel muparser-devel libupower-glib-devel libpolkit-qt5-1-devel sudo libexif-devel xmessage libXss-devel libXcursor-devel libXcomposite-devel libxcb-devel xcb-util-devel libxkbcommon-x11-devel libdbusmenu-qt5-devel libfm-devel menu-cache-devel gtk3-tools hicolor-icon-theme xdg-utils xdg-user-dirs oxygen5-icon-theme openbox-devel libxslt-devel
+zypper install bash libstatgrab-devel alsa-devel libpulse-devel libsensors4-devel libconfig-devel muparser-devel libupower-glib-devel libpolkit-qt5-1-devel sudo libexif-devel xmessage libXss-devel libXcursor-devel libXcomposite-devel libxcb-devel xcb-util-devel libxkbcommon-x11-devel  libfm-devel menu-cache-devel gtk3-tools hicolor-icon-theme xdg-utils xdg-user-dirs oxygen5-icon-theme openbox-devel libxslt-devel
 ```
 
 ## Compiling
@@ -151,6 +150,9 @@ In order to meet all mutual dependencies the various components have to be compi
 * [libfm-qt](https://github.com/lxqt/libfm-qt)
 
 #### III (7 packages)
+
+
+
 * [lxqt-themes](https://github.com/lxqt/lxqt-themes)
 * [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin)
 * [obconf-qt](https://github.com/lxqt/obconf-qt)
@@ -165,7 +167,7 @@ In order to meet all mutual dependencies the various components have to be compi
 * [lxqt-admin](https://github.com/lxqt/lxqt-admin)
 * [lxqt-archiver](https://github.com/lxqt/lxqt-archiver)
 * [lxqt-config](https://github.com/lxqt/lxqt-config)
-* [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys)
+
 * [lxqt-notificationd](https://github.com/lxqt/lxqt-notificationd)
 * [lxqt-openssh-askpass](https://github.com/lxqt/lxqt-openssh-askpass)
 * [lxqt-policykit](https://github.com/lxqt/lxqt-policykit)
