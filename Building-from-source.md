@@ -74,30 +74,30 @@ dnf install qt6-qtbase-devel qt6-qtsvg-devel qt6-qttools-devel
 zypper install libqt6-qtbase-private-headers-devel libqt6-qtsvg-devel libqt6-qttools-devel 
 ```
 
-### KDE components (Frameworks, KScreen)
+### KDE components (Frameworks, KScreen, Layer-shell-qt)
 
 #### Arch Linux
 
 ```
-pacman --needed -S kguiaddons libkscreen kidletime kwindowsystem solid
+pacman --needed -S kguiaddons libkscreen kidletime kwindowsystem solid layer-shell-qt
 ```
 
 #### Debian, Derivates
 
 ```
-apt-get install libkf6guiaddons-dev libkf6idletime-dev libkf6screen-dev libkf6windowsystem-dev libkf6solid-dev
+apt-get install libkf6guiaddons-dev libkf6idletime-dev libkf6screen-dev libkf6windowsystem-dev libkf6solid-dev liblayershellqtinterface-dev
 ```
 
 #### Fedora
 
 ```
-dnf install kf6-kguiaddons-devel libkscreen-qt6-devel kf6-kidletime-devel kf6-kwindowsystem-devel kf6-solid-devel
+dnf install kf6-kguiaddons-devel libkscreen-qt6-devel kf6-kidletime-devel kf6-kwindowsystem-devel kf6-solid-devel layer-shell-qt-devel
 ```
 
 #### openSUSE
 
 ```
-zypper install kguiaddons-devel libkscreen2-devel kidletime-devel kwindowsystem-devel solid-devel
+zypper install kguiaddons-devel libkscreen2-devel kidletime-devel kwindowsystem-devel solid-devel layer-shell-qt
 ```
 
 ### Miscellaneous
