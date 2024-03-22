@@ -250,7 +250,7 @@ LXQT_PREFIX=/usr ./build_all_cmake_projects.sh
 
 ### Qt5 Support
 
-The script will build only with Qt6. For styling Qt5-based applications and having LXQt file dialog with them, the following packages are needed, usually provided by your package manager:
+The script will build only with Qt6. For styling Qt5-based applications and allowing them to use LXQt file dialog, the following packages are needed, usually provided by your package manager:
 
 * [libqtxdg 3.12.0](https://github.com/lxqt/libqtxdg/releases/tag/3.12.0)
 * [libfm-qt 1.4.0](https://github.com/lxqt/libfm-qt/releases/tag/1.4.0)
