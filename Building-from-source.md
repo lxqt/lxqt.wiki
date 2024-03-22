@@ -59,7 +59,7 @@ pacman --needed -S qt6-base qt6-svg qt6-tools
 #### Debian, Derivates
 
 ```
-apt install qtbase6-private-dev libqt6svg6-dev qttools6-dev libqt6x11extras6-dev libpolkit-qt6-1-dev
+apt install qtbase6-private-dev libqt6svg6-dev qttools6-dev libpolkit-qt6-1-dev
 ```
 
 #### Fedora
@@ -74,7 +74,7 @@ dnf install qt6-qtbase-devel qt6-qtsvg-devel qt6-qttools-devel
 zypper install libqt6-qtbase-private-headers-devel libqt6-qtsvg-devel libqt6-qttools-devel 
 ```
 
-### KDE components (Frameworks, KScreen, Layer-shell-qt)
+### Qt extensions developed by KDE team (Frameworks, KScreen, Layer-shell-qt)
 
 #### Arch Linux
 
