@@ -22,15 +22,12 @@ https://github.com/orgs/lxqt/projects/4/views/2
 
 Testing on labwc, wayfire, sway and hyprland.
 
-**Note**: On wayfire using the [lxqt-desktop-shell](https://gitlab.com/wayfireplugins/lxqt-desktop-shell/-/tree/main) plugin pcmanfm-qt desktop, notifications, panel and runner main issues are fixed.
-
 Labwc has added some good support for LXQt (window rules and actions) recently: desktop, top and left panel and runner working using [window rules](https://github.com/stefonarch/LXQt-Wayland-files/blob/7fbcd954630ac6860c432a9c90deb22d0519f337/lxqt-wayland/labwc/rc.xml#L68).
 
  Component | To fix | Issue/WIP/PR     | Notes 
 -----------|--------|-----------|-----------
-lxqt-panel      | position of the panel; Plugins not working: desktop switch, taskbar, kbindicator (is prevented from adding),show desktop, colorpicker     | - | Plugins working: sysstat, cpu monitor, network monitor, notifications, worldclock, main menu, wing menu, quicklaunch, mount, spacer, custom command, backlight, volume. 
+lxqt-panel      | position of the panel; Plugins not working: desktop switch, taskbar, kbindicator (is prevented from adding),show desktop, colorpicker     | https://github.com/lxqt/lxqt-panel/pull/2031 | Plugins working: sysstat, cpu monitor, network monitor, notifications, worldclock, main menu, wing menu, quicklaunch, mount, spacer, custom command, backlight, volume. 
 lxqt-powermanagement| Button settings | - | -
-lxqt-notificationd  | Position always center; steals focus |https://github.com/lxqt/lxqt-notificationd/pull/345 |Position and nofocus can be set with some compositors using window rules
 QTerminal           | qterminal dropdown disappears when loosing focus | - | -
 QTerminal           | dropdown windows have borders | https://github.com/lxqt/qterminal/pull/593 | A similar trick to https://github.com/lxqt/qterminal/pull/664 may be needed
 lxqt-leave          | "Close session" doesn't close compositor and foreign processes; lockscreen does nothing |- |3 lockers are available atm: swaylock, waylock and gtklock;WIP [lxqt-wlogout](https://github.com/stefonarch/lxqt-wlogout)
