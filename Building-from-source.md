@@ -105,7 +105,7 @@ zypper install kguiaddons-devel libkscreen2-devel kidletime-devel kwindowsystem-
 #### Arch Linux
 
 ```
-pacman --needed -S bash libstatgrab alsa-lib libpulse lm_sensors libconfig muparser upower polkit-qt5 sudo xorg-xmessage libxss libxcursor libxcomposite libxcb libxkbcommon-x11  libfm menu-cache gtk-update-icon-cache hicolor-icon-theme xdg-utils xdg-user-dirs oxygen-icons openbox libxslt
+pacman --needed -S bash libstatgrab alsa-lib libpulse lm_sensors libconfig muparser upower polkit-qt6 sudo xorg-xmessage libxss libxcursor libxcomposite libxcb libxkbcommon-x11  libfm menu-cache gtk-update-icon-cache hicolor-icon-theme xdg-utils xdg-user-dirs oxygen-icons openbox libxslt
 ```
 
 #### Debian, Derivates (Ubuntu see below)
@@ -127,7 +127,7 @@ dnf install systemd-devel bash libstatgrab-devel alsa-lib-devel pulseaudio-libs-
 #### openSUSE
 
 ```
-zypper install bash libstatgrab-devel alsa-devel libpulse-devel libsensors4-devel libconfig-devel muparser-devel libupower-glib-devel libpolkit-qt5-1-devel sudo libexif-devel xmessage libXss-devel libXcursor-devel libXcomposite-devel libxcb-devel xcb-util-devel libxkbcommon-x11-devel  libfm-devel menu-cache-devel gtk3-tools hicolor-icon-theme xdg-utils xdg-user-dirs oxygen5-icon-theme openbox-devel libxslt-devel
+zypper install bash libstatgrab-devel alsa-devel libpulse-devel libsensors4-devel libconfig-devel muparser-devel libupower-glib-devel libpolkit-qt6-1-devel sudo libexif-devel xmessage libXss-devel libXcursor-devel libXcomposite-devel libxcb-devel xcb-util-devel libxkbcommon-x11-devel  libfm-devel menu-cache-devel gtk3-tools hicolor-icon-theme xdg-utils xdg-user-dirs oxygen6-icon-theme openbox-devel libxslt-devel
 ```
 
 ## Compiling
@@ -204,8 +204,6 @@ make install
 Directory `build` should be outside the directory of the sources. `cmake` and `make` can and should be run by regular users, `make install` requires root privileges in order to write to the FHS. These can be acquired by `sudo`. This is depicted in section [Scripts to build in one step](Building-from-source#scripts-to-build-in-one-step) and mandates an invocation `sudo make install`. But when all components are compiled on their own its probably more convenient to open an additional root session and invoke `make install` there.   
 
 ### Scripts to build in one step
-
-## **NOTE: actually NOT working due to Qt6 port**
 
 Aside from hosting the main issue tracker repository [lxqt](https://github.com/lxqt/lxqt) provides some scripts to compile latest checkouts of the Git `master` development branch of all components in one step.   
 By default this repository does not contain any source code. Rather, source code is pulled by Git submodules, see below.   
