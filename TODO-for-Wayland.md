@@ -23,7 +23,7 @@ Testing on labwc, wayfire, sway, hyprland, kwin_wayland
 
  Component | To fix | Issue/WIP/PR     | Notes 
 -----------|--------|-----------|-----------
-lxqt-panel      |  Plugins not working: desktop switch (wlroots), kbindicator (is prevented from adding),show desktop(wlroots), colorpicker,mainmenu (bottom panel)  | https://github.com/lxqt/lxqt-panel/pull/2046| Plugins working: sysstat, cpu monitor, network monitor, notifications, worldclock, fancy menu, wing menu, quicklaunch, mount, spacer, custom command, backlight, volume. 
+lxqt-panel      |  Plugins not working: desktop switch (wlroots), kbindicator (is prevented from adding),show desktop(wlroots), colorpicker,mainmenu (bottom panel)  | https://github.com/lxqt/lxqt-panel/pull/2046| Plugins working: sysstat, cpu monitor, network monitor, Notification Area, worldclock, fancy menu, quicklaunch, mount, spacer, custom command, backlight, volume. 
 lxqt-powermanagement| Button settings | - | -
 QTerminal           | qterminal dropdown disappears when loosing focus | - | -
 QTerminal           | dropdown windows have borders | https://github.com/lxqt/qterminal/pull/593 | A similar trick to https://github.com/lxqt/qterminal/pull/664 may be needed
