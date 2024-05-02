@@ -4,7 +4,7 @@
 
 LXQt does not provide its own screensaver or screenlocker but any arbitrary screensaver/locker can be used.
 
-As of July 2021 in order to use the checkbox in [LXQt Session Settings](https://github.com/lxde/lxqt-session#lxqt-session-settings), lock actions from the leave-menu or lxqt-runner and lock actions  configured in [lxqt-config-powermanagement](https://github.com/lxqt/lxqt-powermanagement#translations) a xdg-screensaver compliant screensaver is needed. 
+In LXQt 1.0 and later in order to use the checkbox in [LXQt Session Settings](https://github.com/lxde/lxqt-session#lxqt-session-settings), lock actions from the leave-menu or lxqt-runner and lock actions  configured in [lxqt-config-powermanagement](https://github.com/lxqt/lxqt-powermanagement#translations) a xdg-screensaver compliant screensaver is needed. 
 
 ```xdg-screensaver 1.1.3``` supports the following screensavers:
 
@@ -17,7 +17,7 @@ As of July 2021 in order to use the checkbox in [LXQt Session Settings](https://
 Note that the latter three will install many GTK+ dependencies.
 
 
-A list of available screen-lockers can be found [here](https://wiki.archlinux.org/title/List_of_applications#Screen_lockers).
+A list of available screen-lockers can be found [here](https://wiki.archlinux.org/title/List_of_applications/Security#Screen_lockers).
 
 ### Configuration
 
