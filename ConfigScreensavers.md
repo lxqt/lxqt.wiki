@@ -38,11 +38,7 @@ Please refer to ```man xautolock``` for more details about possible configuratio
 
 A basic setup consists in adding in  [LXQt Session Settings](https://github.com/lxde/lxqt-session#lxqt-session-settings) under the "Autostart" section a command like  ```xautolock -locker i3lock```.
 
-Another approach is defining a lock command in `~/.config/lxqt/lxqt.conf`, example:
-```
-[Screensaver]
-lock_command=xsecurelock
-```
+
 
 
 
