@@ -252,7 +252,7 @@ The script will build only with Qt6. For styling Qt5-based applications and allo
 
 * [libqtxdg 3.12.0](https://github.com/lxqt/libqtxdg/releases/tag/3.12.0)
 * [libfm-qt 1.4.0](https://github.com/lxqt/libfm-qt/releases/tag/1.4.0)
-* [lxqt-qtplugin 1.4.0](https://github.com/lxqt/lxqt-qtplugin/releases/tag/1.4.0)
+* [lxqt-qtplugin 1.4.1](https://github.com/lxqt/lxqt-qtplugin/releases/tag/1.4.1)
 
 
 And if you want to compile them, you will need:
