@@ -49,7 +49,7 @@ The only GUI to configure KWin in LXQt sessions is [System Settings](https://use
 Keyboard shortcuts can be modified using KDE's `systemsettings`, configuration file `~/.config/kglobalshortcutsrc`. Unfortunately the "Shortcuts" module is provided only by `plasma-desktop` package. 
 If the deamon shouldn't start automatically add `/usr/lib/kglobalacceld` in "Session Settings" > "Autostart".
 
-**Note**: Kwin version 6.*  does not load `kglobalacessd` automatically therefore an autostart entry has  to be added for `/usr/lib/kglobalacceld`.
+**Note**: Kwin version 6.*  does not load `kglobalacceld` automatically anymore, therefore an autostart entry has  to be added for `/usr/lib/kglobalacceld`.
 
 #### Issues
 
