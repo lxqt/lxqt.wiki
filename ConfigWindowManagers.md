@@ -17,6 +17,7 @@ It can be chosen in configuration dialogue [LXQt Session Settings](https://githu
 #### Known Window Managers
 
 Listed in `/usr/share/lxqt/windowmanagers.conf` shipped by [LXQt Session](https://github.com/lxqt/lxqt-session/blob/master/config/windowmanagers.conf) and if installed are shown in _Session Settings > Window Manager_. Window manager not listed can be set by their path.
+
 #### Keyboard Shortcuts
 
 Window manager related shortcuts (raise/lower, maximize/minimize, desktop and window switching and else) are handled by their configuration and not by [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys). Therefore conflicts are possible, some of them will be notified at session startup. Avoiding identical shortcuts is recommended.
@@ -27,7 +28,7 @@ Window manager related shortcuts (raise/lower, maximize/minimize, desktop and wi
 
 For desktop effects, shadows, transparency and else a compositor has to be enabled. Kwin and Xfwm4 provide their own compositor, for openbox or other Window Managers 'picom' (active fork of compton) can be used.
 
-A configuration tool for picom is in development: [https://github.com/redtide/picom-conf/](picom.conf)
+A configuration tool for picom is: [https://github.com/redtide/picom-conf/](picom.conf)
 
 
 ### Openbox
@@ -47,6 +48,8 @@ The only GUI to configure KWin in LXQt sessions is [System Settings](https://use
 #### Shortcuts
 Keyboard shortcuts can be modified using KDE's `systemsettings`, configuration file `~/.config/kglobalshortcutsrc`. Unfortunately the "Shortcuts" module is provided only by `plasma-desktop` package. 
 If the deamon shouldn't start automatically add `/usr/lib/kglobalacceld` in "Session Settings" > "Autostart".
+
+**Note**: Kwin version 6.*  does not load `kglobalacessd` automatically therefore an autostart entry has  to be added for `/usr/lib/kglobalacceld`.
 
 #### Issues
 
