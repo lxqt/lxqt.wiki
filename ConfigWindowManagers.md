@@ -69,7 +69,7 @@ MinimizeAll=Alt+D,none,MinimizeAll
 ...
 
 ```
-With `xdotool` a "Show Desktop" button on the panel can be created by adding the "Custom Command" plugin, set `xdotool key "alt+d"` (if shhortcut is Alt D) as left click command, icon `desktop.svg` and unset all other settings.
+With `xdotool` a "Show Desktop" button on the panel can be created by adding the "Custom Command" plugin, set `xdotool key "alt+d"` (if shortcut is Alt D) as left click command, icon `desktop.svg` and unset all other settings.
 
 ### Xfwm4
 
