@@ -49,13 +49,12 @@ The only GUI to configure KWin in LXQt sessions is KDE's [System Settings](https
 
 #### Shortcuts
 KDE stores keyboard shortcuts in the `~/.config/kglobalshortcutsrc` configuration file. The GUI can be installed separately, but requires the complete `plasma-desktop` package.
-If the `kglobalacceld` deamon shouldn't start automatically add `/usr/lib/kglobalacceld` in LXQt `Session Settings > Autostart`.
 
-**Note**: Kwin version 6.*  does not load `kglobalacceld` automatically anymore, therefore an autostart entry has  to be added for `/usr/lib/kglobalacceld`.
+**Note**: Kwin version 6.*  does not start `kglobalacceld` automatically anymore, adding  `/usr/lib/kglobalacceld` in LXQt `Session Settings > Autostart` is needed.
 
 #### Issues
 
-KWin does not distinguish PcManFm-qt windows from the desktop which is drawn by PcManFm-qt. Eventually open file manager windows will therefore not be minimized but only blurred. To have "Show Desktop" fully working following steps are necessary:
+KWin does not distinguish PcManFm-Qt windows from the desktop which is drawn by PcManFm-Qt. Eventually open file manager windows will therefore not be minimized but only blurred. To have "Show Desktop" fully working following steps are necessary:
 * In `lxqt-globalshortcuts` "Show Desktop" keybinding is disabled
 * No "Show Desktop" plugin on any panel
 * In _KDE Systemsettings > Window Managment > KWin Scripts_ "MinimizeAll" is activated
@@ -70,6 +69,7 @@ MinimizeAll=Alt+D,none,MinimizeAll
 ...
 
 ```
+With `xdotool` a "Show Desktop" button on the panel can be created by adding the "Custom Command" plugin, set `xdotool key "alt+d"` (if shhortcut is Alt D) as left click command, icon `desktop.svg` and unset all other settings.
 
 ### Xfwm4
 
