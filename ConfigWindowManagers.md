@@ -43,11 +43,13 @@ Keyboard shortcuts can only be changed, added or removed editing directly `~/.co
 
 ### KWin
 
-The only GUI to configure KWin in LXQt sessions is [System Settings](https://userbase.kde.org/System_Settings) of KDE. Unfortunately this represents a drawback of using KWin as a large part of KDE is needed to get this tool to work reasonably in LXQt sessions. A minimal working setup to configure KWin can be achieved installing only `systemsettings kitemmodels plasma-workspace`.
+The KWin configuration is stored in `~/.config/kwinrc`. Note that the KDE Plasma concepts for window management differ from Xorg de-facto standard concepts. Therefore the integration with LXQt is not always straight forward.
+
+The only GUI to configure KWin in LXQt sessions is KDE's [System Settings](https://userbase.kde.org/System_Settings). Unfortunately this represents a drawback of using KWin as part of KDE Plasma is needed to get this to work reasonably in LXQt sessions. A minimal working setup to configure KWin can be achieved by installing `systemsettings kitemmodels plasma-workspace`.
 
 #### Shortcuts
-Keyboard shortcuts can be modified using KDE's `systemsettings`, configuration file `~/.config/kglobalshortcutsrc`. Unfortunately the "Shortcuts" module is provided only by `plasma-desktop` package. 
-If the deamon shouldn't start automatically add `/usr/lib/kglobalacceld` in "Session Settings" > "Autostart".
+KDE stores keyboard shortcuts in the `~/.config/kglobalshortcutsrc` configuration file. The GUI can be installed separately, but requires the complete `plasma-desktop` package.
+If the `kglobalacceld` deamon shouldn't start automatically add `/usr/lib/kglobalacceld` in LXQt `Session Settings > Autostart`.
 
 **Note**: Kwin version 6.*  does not load `kglobalacceld` automatically anymore, therefore an autostart entry has  to be added for `/usr/lib/kglobalacceld`.
 
