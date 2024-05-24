@@ -38,8 +38,6 @@ Please refer to ```man xautolock``` for more details about possible configuratio
 
 A basic setup consists in adding in  [LXQt Session Settings](https://github.com/lxde/lxqt-session#lxqt-session-settings) under the "Autostart" section a command like  ```xautolock -locker i3lock```.
 
-#### Screenlockers not supported by xdg-screensaver
-
 A custom screenlocker can be set manually in `~/.config/lxqt/lxqt.conf`:
 
 ```
