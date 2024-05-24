@@ -40,7 +40,7 @@ A basic setup consists in adding in  [LXQt Session Settings](https://github.com/
 
 #### Screenlockers not supported by xdg-screensaver
 
-A custom screenlocker can be set manually in ~/.config/lxqt/lxqt.conf:
+A custom screenlocker can be set manually in `~/.config/lxqt/lxqt.conf`:
 
 ```
 [Screensaver]
