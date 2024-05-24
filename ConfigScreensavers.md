@@ -40,8 +40,10 @@ A basic setup consists in adding in  [LXQt Session Settings](https://github.com/
 
 A custom screenlocker can also be set manually in ~/.config/lxqt/lxqt.conf:
 
+```
 [Screensaver]
 lock_command=xsecurelock
+```
 
 
 
