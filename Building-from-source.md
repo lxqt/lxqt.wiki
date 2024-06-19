@@ -7,7 +7,7 @@ If running latest development snapshots is your intent please note that these ca
 We'll try to be verbose yet basic knowledge about working on the shell, package management and how to compile using CMake and GNU make is needed. You may just want to give it a try.   
 The descriptions stated below should work on any operating system of the *ix ecosystem, that is on all current Linux distributions as well as on BSD. For now distinct packages of Arch Linux, Debian / Ubuntu, Fedora and openSUSE are stated only. Additional distributions may be added.
  
-As for Debian to build the current release 1.4.x Debian version 12 ("bookworm") is mandatory.
+As for Debian to build the release 1.4.x Debian version 12 ("bookworm") is mandatory.
 
 ## Prerequisites
 
@@ -148,12 +148,12 @@ In order to meet all mutual dependencies the various components have to be compi
 * [libsysstat](https://github.com/lxqt/libsysstat)
 * [qtxdg-tools](https://github.com/lxqt/qtxdg-tools)
 * [libfm-qt](https://github.com/lxqt/libfm-qt)
+* [libdbusmenu-lxqt](https://github.com/lxqt/libdbusmenu-lxqt)
 
 #### III (4 packages)
 
 * [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys)
 * [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin)
-* [libdbusmenu-lxqt](https://github.com/lxqt/libdbusmenu-lxqt)
 * [qtermwidget](https://github.com/lxqt/qtermwidget)
 
 #### IV - All remaining packages in any order
