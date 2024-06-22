@@ -53,6 +53,8 @@ Kvantum appearance can be configured in `Kvantum Manager`.
 * Qt Palette colors can be modified in lxqt-config-appearence > Widget Style > Qt Palette. In themes like Frost, Dark and Light palette colors are used at some extent. In LXQt 1.0.0 and later customized palettes can be saved and loaded; they are saved in `~/.local/share/lxqt/palettes/` .
 * Window decoration, titlebar and window buttons can be configured in the settings of the [window manager](https://github.com/lxqt/lxqt/wiki/ConfigWindowManagers) used.
 
+For theming Qt5 applications some extra packages are needed, see https://github.com/lxqt/lxqt/wiki/Building-from-source#qt5-support
+
 
 For some infos about how to create a nice looking environment take a look at this [Manjaro Wiki entry](https://wiki.manjaro.org/index.php/LXQt#Theming).
 
