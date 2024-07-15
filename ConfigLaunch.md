@@ -12,14 +12,14 @@ exec startlxqt
 
 In FreeBSD, add the following line to the file `~/.xinitrc`. 
 ```
-exec dbus-launch --exit-with-x11 ck-launch-session startlxqt"
+exec dbus-launch --exit-with-x11 ck-launch-session startlxqt
 ``` 
-The session can be launched by invoking `startx` in the shell of the virtual terminal.
+The session can be launched by invoking `startx` shell command.
 
 > [!WARNING]
 > Ensure one of the following conditions is true regarding the `~/.xinitrc` file:
->     - only one entry exists
->     - multiple entries follow the rules described [here](https://wiki.archlinux.org/title/xinit)
+> * only one entry exists
+> * multiple entries follow the rules described [here](https://wiki.archlinux.org/title/xinit).
 
 ### Launching by display managers
 
