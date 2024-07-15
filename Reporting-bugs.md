@@ -1,6 +1,6 @@
-All our issues are tracked on GitHub.   
+All our issues are tracked on GitHub.
 
-Please kindly use the search to check whether the problem you're seeing has already been reported.   
+Please use the search to check if the problem you're about to report has already been reported.   
 
 All general LXQt bug reports should be filed on the general LXQt bug tracker at https://github.com/lxqt/lxqt/issues.   
 
