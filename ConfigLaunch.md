@@ -4,11 +4,22 @@ LXQt sessions are launched by a script `startlxqt` and handled by a binary ("ses
 
 ### Launching from virtual terminals
 
-In order to launch LXQt sessions from virtual terminals you have to write a line
+In Linux, add the following line to the file `~/.xinitrc`.
+
 ```
 exec startlxqt
 ```
-in file `~/.xinitrc` (and make sure no other "exec" entry like this exists). The session can be launched by simply running `startx` in a virtual terminal's shell that way.   
+
+In FreeBSD, add the following line to the file `~/.xinitrc`. 
+```
+exec dbus-launch --exit-with-x11 ck-launch-session startlxqt"
+``` 
+The session can be launched by invoking `startx` in the shell of the virtual terminal.
+
+> [!WARNING]
+> Ensure one of the following conditions is true regarding the `~/.xinitrc` file:
+>     - only one entry exists
+>     - multiple entries follow the rules described [here](https://wiki.archlinux.org/title/xinit)
 
 ### Launching by display managers
 
