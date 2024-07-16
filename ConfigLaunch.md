@@ -6,12 +6,12 @@ LXQt sessions are launched by a script `startlxqt` and handled by a binary ("ses
 
 In Linux, add the following line to the file `~/.xinitrc`.
 
-```
+```shell
 exec startlxqt
 ```
 
 In FreeBSD, add the following line to the file `~/.xinitrc`. 
-```
+```shell
 exec dbus-launch --exit-with-x11 ck-launch-session startlxqt
 ``` 
 The session can be launched by invoking `startx` shell command.
@@ -34,7 +34,7 @@ Important: This applies only to systems running systemd which have this problem.
 
 On some systems (like the default ArchLinux install), dbus-daemon is started as a systemd service before the xserver thus it has no $DISPLAY variable set in it's environment, leding to crashes. Systemd by default includes a script to fix this by fetching the variables in /etc/X11/xinit/xinitrc.d/50-systemd-user.sh. If you encounter this kind of crash add the following lines to your .xinitrc before `exec startlxqt`
 
-```
+```shell
 if [ -d /etc/X11/xinit/xinitrc.d ] ; then
  for f in /etc/X11/xinit/xinitrc.d/?*.sh ; do
   [ -x "$f" ] && . "$f"
