@@ -1,22 +1,21 @@
-This is the wiki of LXQt which is the fusion of the LXDE-Qt and Razor-qt projects, as well as the continuation of the LXDE project.
+![image](https://github.com/user-attachments/assets/9eda4a81-d65e-4aab-92b7-1f6bd6af7f7d)
+# Welcome to the LXQt wiki
 
-For more information visit [our website](https://lxqt-project.org/).   
-Those interested in performance may have a look at this [blogpost](http://blog.lxde.org/?p=1333) by PCMan.   
+This is the wiki of [the LXQt project](https://lxqt-project.org), which is the fusion of the [LXDE-Qt](https://blog.lxde.org/2013/07/03/lxde-qt-preview/) and [Razor-qt](https://github.com/Razor-qt/razor-qt) projects, as well as the continuation of [the LXDE project](https://www.lxde.org).
 
-For now the available pages are sorted into these sections (see sidebar as well):
+Those interested in performance may have a look at this [blogpost](http://blog.lxde.org/?p=1333) by PCMan.
 
-#### Introduction
-Should give some overview what LXQt is actually about.   
+## Introduction
+LXQt is a free and open source lightweight [desktop environment](https://en.wikipedia.org/wiki/Desktop_environment).
 
-#### Installation
-Getting started with LXQt.   
-Both information about binary packages as provided by distributions as well as instructions how to compile from the sources are available.   
-In addition, there's information about third-party applications which may complement LXQt.   
+### Installation
+* [Precompiled binary packages](https://github.com/lxqt/lxqt/wiki/Binary-packages) are provided by all major Linux and BSD distributions.   
+* Instructions on how to compile from the sources are available [here](https://github.com/lxqt/lxqt/wiki/Building-from-source).   
 
-#### Configuration
+### Configuration
 Brief introduction to concepts of the configuration.   
 
-#### Development
+### Development
 Miscellaneous pages about development.   
 Bug reporting, hints for potential contributors, how to contribute to [[Translation]] as well as some pages collecting ideas about future development.
 
