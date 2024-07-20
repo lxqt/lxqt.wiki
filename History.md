@@ -1,7 +1,7 @@
-People often confuse LXQt as a *rewrite* of LXDE in Qt. However, this is not true.
+People often confuse LXQt as a *rewrite* of [LXDE](https://www.lxde.org) in Qt. However, this is not true.
 
 ## LXDE-Qt
-[PCMan](https://github.com/PCMan), the original author of LXDE, started [experimenting with Qt](http://blog.lxde.org/?p=966) by implementing a GUI for PCManFM in Qt. While doing so he wrote [a guide for migrating from GTK+ to Qt](http://blog.lxde.org/?p=1000), where he sums up his experiences.
+[PCMan](https://github.com/PCMan), the original author of LXDE, started [experimenting with Qt](http://blog.lxde.org/?p=966) by implementing a GUI for [PCManFM](https://en.wikipedia.org/wiki/PCMan_File_Manager) in Qt. While doing so he wrote [a guide for migrating from GTK+ to Qt](http://blog.lxde.org/?p=1000), where he sums up his experiences.
 
 When he released a [preview](http://blog.lxde.org/?p=1013), some people feared that a Qt-based desktop environment would be resource-heavy and bloated. So, he posted about [LXDE-Qt not being bloated](http://blog.lxde.org/?p=1026). LXDE was written in GTK+2, but times changed, and GTK+3 arrived. GTK+3 changed people's opinions so much so that an LXDE port to Qt was considered superior to a port to GTK+3.
 
@@ -9,7 +9,7 @@ When he released a [preview](http://blog.lxde.org/?p=1013), some people feared t
 > For those interested in numbers, read [PCMan's post about resource usage and performance](http://blog.lxde.org/?p=1117).
 
 ## Razor-qt
-While PCMan was experimenting with Qt, another group of people was working on a Qt-based desktop environment called Razor-qt. Eventually the the people behind the LXDE-Qt and Razor-qt projects [decided to work together](http://blog.lxde.org/?p=1046). Thus was born *LXQt*. So, instead of being a rewrite of LXDE in Qt, LXQt is rather a *lightweight* [desktop environment heavily based on the Razor-qt code base](http://blog.lxde.org/?p=1312), and developed by a team consisting of LXDE and ex-Razor-qt developers.
+While PCMan was experimenting with Qt, another group of people was working on a Qt-based desktop environment called Razor-qt. Eventually the people behind the LXDE-Qt and Razor-qt projects [decided to work together](http://blog.lxde.org/?p=1046). Thus was born *LXQt*. So, instead of being a rewrite of LXDE in Qt, LXQt is rather a *lightweight* [desktop environment heavily based on the Razor-qt code base](http://blog.lxde.org/?p=1312), and developed by a team consisting of LXDE and ex-Razor-qt developers.
 
 ## LXQt
 [The announcement of the first alpha release of LXQt](https://blog.lxde.org/2014/04/27/the-first-alpha-release-of-lxde-qt-or-lxqt-is-in-preparation/) used the phrase "LXDE-Qt or LXQt". Some distributions still have it categorized under the name LXDE-Qt, for historical reasons that should be clear by now. However, the debate is settled, and the official name of the project is LXQt.
