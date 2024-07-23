@@ -1,5 +1,3 @@
-## Launching LXQt sessions
-
 LXQt sessions are launched by a script `startlxqt` and handled by a binary ("session manager") `lxqt-session` which belongs to [lxqt-session](https://github.com/lxde/lxqt-session).   
 
 ## Launching from virtual terminals
