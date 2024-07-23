@@ -15,6 +15,7 @@
 [[Screensavers/Locker|ConfigScreensavers]]     
 [[Miscellaneous|ConfigMiscellaneous]]   
 [[Theming|Theming]]   
+[PCManFm-Qt](https://github.com/lxqt/pcmanfm-qt/wiki)
 
 # Development
 [[Reporting bugs|Reporting-bugs]]   
