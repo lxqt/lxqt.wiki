@@ -9,7 +9,7 @@
 [[Third party apps|Third-party-apps]]   
 
 # Configuration
-[[General|ConfigGeneral]]   
+[[General|General]]   
 [[Launching LXQt sessions|Launching-LXQt-sessions]]   
 [[Window managers|ConfigWindowManagers]]  
 [[Screensavers/Locker|ConfigScreensavers]]     
