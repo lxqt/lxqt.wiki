@@ -18,17 +18,17 @@ The main configuration files are
 | archiver | lxqt-config-archiver.conf |
 
  
-## Pcmanfm-qt 
+## PCManFM-Qt 
 
 * User settings are stored in ` ~/.config/pcmanfm-qt/lxqt/`
 * Custom actions can be created in` ~/.local/share/file-manager/actions/`
 
-PcManFm-qt is documented in detail at the [PcManFm-qt Wiki](https://github.com/lxqt/pcmanfm-qt/wiki). 
+PCManFM-Qt is documented in detail at the [PCManFM-Qt Wiki](https://github.com/lxqt/pcmanfm-qt/wiki). 
 
-## PavuControl-qt
+## pavucontrol-qt
 
 User settings are stored in `~/.config/pavucontrol-qt/`
 
-## LXimage-qt
+## LXImage-Qt
 
 User settings are stored in `~/.config/lximage-qt/`
