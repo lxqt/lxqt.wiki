@@ -7,8 +7,7 @@ If running latest development snapshots is your intent please note that these ca
 We'll try to be verbose yet basic knowledge about working on the shell, package management and how to compile using CMake and GNU make is needed. You may just want to give it a try.   
 The descriptions stated below should work on any operating system of the *ix ecosystem, that is on all current Linux distributions as well as on BSD. For now distinct packages of Arch Linux, Debian / Ubuntu, Fedora and openSUSE are stated only. Additional distributions may be added.
  
-As for Debian to build the release 1.4.x Debian version 12 ("bookworm") is mandatory while to build 2.0.x
-testing with experimental repositories enabled is needed.
+As for Debian to build the release 1.4.x Debian version 12 ("bookworm") is mandatory while to build version 2.0 and higher Debian testing with experimental repositories enabled (only for `layer-shell-qt v6.*`) is needed.
 
 ## Prerequisites
 
