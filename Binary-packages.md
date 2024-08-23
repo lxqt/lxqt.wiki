@@ -27,12 +27,12 @@ LXQt is available in Debian's official repositories (LXQt 1.2.0 in Debian 12 "bo
 
 #### official repositories
 
-LXQt is available in the official repositories as of Ubuntu 18.04 "Bionic Beaver" and later. Note that the current release 1.1.0 hasn't been included in Ubuntu so far and is expected to be available in 22.10 only. Newest version is 0.17, available in Lubuntu 21.10 "Impish" and 22.04 "Jammy".
+LXQt is available in the official repositories as of Ubuntu 18.04 "Bionic Beaver" and later. Note that the current release 1.4.0 hasn't been included in Ubuntu so far and is expected to be available in 24.10 only. Newest version is 1.3.0, available in Lubuntu 24.04 Noble "Numbat"
 The metapackages are the same as in Debian.   
 
 #### PPAs
 
-A ppa with LXQt 1.1.x packages for Ubuntu _Jammy Jellyfish_ 22.04 LTS  is [available](https://launchpad.net/~severusseptimius/+archive/ubuntu/lxqt) now.
+A ppa with LXQt 1.4.x packages for Ubuntu "Jammy Jellyfish" 22.04 LTS and 24.04 "Noble Numbat" is [available](https://launchpad.net/~lubuntu-dev/+archive/ubuntu/backports/+packages),
 
 ## Fedora
 
