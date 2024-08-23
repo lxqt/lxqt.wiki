@@ -1,4 +1,4 @@
-Global configuration files are stored in `/etc/xdg/lxqt/` whereas user-specific configuration files are stored in `~/.config/lxqt/`, the [INI](https://en.wikipedia.org/wiki/INI_file) format is used.   
+Global configuration files are `/etc/xdg/lxqt-qtxdg.conf/` and files in `/usr/share/lxqt/` whereas user-specific configuration files are stored in `~/.config/lxqt/`, the [INI](https://en.wikipedia.org/wiki/INI_file) format is used.   
 
 The main configuration files are
 
@@ -25,10 +25,22 @@ The main configuration files are
 
 PCManFM-Qt is documented in detail at the [PCManFM-Qt Wiki](https://github.com/lxqt/pcmanfm-qt/wiki). 
 
-## pavucontrol-qt
+## Pavucontrol-Qt
 
 User settings are stored in `~/.config/pavucontrol-qt/`
 
 ## LXImage-Qt
 
 User settings are stored in `~/.config/lximage-qt/`
+
+## QTerminal 
+
+User settings are stored in `~/.config/qterminal.org/`
+
+## LXQt-Archiver
+
+User settings are stored in `~/.config/lxqt/archiver.conf 
+`
+## ScreenGrab
+
+User settings are stored in `~/.config/screengrab/`
