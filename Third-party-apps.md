@@ -7,7 +7,7 @@ in the wikis of Linux distributions [Arch Linux], [Manjaro] or [Gentoo].
 
 ## Display managers
 
-The display manager recommended to be used with LXQt is [SDDM] but any other
+The display manager recommended to be used with LXQt is [SDDM] or [greetd] but any other
 display manager like GDM or LightDM is working, too.
 
 ## Complementary tools geared towards LXQt
@@ -26,10 +26,6 @@ GUI for editing SDDM configuration.
 Alternate application (window) switcher meant to be more configurable and
 featureful than e. g. its counterpart provided by Openbox.
 
-#### [Wing Menu]
-
-Advanced menu plugin for the LXQt Panel with favorites and different display options.
-
 ### Networking
 
 #### [cmst] - QT GUI for Connman
@@ -47,7 +43,6 @@ unlike its preexisting counterparts written in Qt.
 * [audacious]  - Advanced audio player
 * [FeatherPad] - Text editor with many features
 * [gvfs]       - Trash support, mounting with udisks and remote filesystems for PCManFm-Qt
-* [JuffEd]     - Advanced text editor
 * [meteo-qt]   - Weather status information
 * [nomacs]     - Image viewer
 * [Qarma]      - Qt utility for displaying dialog boxes from shell scripts or command line.
@@ -68,9 +63,9 @@ unlike its preexisting counterparts written in Qt.
 [cmst]:             https://github.com/andrew-bibb/cmst
 [FeatherPad]:       https://github.com/tsujan/FeatherPad
 [gvfs]:             https://wiki.gnome.org/Projects/gvfs
-[JuffEd]:           http://juffed.com/en/
+[greetd]:           https://git.sr.ht/~kennylevinsen/greetd
 [lxqt-appswitcher]: https://github.com/zjes/lxqt-appswitcher
-[lxqt-qt5ct]:       https://gitlab.com/Zatherz/lxqt-qt5ct
+[lxqt-qt6ct]:       https://gitlab.com/Zatherz/lxqt-qt6ct
 [meteo-qt]:         https://github.com/dglent/meteo-qt
 [NetworkManager]:   https://wiki.gnome.org/Projects/NetworkManager
 [nm-tray]:          https://github.com/palinek/nm-tray
@@ -85,4 +80,4 @@ unlike its preexisting counterparts written in Qt.
 [sddm-conf]:        https://github.com/qtilities/sddm-conf
 [Trojita]:          http://trojita.flaska.net/
 [vokoscreen]:       https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html
-[Wing Menu]:        https://github.com/elviosak/plugin-wingmenu/
+
