@@ -11,11 +11,11 @@ If you want the latest LXQt on such a distribution you can build it using the in
 
 The stable release is available in community repo, packages' names are the same as upstream. A group `lxqt` exists and pulls all relevant ones.
 
-Latest VCS code is provided in the AUR, packages' names are the same as upstream suffixed by `-git`, meta-package `lxqt-desktop-git` pulls all of them. Unofficial prebuilt -git packages, which are maintained by @yan12125, are available from the [archlinuxcn](https://github.com/archlinuxcn/repo) repository.
+Latest VCS code is provided in the AUR, packages' names are the same as upstream suffixed by `-git`, meta-package `lxqt-desktop-git` pulls all of them.
 
-## Manjaro
+## Manjaro, EndeavourOs
 
-Nearly identical as Arch Linux. Note that prebuilt packages from the archlinuxcn repository mentioned above only support Arch Linux, and running them on Manjaro may lead to errors.
+Nearly identical as Arch Linux.
 
 ## Debian, Derivatives
 
