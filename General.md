@@ -15,7 +15,7 @@ The main configuration files are
 | locale | lxqt-config-locale.conf |
 | filedialog | filedialog.conf |
 | notifications | notifications.conf |
-| archiver | lxqt-config-archiver.conf |
+| archiver | archiver.conf |
 
  
 ## PCManFM-Qt 
