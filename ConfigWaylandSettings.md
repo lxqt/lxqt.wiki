@@ -15,12 +15,12 @@ Note that also ScreenGrab does not support Wayland either.
 
 #### Compositors
 
-The compositor can be chosen in the settings. The supported stacking compositors are LabWC, Wayfire and kwin_wayland, while the tiling ones are Hyprland,river and Sway. Other compositors based on wlroots can also be used; for starting an LXQt session under them, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor.
+The compositor can be chosen in the settings. The supported stacking compositors are labwc, Wayfire and kwin_wayland, while the tiling ones are Hyprland, river and Sway. Other compositors based on wlroots can also be used; for starting an LXQt session under them, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor.
 
-For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and LabWC, where the default configurations are used. A GUI configuration tool is available for LabWC (labwc-tweaks) and Wayfire (wcm).
+For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and labwc, where the default configurations are used. A GUI configuration tool is available for labwc (labwc-tweaks) and Wayfire (wcm).
 
 
-| Features          | Hyprland | LabWC    | Kwin_wayland | River  | Sway   | Wayfire  |
+| Features          | Hyprland | labwc    | Kwin_wayland | River  | Sway   | Wayfire  |
 |-------------------|:---------|:---------|:-------------|:-------|:-------|:---------|
 | Type              | Tiling   | Stacking | Stacking     | Tiling | Tiling | Stacking |
 | Gui Configuration |       -  | partial  | yes          |     -  |    -   | yes      |
@@ -47,7 +47,7 @@ The corresponding `.desktop` file has to be marked as "Trusted" in `/usr/share/a
 
 #####  Brightness, Volume, Multimedia Keys (XF86-*)
 
-Please check your compositor configuration if some of them aren't working. Sway, for example, uses `pactl` (part of libpulse) for volume, while LabWC and wayfire use `pamixer` by default, which may not be present in your installation.
+Please check your compositor configuration if some of them aren't working. Sway, for example, uses `pactl` (part of libpulse) for volume, while labwc and Wayfire use `pamixer` by default, which may not be present in your installation.
 
 #### Third party tools (mostly for wlroots aka NOT usable under kwin_wayland)
 
