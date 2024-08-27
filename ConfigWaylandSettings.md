@@ -3,34 +3,34 @@ ConfigWaylandSettings
 
 ## General
 
-For overall Wayland support LXQt 2.1.x or -git is mandatory while most components support Wayland already in v.2.x.
+For an overall Wayland support, LXQt 2.1.x or -git is required, while most components already support Wayland in V2.0.x.
 
-[lxqt-wayland-session](https://github.com/lxqt/lxqt-wayland-session) has to be installed to enable "Wayland Settings" in "Session Settings". The panel can choose a different backend for the panel for different compositors, enabling workspace switcher and other workspace related menu items and more. At the moment available backends are X11 (xcb), a general one for wlroots and one for kwin_wayland.
+[lxqt-wayland-session](https://github.com/lxqt/lxqt-wayland-session) has to be installed for enabling "Wayland Settings" in "Session Settings". The panel can choose a specific backend for each compositor to enable workspace switcher, other workspace related menu-items, and more. At the moment the available backends are X11 (xcb), a general one for wlroots-based compositors, and another for kwin_wayland.
 
 #### Disabled Components
 
-Some components can not be used under Wayland and an information dialog is shown instead. This includes "Keyboard and Mouse", "Shortcut Keys", power key settings in "Power Management" and "Monitor Settings" which will work under kwin_wayland only. Those settings are handled now directly by the compositor and can be configured in its settings. Some panel widgets are not supported at all (Keyboard State) or not on every compositor (Desktop Switcher, Show Desktop), depending if there is an dedicated backend available or not. Some right click menu items in taskbar window buttons are greyed out if unavailable.
+Some components cannot be used under Wayland, and an information dialog will be shown if they are launched there. This includes "Keyboard and Mouse", "Shortcut Keys", power key settings in "Power Management", and "Monitor Settings" which works only under kwin_wayland. Those settings are handled directly by the compositor now and can be configured in its settings. Some panel widgets are not supported at all (Keyboard State) or not on every compositor (Desktop Switcher, Show Desktop), depending on whether there is a dedicated backend available or not. Some right click menu-items of task-bar buttons are grayed out if unavailable.
 
-Note that also ScreenGrab is actually not supporting Wayland.
+Note that also ScreenGrab does not support Wayland either.
 
 #### Compositors
 
-The compositor can be chosen in the settings. Actually supported are Labwc, Wayfire, kwin_wayland (stacking) and Hyprland,river and Sway (tiling). Other compositors based on wlroots can be used; to use an LXQt session the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor.
+The compositor can be chosen in the settings. The supported stacking compositors are LabWC, Wayfire and kwin_wayland, while the tiling ones are Hyprland,river and Sway. Other compositors based on wlroots can also be used; for starting an LXQt session under them, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor.
 
-For the supported compositors a minimal default setting based on the default setting is shipped and will be installed in `~/.config/lxqt/wayland/` folder at first start, except for `kwin_wayland` and Labwc where the default configuration is used. A GUI configuration tool is available for Labwc (labwc-tweaks) and Wayfire (wcm).
+For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and LabWC, where the default configurations are used. A GUI configuration tool is available for LabWC (labwc-tweaks) and Wayfire (wcm).
 
 
-| Features          | Hyprland | Labwc    | Kwin_wayland | River  | Sway   | Wayfire  |
+| Features          | Hyprland | LabWC    | Kwin_wayland | River  | Sway   | Wayfire  |
 |-------------------|:---------|:---------|:-------------|:-------|:-------|:---------|
 | Type              | Tiling   | Stacking | Stacking     | Tiling | Tiling | Stacking |
 | Gui Configuration |       -  | partial  | yes          |     -  |    -   | yes      |
 | Animations/Effects| yes      | Shadows only | yes      |     -  |    -   | yes      |
 | Titlebar Menu     | -        | Custom   |  Default     | -      | -      | -        |
-| Config File Format| custom   | xml      | ini          | script | custom | ini      |   
-| Screen Magnifier  | yes      | yes      | yes          |     -  |  -     | yes      |       
-| Notes             |          |          |Kwin has its own lock settings consider disabling it.|Taskbar cannot activate windows on other tags.|        |     |   |     
+| Config File Format| custom   | xml      | ini          | script | custom | ini      |  
+| Screen Magnifier  | yes      | yes      | yes          |     -  |  -     | yes      |  
+| Notes             |          |          |Kwin has its own lock settings consider disabling it.|Taskbar cannot activate windows on other tags.|        |     |   |  
 
-Consider disabling the shortcut for exiting compositor to avoid accidental killing of the session.
+Consider disabling the shortcut for exiting the compositor to avoid accidental killing of the session.
 
 #### Screen Lockers
 
@@ -38,15 +38,16 @@ Supported/tested screenlockers are `swaylock`, `waylock` and `hyprlock`. On kwin
 
 #### Global Shortcuts
 
-Shortcuts are handled exclusively by the compositor and applications opened by them are not gently closed.
-To avoid lost of settings, list of recent opened files and similar the applications can be opened indirectly by pcmanfm-qt, which will exits them when the session ends. Example for Hyprland:
+Shortcuts are handled exclusively by the compositor. Because of that, applications launched by such shortcuts may not exit decently on logging out if they are running before the session ends. That might result in unsaved settings on logging out. The reason is that their processes are not controlled by LXQt Session.
+
+As a workaround, you could use shortcuts that launch applications through pcmanfm-qt, which will make them exit gracefully when the session ends. Example for Hyprland:
 
 Instead of `exec = featherpad` use `exec = pcmanfm-qt '/usr/share/applications/featherpad.desktop'`.
 The corresponding `.desktop` file has to be marked as "Trusted" in `/usr/share/applications` to avoid the dialog window popping up.
 
 #####  Brightness, Volume, Multimedia Keys (XF86-*)
 
-Please check your compositor configuration if some of them aren't working. Sway for example uses `pactl` (part of libpulse) for volume, while labwc and wayfire use by default `pamixer` which may not be present in your installation.
+Please check your compositor configuration if some of them aren't working. Sway, for example, uses `pactl` (part of libpulse) for volume, while LabWC and wayfire use `pamixer` by default, which may not be present in your installation.
 
 #### Third party tools (mostly for wlroots aka NOT usable under kwin_wayland)
 
@@ -61,7 +62,7 @@ Please check your compositor configuration if some of them aren't working. Sway 
 * `copyQ` Clipboard manager, needed as on Wayland clipboard content is lost when the app is closed.
 * `wvkbd` Virtual keyboard
 * `wev` List keypress and mouse events
-* `grim` and `slurp` Screenshot 
+* `grim` and `slurp` Screenshot
 * `wf-recorder ` Screencast
 * `wshot` GUI for screenshots
 
