@@ -32,7 +32,7 @@ For the supported compositors a minimal default setting based on the default set
 
 Consider disabling the shortcut for exiting compositor to avoid accidental killing of the session.
 
-#### Screenlockers
+#### Screen Lockers
 
 Supported/tested screenlockers are `swaylock`, `waylock` and `hyprlock`. On kwin_wayland `loginctl lock-session` has to be set in the mask. Other Wayland screenlockers may work as well.
 
@@ -44,9 +44,9 @@ To avoid lost of settings, list of recent opened files and similar the applicati
 Instead of `exec = featherpad` use `exec = pcmanfm-qt '/usr/share/applications/featherpad.desktop'`.
 The corresponding `.desktop` file has to be marked as "Trusted" in `/usr/share/applications` to avoid the dialog window popping up.
 
-#####  Brightness, Volume, Multimedia Keys
+#####  Brightness, Volume, Multimedia Keys (XF86-*)
 
-Please check your compositor configuration if some of them aren't working. Sway for example uses `pactl` (part of libpulse) for volume, while labwc uses `pamixer` which may not be present in your installation.
+Please check your compositor configuration if some of them aren't working. Sway for example uses `pactl` (part of libpulse) for volume, while labwc and wayfire use by default `pamixer` which may not be present in your installation.
 
 #### Third party tools (mostly for wlroots aka NOT usable under kwin_wayland)
 
