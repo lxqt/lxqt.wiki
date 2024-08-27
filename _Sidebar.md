@@ -11,7 +11,8 @@
 # Configuration
 [[General|General]]   
 [[Launching LXQt sessions|Launching-LXQt-sessions]]   
-[[Window managers|ConfigWindowManagers]]  
+[[Window managers|ConfigWindowManagers]]
+[[Wayland Session|ConfigWaylandSettings]]
 [[Screensavers/Locker|ConfigScreensavers]]     
 [[Miscellaneous|ConfigMiscellaneous]]   
 [[Theming|Theming]]   
@@ -22,7 +23,6 @@
 [[Translation]]   
 [[Contributing code|Contributing-code]]   
 [[Admin tools|Admin-tools]]   
-[[KF5 usage in LXQt|KF5-usage-in-LXQt]]   
 [[Maintaining a good new dev experience|Maintaining-a-good-new-dev-experience]]   
 [[Tarballs]]   
 [[TODO for Wayland|TODO-for-Wayland]]   
@@ -30,9 +30,4 @@
 
 # Release process
 [[How To Release A New Version of LXQt]]
-
-# Archived Pages
-[[Release Announcements|Release-Announcements]]   
-[[Thoughts on Pootle|Thoughts-on-Pootle]]   
-[[LXQt 0.11|LXQt-0.11]]  
-[[Roadmap]]   
+ 
