@@ -11,9 +11,9 @@
 # Configuration
 [[General|General]]   
 [[Launching LXQt sessions|Launching-LXQt-sessions]]   
-[[Window managers|ConfigWindowManagers]]
-[[Wayland Session|ConfigWaylandSettings]]
-[[Screensavers/Locker|ConfigScreensavers]]     
+[[Window Managers|ConfigWindowManagers]]   
+[[Wayland Session|ConfigWaylandSettings]]  
+[[Screensavers/Lockers|ConfigScreensavers]]     
 [[Miscellaneous|ConfigMiscellaneous]]   
 [[Theming|Theming]]   
 [PCManFm-Qt](https://github.com/lxqt/pcmanfm-qt/wiki)
