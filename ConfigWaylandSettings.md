@@ -15,7 +15,7 @@ Note that also ScreenGrab does not support Wayland either.
 
 #### Compositors
 
-The compositor can be chosen in the settings. The supported stacking compositors are labwc, Wayfire and kwin_wayland, while the tiling ones are Hyprland, river and Sway. Other compositors based on wlroots can also be used; for starting an LXQt session under them, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor.
+The compositor can be chosen in the settings. The supported stacking compositors are labwc, Wayfire and kwin_wayland, while the tiling ones are Hyprland, river and Sway. For a working taskbar the compositor should support `wlr-foreign-toplevel-management-unstable-v1` protocol; for starting an LXQt session under them, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor.
 
 For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and labwc, where the default configurations are used. A GUI configuration tool is available for labwc (labwc-tweaks) and Wayfire (wcm).
 
@@ -67,6 +67,13 @@ Please check your compositor configuration if some of them aren't working. Sway,
 * `wshot` GUI for screenshots
 
 #### Issues, Tips and Tricks
+
+##### Tooltips and popups (Qt bugs)
+
+* Hovering fast over items tooltips won't change position.
+* On bottom and right panels some tooltips and some popups align to screen border.
+
+See https://github.com/lxqt/lxqt-panel/issues/2092 for status.
 
 ##### Generic Icons in Taskbar
 
