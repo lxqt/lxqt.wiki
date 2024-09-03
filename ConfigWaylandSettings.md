@@ -1,4 +1,3 @@
-ConfigWaylandSettings
 ## LXQt Wayland Session
 
 ## General
