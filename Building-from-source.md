@@ -211,8 +211,9 @@ By default this repository does not contain any source code. Rather, source code
 Script `build_all_autotools_projects.sh` is covering all components where code is configured by the autotools, `build_all_cmake_projects.sh` those where it is configured by CMake, `build_all.sh` is just sourcing the other two.   
 The only components relying on autotools are libfm and libfm-extra of LXDE which are needed by LXQt, too. But by now its' safe to use the precompiled packages providing theses libraries. This was reflected by stating them as [prerequisite](Building-from-source#miscellaneous) and means we'll only have to run `build_all_cmake_projects.sh`. If you do want to compile libfm and libfm-extra from the sources as well you have to uninstall the binary packages providing them as file conflicts will result otherwise.   
 
-To install the software after building the scripts will acquire root permissions via `sudo`. It belongs to the [Prerequisites](Building-from-source#miscellaneous) anyway but may need some configuration depending on the defaults of the various systems.    
-ository and source code by running `git` on the command line.   
+To install the software after building the scripts will acquire root permissions via `sudo`. It belongs to the [Prerequisites](Building-from-source#miscellaneous) anyway but may need some configuration depending on the defaults of the various systems.
+    
+First we have to prepare a local checkout of repository and source code by running `git` on the command line.   
 We'll start by cloning
 ```
 git clone https://github.com/lxqt/lxqt.git
