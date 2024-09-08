@@ -4,7 +4,7 @@ While using precompiled binary packages will be appropriate most of the time com
 
 If running latest development snapshots is your intent please note that these can be compiled in a very convenient way on Arch Linux using its [AUR](https://aur.archlinux.org) and that corresponding repositories exist in Debian and openSUSE as well, see [[Binary packages|Binary-packages]].   
 
-We'll try to be verbose yet basic knowledge about working on the shell, package management and how to compile using CMake and GNU make is needed. You may just want to give it a try.   
+We'll try to be verbose yet basic knowledge about working on the shell, package management and how to compile using CMake and GNU make is needed.    
 The descriptions stated below should work on any operating system of the *ix ecosystem, that is on all current Linux distributions as well as on BSD. For now distinct packages of Arch Linux, Debian / Ubuntu, Fedora and openSUSE are stated only. Additional distributions may be added.
  
 As for Debian to build the release 1.4.x Debian version 12 ("bookworm") is mandatory while to build version 2.0 and higher Debian testing with experimental repositories enabled (only for `layer-shell-qt v6.*`) is needed.
@@ -212,18 +212,7 @@ Script `build_all_autotools_projects.sh` is covering all components where code i
 The only components relying on autotools are libfm and libfm-extra of LXDE which are needed by LXQt, too. But by now its' safe to use the precompiled packages providing theses libraries. This was reflected by stating them as [prerequisite](Building-from-source#miscellaneous) and means we'll only have to run `build_all_cmake_projects.sh`. If you do want to compile libfm and libfm-extra from the sources as well you have to uninstall the binary packages providing them as file conflicts will result otherwise.   
 
 To install the software after building the scripts will acquire root permissions via `sudo`. It belongs to the [Prerequisites](Building-from-source#miscellaneous) anyway but may need some configuration depending on the defaults of the various systems.    
-On Arch Linux, Debian and Fedora regular users are not allowed to run `make` or just `make install` which is the invocation that matters here. So a line like
-```
-<user> ALL=/usr/bin/make
-```
-where `<user>` is placeholder of the system user's name should be added to `/etc/sudoers`. On Ubuntu regular users are allowed to run `make` due to their membership in group `sudo`. On openSUSE Tumbleweed permission to run `make install` can be acquired by stating the root password.   
-That aside adding a line like
-```
-Defaults timestamp_timeout=30
-```
-to `/etc/sudoers` can make sense as well. It extends the validity of the sudo permissions and can hence prevent the need to file the password several times on not so fast systems.   
-
-First we have to prepare a local checkout of repository and source code by running `git` on the command line.   
+ository and source code by running `git` on the command line.   
 We'll start by cloning
 ```
 git clone https://github.com/lxqt/lxqt.git
