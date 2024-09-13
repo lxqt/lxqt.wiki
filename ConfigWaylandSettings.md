@@ -44,6 +44,17 @@ As a workaround, you could use shortcuts that launch applications through pcmanf
 Instead of `exec = featherpad` use `exec = pcmanfm-qt '/usr/share/applications/featherpad.desktop'`.
 The corresponding `.desktop` file has to be marked as "Trusted" in `/usr/share/applications` to avoid the dialog window popping up.
 
+#####  Global Scaling
+
+Global scaling in "LXQt Session Settings" is not working overall perfectly atm. Best results can be achieved in the settings of the compositor if supported, as Wayland supports per-monitor scaling. 
+Examples:
+
+Hyprland: `monitor=,preferred,auto,1.2`
+
+Sway: `Output eDP-1 scale 1.2`
+
+For all compositors supporting `wlr-output-management protocol` [kanshi](https://sr.ht/~emersion/kanshi/) can be configured. For kwin_wayland  KDE's `systemsettings` can be used.
+
 #####  Brightness, Volume, Multimedia Keys (XF86-*)
 
 Please check your compositor configuration if some of them aren't working. Sway, for example, uses `pactl` (part of libpulse) for volume, while labwc and Wayfire use `pamixer` by default, which may not be present in your installation.
