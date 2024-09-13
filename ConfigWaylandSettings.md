@@ -44,7 +44,7 @@ As a workaround, you could use shortcuts that launch applications through pcmanf
 Instead of `exec = featherpad` use `exec = pcmanfm-qt '/usr/share/applications/featherpad.desktop'`.
 The corresponding `.desktop` file has to be marked as "Trusted" in `/usr/share/applications` to avoid the dialog window popping up.
 
-#####  Global Scaling
+#### Global Scaling
 
 Global scaling in "LXQt Session Settings" is not working overall perfectly atm. Best results can be achieved in the settings of the compositor if supported, as Wayland supports per-monitor scaling. 
 Examples:
