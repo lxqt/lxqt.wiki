@@ -1,4 +1,4 @@
-## Window managers
+## Window managers (X11)
 
 ## General
 
@@ -54,6 +54,8 @@ KDE stores keyboard shortcuts in the `~/.config/kglobalshortcutsrc` configuratio
 
 #### Issues
 
+##### Show Desktop
+
 KWin does not distinguish PcManFm-Qt windows from the desktop which is drawn by PcManFm-Qt. Eventually open file manager windows will therefore not be minimized but only blurred. To have "Show Desktop" fully working following steps are necessary:
 * In `lxqt-globalshortcuts` "Show Desktop" keybinding is disabled
 * No "Show Desktop" plugin on any panel
@@ -70,6 +72,10 @@ MinimizeAll=Alt+D,none,MinimizeAll
 
 ```
 With `xdotool` a "Show Desktop" button on the panel can be created by adding the "Custom Command" plugin, set `xdotool key "alt+d"` (if shortcut is Alt D) as left click command, icon `desktop.svg` and unset all other settings.
+
+##### Font of titlebar
+
+The settings in `~/.config/kdeglobals` are not respected outside of Plasma. The only way to change the titlebar font is using [breeze-enhanced](https://aur.archlinux.org/packages/breeze-enhanced-git) instead of breeze in KDE settings.
 
 ### Xfwm4
 
