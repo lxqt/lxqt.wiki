@@ -1,4 +1,6 @@
-LXQt sessions are launched by a script `startlxqt` and handled by a binary ("session manager") `lxqt-session` which belongs to [lxqt-session](https://github.com/lxde/lxqt-session).   
+LXQt X11 sessions are launched by a script `startlxqt` and handled by a binary ("session manager") `lxqt-session` which belongs to [lxqt-session](https://github.com/lxde/lxqt-session).  
+
+LXQt Wayland sessions are launched by a script `startlxqtwayland` instead. 
 
 ## Launching from virtual terminals
 
@@ -19,12 +21,15 @@ The session can be launched by invoking `startx` shell command.
 > * only one entry exists
 > * multiple entries follow the rules described [here](https://wiki.archlinux.org/title/xinit).
 
+The Wayland session can be started directly invoking `startlxqtwayland`.
+
 ## Launching by display managers
 
 Display managers like [SDDM](https://github.com/sddm/sddm), the one recommended for LXQt, or LightDM are looking for available sessions in files `$XDG_DATA_DIRS/xsessions/*.desktop` where `$XDG_DATA_DIRS` is set to `/usr/share/` most of the times.   
 LXQt is providing a file `lxqt.desktop` so its session should normally be detected and made available by display managers automatically, restarting the latter may be needed upon installing LXQt.   
 
 Note if LXQt was installed in `/usr/local` file `lxqt.desktop` is stored in `/usr/local/share/xsessions` which is *not* considered by most display managers. So you'll either have to copy the file to `/usr/share/xsessions/` or create a symbolic link.   
+
 
 ### Fixing crashes for apps using dbus-daemon (common when using lxqt-config-monitor)
 
