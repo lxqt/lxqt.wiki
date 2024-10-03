@@ -55,7 +55,7 @@ Sway: `Output eDP-1 scale 1.2`
 
 For all compositors supporting `wlr-output-management protocol` [kanshi](https://sr.ht/~emersion/kanshi/) can be configured. For kwin_wayland  KDE's `systemsettings` can be used.
 
-#####  Brightness, Volume, Multimedia Keys (XF86-*)
+####  Brightness, Volume, Multimedia Keys (XF86-*)
 
 Please check your compositor configuration if some of them aren't working. Sway, for example, uses `pactl` (part of libpulse) for volume, while labwc and Wayfire use `pamixer` by default, which may not be present in your installation.
 
@@ -87,7 +87,13 @@ See https://github.com/lxqt/lxqt-panel/issues/2092 for status.
 
 ##### Generic Icons in Taskbar
 
-Check "Use icons by window class" in taskbar settings
+Check "Use icons by window class" in taskbar settings.
+
+##### Desktop icons under the panel
+
+PCManFM-Qt's desktop cannot now about the panels. Set needed margin(s) in "Desktop Preferences",
+
+
 
 ##### 3-finger-swipe to switch workspace also in other compositors as kwin and Hyprland.
 
