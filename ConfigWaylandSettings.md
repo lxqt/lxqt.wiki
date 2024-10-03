@@ -19,15 +19,15 @@ The compositor can be chosen in the settings. The supported stacking compositors
 For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and labwc, where the default configurations are used. A GUI configuration tool is available for labwc (labwc-tweaks) and Wayfire (wcm).
 
 
-| Features          | Hyprland | labwc    | Kwin_wayland | River  | Sway   | Wayfire  |
-|-------------------|:---------|:---------|:-------------|:-------|:-------|:---------|
-| Type              | Tiling   | Stacking | Stacking     | Tiling | Tiling | Stacking |
-| Gui Configuration |       -  | partial  | yes          |     -  |    -   | yes      |
-| Animations/Effects| yes      | Shadows only | yes      |     -  |    -   | yes      |
-| Titlebar Menu     | -        | Custom   |  Default     | -      | -      | -        |
-| Config File Format| custom   | xml      | ini          | script | custom | ini      |  
-| Screen Magnifier  | yes      | yes      | yes          |     -  |  -     | yes      |  
-| Notes             |          |          |Kwin has its own lock settings consider disabling it.|Taskbar cannot activate windows on other tags.|        |     |   |  
+| Features          | Hyprland | labwc    | Kwin_wayland | River  | Sway   | Wayfire  | Niri |
+|-------------------|:---------|:---------|:-------------|:-------|:-------|:---------|-------|
+| Type              | Tiling   | Stacking | Stacking     | Tiling | Tiling | Stacking | Tiling |
+| Gui Configuration |       -  | partial  | yes          |     -  |    -   | yes      | - |
+| Animations/Effects| yes      | Shadows only | yes      |     -  |    -   | yes      | yes |
+| Titlebar Menu     | -        | Custom   |  Default     | -      | -      | -        | No |
+| Config File Format| custom   | xml      | ini          | script | custom | ini      | kdl |
+| Screen Magnifier  | yes      | yes      | yes          |     -  |  -     | yes      |  No |
+| Notes             |          |          |Kwin has its own lock settings consider disabling it.|Taskbar cannot activate windows on other tags.|        |     |   |   |
 
 Consider disabling the shortcut for exiting the compositor to avoid accidental killing of the session.
 
@@ -100,7 +100,7 @@ PCManFM-Qt's desktop cannot now about the panels. Set needed margin(s) in "Deskt
 `~/.config/libinput-gestures.conf :
 
 ```
-#$ Add this to auto-start in compositor: libinput-gestures-setup start
+# Add this to auto-start in compositor: libinput-gestures-setup start
 # https://github.com/bulletmark/libinput-gestures
 
 # sway
@@ -125,7 +125,9 @@ lximage-qt /tmp/screen_full_$(date +'%a_%T_.png')
 grim -g "$(slurp -d)" - | wl-copy -t image/png && notify-send -a grim -i screengrab -t 2000 "Screenshot saved to clipboard"
 ```
 
-##### Custom command plugin on the panel can trigger actions for which shortcuts are configured, using `wtype`. Example: Go to workspace right|left.
+##### Action icons in the panel
+
+Custom command plugin can trigger actions for which shortcuts are configured, using `wtype`. Example: Go to workspace right|left.
 
 ##### Display keyboard layout in panel (2 layouts only)
 
