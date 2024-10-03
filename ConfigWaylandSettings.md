@@ -19,15 +19,16 @@ The compositor can be chosen in the settings. The supported stacking compositors
 For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and labwc, where the default configurations are used. A GUI configuration tool is available for labwc (labwc-tweaks) and Wayfire (wcm).
 
 
-| Features          | Hyprland | labwc    | Kwin_wayland | River  | Sway   | Wayfire  | Niri |
-|-------------------|:---------|:---------|:-------------|:-------|:-------|:---------|-------|
-| Type              | Tiling   | Stacking | Stacking     | Tiling | Tiling | Stacking | Tiling |
-| Gui Configuration |       -  | partial  | yes          |     -  |    -   | yes      | - |
-| Animations/Effects| yes      | Shadows only | yes      |     -  |    -   | yes      | yes |
-| Titlebar Menu     | -        | Custom   |  Default     | -      | -      | -        | No |
-| Config File Format| custom   | xml      | ini          | script | custom | ini      | kdl |
-| Screen Magnifier  | yes      | yes      | yes          |     -  |  -     | yes      |  No |
-| Notes             |          |          |Kwin has its own lock settings consider disabling it.|Taskbar cannot activate windows on other tags.|        |     |   |   |
+| |  Type | Gui config | Animations/Effects | Titlebar Menu | Config File|  Magnifier | Notes |
+|---|---|----|---|---|---|---|---|
+| Hyprland  | Tiling   | - | yes            | -          | custom       | yes      |       |
+| labwc     | Stacking | partial | Shadows only| Custom  | xml          | yes      |       |
+| Kwin_wayland | Stacking  | yes  | yes  | Default       | ini          | yes      | Kwin has its own lock settings, consider disabling it.|
+| Niri       | Tiling    | -  | yes         | -          | kdl          | -        |      |
+| River      | Tiling  | -    | -           | -          | script       | -        | Taskbar cannot activate windows on other tags|
+| Sway       | Tiling    | -                | -  | -     | custom/sh    | -        |       |
+| Wayfire    | Stacking  | yes | yes        | -          |  ini         | yes      |       |                                                     
+
 
 Consider disabling the shortcut for exiting the compositor to avoid accidental killing of the session.
 
