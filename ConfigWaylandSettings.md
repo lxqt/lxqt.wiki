@@ -47,14 +47,14 @@ The corresponding `.desktop` file has to be marked as "Trusted" in `/usr/share/a
 
 #### Global Scaling
 
-Global scaling in "LXQt Session Settings" is not working overall perfectly atm. Best results can be achieved in the settings of the compositor if supported, as Wayland supports per-monitor scaling. 
+The global screen scaling of "LXQt Session Settings" is only for X11 and should not be used on Wayland. Wayland supports per-monitor scaling, and best results can be achieved in the settings of the compositor, if existing. 
 Examples:
 
 Hyprland: `monitor=,preferred,auto,1.2`
 
 Sway: `Output eDP-1 scale 1.2`
 
-For all compositors supporting `wlr-output-management protocol` [kanshi](https://sr.ht/~emersion/kanshi/) can be configured. For kwin_wayland  KDE's `systemsettings` can be used.
+With all compositors that support `wlr-output-management protocol`, [kanshi](https://sr.ht/~emersion/kanshi/) can be configured. With kwin_wayland, KDE's `systemsettings` is the best tool.
 
 ####  Brightness, Volume, Multimedia Keys (XF86-*)
 
@@ -70,7 +70,7 @@ Please check your compositor configuration if some of them aren't working. Sway,
 * `wtype` Sending keystrokes (p.e. in custom command plugin or shortcuts)
 * `kanshi` Monitor settings
 * `wdisplay` Monitor settings on the fly
-* `copyQ` Clipboard manager, needed as on Wayland clipboard content is lost when the app is closed.
+* `copyQ` Clipboard manager; works fine under kwin_wayland as well as wlroots
 * `wvkbd` Virtual keyboard
 * `wev` List keypress and mouse events
 * `grim` and `slurp` Screenshot
@@ -92,7 +92,7 @@ Check "Use icons by window class" in taskbar settings.
 
 ##### Desktop icons under the panel
 
-PCManFM-Qt's desktop cannot now about the panels. Set needed margin(s) in "Desktop Preferences",
+Read https://github.com/lxqt/pcmanfm-qt/wiki#using-desktop-under-wayland
 
 
 
