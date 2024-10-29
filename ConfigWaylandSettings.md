@@ -47,7 +47,7 @@ The corresponding `.desktop` file has to be marked as "Trusted" in `/usr/share/a
 
 #### Global Scaling
 
-The global screen scaling of "LXQt Session Settings" is only for X11 and should not be used on Wayland. Wayland supports per-monitor scaling, and best results can be achieved in the settings of the compositor, if existing. 
+*The global screen scaling of "LXQt Session Settings" is only for X11 and should not be used on Wayland.* Wayland supports per-monitor scaling, and best results can be achieved in the settings of the compositor, if existing. 
 Examples:
 
 Hyprland: `monitor=,preferred,auto,1.2`
@@ -104,7 +104,7 @@ monitorOffCommand=kscreen-doctor --dpms off
 
 Make sure you have `kscreen-doctor`. It is provided by `libkscreen` in Arch.
 
-The other actions of the idleness watcher work in all supported compositors, but this one only works with `kwin_wayland` for now — use `swayidle` with other compositors.
+The other actions of the idleness watcher work in all supported compositors, but this one only works with `kwin_wayland` for now, and you can control it in the right-click menu of the battery tray icon, as in X11. Use `swayidle` with other compositors.
 
 
 
