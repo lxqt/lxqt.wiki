@@ -94,6 +94,18 @@ Check "Use icons by window class" in taskbar settings.
 
 Read https://github.com/lxqt/pcmanfm-qt/wiki#using-desktop-under-wayland
 
+##### Turning off monitor when idle with KWin
+
+LXQt's power manager settings for turning off the monitor will work fine under `kwin_wayland` if you add this line to `~/.config/lxqt/power.conf`:
+
+```
+monitorOffCommand=kscreen-doctor --dpms off
+```
+
+Make sure you have `kscreen-doctor`. It is provided by `libkscreen` in Arch.
+
+The other actions of the idleness watcher work in all supported compositors, but this one only works with `kwin_wayland` for now — use `swayidle` with other compositors.
+
 
 
 ##### 3-finger-swipe to switch workspace also in other compositors as kwin and Hyprland.
