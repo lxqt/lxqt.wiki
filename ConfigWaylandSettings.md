@@ -60,7 +60,7 @@ With all compositors that support `wlr-output-management protocol`, [kanshi](htt
 
 Please check your compositor configuration if some of them aren't working. Sway, for example, uses `pactl` (part of libpulse) for volume, while labwc and Wayfire use `pamixer` by default, which may not be present in your installation.
 
-#### Third party tools (mostly for wlroots aka NOT usable under kwin_wayland)
+#### Third party tools (mostly for wlroots, not kwin_wayland)
 
 * `swayidle` Screen blanking/monitor off in combination with `wlopm`
 * `swaybg` Background below desktop (splash)
@@ -70,7 +70,7 @@ Please check your compositor configuration if some of them aren't working. Sway,
 * `wtype` Sending keystrokes (p.e. in custom command plugin or shortcuts)
 * `kanshi` Monitor settings
 * `wdisplay` Monitor settings on the fly
-* `copyQ` Clipboard manager; works fine under kwin_wayland as well as wlroots
+* `copyQ` Clipboard manager; *works fine under kwin_wayland* as well as wlroots
 * `wvkbd` Virtual keyboard
 * `wev` List keypress and mouse events
 * `grim` and `slurp` Screenshot
