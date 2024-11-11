@@ -81,7 +81,6 @@ Please check your compositor configuration if some of them aren't working. Sway,
 
 ##### Tooltips and popups (Qt bugs)
 
-* Hovering fast over items tooltips won't change position.
 * On bottom and right panels some tooltips and some popups align to screen border.
 
 See https://github.com/lxqt/lxqt-panel/issues/2092 for status.
@@ -93,6 +92,16 @@ Check "Use icons by window class" in taskbar settings.
 ##### Desktop icons under the panel
 
 Read https://github.com/lxqt/pcmanfm-qt/wiki#using-desktop-under-wayland
+
+##### Forcing use of Wayland
+* Element (electron):
+`.config/electron-flags.conf`:
+```
+--enable-features=UseOzonePlatform
+--ozone-platform=wayland
+```
+* Darktable:`GDK_BACKEND=wayland darktable` (can be added in the `.desktop` file)
+
 
 ##### Turning off monitor when idle with KWin
 
