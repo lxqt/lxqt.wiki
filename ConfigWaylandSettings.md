@@ -21,13 +21,13 @@ For the supported compositors, minimal default settings based on their default s
 
 | |  Type | Gui config | Animations/Effects | Titlebar Menu | Config File|  Magnifier | Notes/Issues |
 |---|---|----|---|---|---|---|---|
-| Hyprland  | Tiling   | - | yes            | -          | custom       | yes      |  [quicklaunch broken](https://github.com/hyprwm/Hyprland/issues/7737#issuecomment-2466808116)    |
-| labwc     | Stacking | partial | Shadows only| Custom  | xml          | yes      |       |
-| Kwin      | Stacking  | yes  | yes  | Default       | ini          | yes      | Kwin has its own lock settings, consider disabling it.|
-| Niri       | Tiling    | -  | yes         | -          | kdl          | -        |[Submenus broken](https://github.com/lxqt/lxqt-panel/issues/2120)  |
-| River      | Tiling  | -    | -           | -          | script       | -        | Taskbar cannot activate windows on other tags|
-| Sway       | Tiling    | -                | -  | -     | custom/sh    | -        |[runner broken](https://github.com/swaywm/sway/issues/8100) |
-| Wayfire    | Stacking  | yes | yes        | -          |  ini         | yes      |       |                                                     
+| Hyprland  | Tile   | - | yes            | -          | custom       | yes      |  [quicklaunch broken](https://github.com/hyprwm/Hyprland/issues/7737#issuecomment-2466808116)    |
+| labwc     | Stack | partial | Shadows only| Custom  | xml          | yes      |       |
+| Kwin      | Stack | yes  | yes  | Default       | ini          | yes      | Kwin has its own lock settings, consider disabling it.|
+| Niri       | Tile    | -  | yes         | -          | kdl          | -        |[Submenus broken](https://github.com/lxqt/lxqt-panel/issues/2120)  |
+| River      | Tile  | -    | -           | -          | script       | -        | Taskbar cannot activate windows on other tags|
+| Sway       | Tile   | -                | -  | -     | custom/sh    | -        |[runner broken](https://github.com/swaywm/sway/issues/8100) |
+| Wayfire    | Stack  | yes | yes        | -          |  ini         | yes      |       |                                                     
 
 
 Consider disabling the shortcut for exiting the compositor to avoid accidental killing of the session.
