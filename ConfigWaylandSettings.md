@@ -19,14 +19,14 @@ The compositor can be chosen in the settings. The supported stacking compositors
 For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and labwc, where the default configurations are used. A GUI configuration tool is available for labwc (labwc-tweaks) and Wayfire (wcm).
 
 
-| |  Type | Gui config | Animations/Effects | Titlebar Menu | Config File|  Magnifier | Notes |
+| |  Type | Gui config | Animations/Effects | Titlebar Menu | Config File|  Magnifier | Notes/Issues |
 |---|---|----|---|---|---|---|---|
-| Hyprland  | Tiling   | - | yes            | -          | custom       | yes      |       |
+| Hyprland  | Tiling   | - | yes            | -          | custom       | yes      |  [quicklaunch broken](https://github.com/hyprwm/Hyprland/issues/7737#issuecomment-2466808116)    |
 | labwc     | Stacking | partial | Shadows only| Custom  | xml          | yes      |       |
-| Kwin_wayland | Stacking  | yes  | yes  | Default       | ini          | yes      | Kwin has its own lock settings, consider disabling it.|
-| Niri       | Tiling    | -  | yes         | -          | kdl          | -        |      |
+| Kwin      | Stacking  | yes  | yes  | Default       | ini          | yes      | Kwin has its own lock settings, consider disabling it.|
+| Niri       | Tiling    | -  | yes         | -          | kdl          | -        |[Submenus broken](https://github.com/lxqt/lxqt-panel/issues/2120)  |
 | River      | Tiling  | -    | -           | -          | script       | -        | Taskbar cannot activate windows on other tags|
-| Sway       | Tiling    | -                | -  | -     | custom/sh    | -        |       |
+| Sway       | Tiling    | -                | -  | -     | custom/sh    | -        |[runner broken](https://github.com/swaywm/sway/issues/8100) |
 | Wayfire    | Stacking  | yes | yes        | -          |  ini         | yes      |       |                                                     
 
 
