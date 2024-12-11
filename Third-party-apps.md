@@ -17,6 +17,10 @@ in the desktop environment itself (yet).
 
 ### UI
 
+#### [lxqt-panel-profiles]
+
+Backup and restore different panel configurations.
+
 #### [sddm-conf]
 
 GUI for editing SDDM configuration.
@@ -38,7 +42,7 @@ including a tray icon.
 Panel plugin (widget) to control [NetworkManager],
 unlike its preexisting counterparts written in Qt.
 
-## Miscellaneous
+### Applications
 
 * [audacious]  - Advanced audio player
 * [FeatherPad] - Text editor with many features
@@ -66,6 +70,7 @@ unlike its preexisting counterparts written in Qt.
 [greetd]:           https://git.sr.ht/~kennylevinsen/greetd
 [lxqt-appswitcher]: https://github.com/zjes/lxqt-appswitcher
 [lxqt-qt6ct]:       https://gitlab.com/Zatherz/lxqt-qt6ct
+[lxqt-panel-profiles]:https://codeberg.org/MrReplikant/lxqt-panel-profiles/
 [meteo-qt]:         https://github.com/dglent/meteo-qt
 [NetworkManager]:   https://wiki.gnome.org/Projects/NetworkManager
 [nm-tray]:          https://github.com/palinek/nm-tray
