@@ -21,10 +21,10 @@ For the supported compositors, minimal default settings based on their default s
 
 | |  Type | Gui config | Animations/Effects | Titlebar Menu | Config File|  Magnifier | Notes/Issues |
 |---|---|----|---|---|---|---|---|
-| Hyprland  | Tile   | - | yes            | -          | custom       | yes      |  [quicklaunch broken](https://github.com/hyprwm/Hyprland/issues/7737#issuecomment-2466808116)    |
+| Hyprland  | Tile   | - | yes            | -          | custom       | yes      | ---   |
 | labwc     | Stack | partial | Shadows only| Custom  | xml          | yes      |       |
 | Kwin      | Stack | yes  | yes  | Default       | ini          | yes      | Kwin has its own lock settings, consider disabling it.|
-| Niri       | Tile    | -  | yes         | -          | kdl          | -        |[Submenus broken](https://github.com/lxqt/lxqt-panel/issues/2120)  |
+| Niri       | Tile    | -  | yes         | -          | kdl          | -        |---  |
 | River      | Tile  | -    | -           | -          | script       | -        | Taskbar cannot activate windows on other tags|
 | Sway       | Tile   | -                | -  | -     | custom/sh    | -        |[runner broken](https://github.com/swaywm/sway/issues/8100) |
 | Wayfire    | Stack  | yes | yes        | -          |  ini         | yes      |       |                                                     
