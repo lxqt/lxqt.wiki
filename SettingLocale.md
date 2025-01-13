@@ -1,6 +1,6 @@
 # Setting Locale
 
-*NOTE: The following method is tested on Arch. Please consult your distro's documentation before doing anything!*
+*WARNING: The following method is tested on Arch. Please consult your distro's documentation before doing anything!*
 
 To set the locale correctly (on Arch),
 
