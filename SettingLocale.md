@@ -4,7 +4,7 @@
 
 To set the locale correctly (on Arch),
 
- * First, make sure that the session locale is not set by a script file like `~/.bashrc`, because otherwise, it might interfere with the following procedure.
+ * First, make sure that the session locale is not set in another way, e.g., by a script file like `~/.bashrc`, or in `LXQt Session Settings → Environment` — because otherwise, it will interfere with the following procedure.
  * Uncomment the needed locales in `/etc/locale.gen`. Example:
 ```
 en_US.UTF-8 UTF-8
