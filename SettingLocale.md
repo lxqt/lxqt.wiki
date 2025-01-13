@@ -22,7 +22,7 @@ LC_TIME=en_CA.UTF-8
 ```
  * Log out and log in again to see the effect. For example, with the above vaules, the date columns of PCManFM-Qt will become like this:
  ```
- 2025-1-2 1:00 p.m.
+ 2025-1-2 1:00 p.m.
  ```
 
 It is recommended to make tweaks locally, although they can also be made globally, inside `/etc/locale.conf`.
