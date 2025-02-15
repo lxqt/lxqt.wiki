@@ -87,6 +87,8 @@ Otherwise, black symbolic icons might appear on a dark panel (or conversely).
 
 To achieve uniformed look between Qt and  GTK applications installing corresponding gtk themes (example breeze-gtk-theme) is recommended. The GTK themes can be set in lxqt-config-appearance → Widget Style → Set GTK Themes.
 
+Alternatively, Kvantum comes with a few themes that simulate some GTK themes — especially, `KvGnome` and `KvGnomeDark` are very similar to the default GTK themes.
+
 ## Official themes
 
 Official themes can be found in the [lxqt/lxqt-themes](https://github.com/lxqt/lxqt-themes) repository and they can be used in any LXQt version just downloading the .zip file and unzip the content of the "themes" directory to `~/.local/share/lxqt/themes/`.
