@@ -81,11 +81,11 @@ With symbolic icons, for having a dark panel with a light Qt widget style (or co
  * Either a non-symbolic icon set should be assigned to the panel, by using `Configure Panel` → `Styling` → `Override icon theme`;
  * Or the Kvantum widget style should be used and a dark Kvantum theme should be assigned to the panel (so far, only Kvantum can do so).
 
-Otherwise, black symbolic icons might appear on dark backgrounds (or conversely).
+Otherwise, black symbolic icons might appear on a dark panel (or conversely).
 
 ### GTK2/3 Themes
 
-To achieve uniformed look between Qt and  GTK applications installing corresponding gtk themes (example breeze-gtk-theme) is recommended. The GTK themes can be set in lxqt-config-appearance > Widget Style > Set GTK Themes.
+To achieve uniformed look between Qt and  GTK applications installing corresponding gtk themes (example breeze-gtk-theme) is recommended. The GTK themes can be set in lxqt-config-appearance → Widget Style → Set GTK Themes.
 
 ## Official themes
 
