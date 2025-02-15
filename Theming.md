@@ -74,11 +74,11 @@ Icon sets can be installed using the package manager of the distribution. Suitab
 
 ## Symbolic icons
 
-LXQt's icon engine supports symbolic icons, which change color based on their background colors. For supporting them, LXQt Appearance Configuration → Icon theme → Colorize icons based on widget style (palette) should be checked.
+LXQt's icon engine supports symbolic icons, which change color based on their background colors. For supporting them, `LXQt Appearance Configuration` → `Icon theme` → `Colorize icons based on widget style (palette)` should be checked.
 
 With symbolic icons, to have a dark panel with a light Qt widget style (or conversely),
 
- * Either a non-symbolic icon set should be assigned to the panel, by using Configure Panel → Styling → Override icon theme; or
+ * Either a non-symbolic icon set should be assigned to the panel, by using `Configure Panel` → `Styling` → `Override icon theme`; or
  * The Kvantum widget style should be used and a dark Kvantum theme should be assigned to the panel (so far, only Kvantum can do so).
 
 Otherwise, black symbolic icons might be appear on dark backgrounds (and conversely).
