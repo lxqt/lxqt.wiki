@@ -38,12 +38,31 @@ Supported/tested screenlockers are `swaylock`, `waylock` and `hyprlock`. On kwin
 
 #### Global Shortcuts
 
-Shortcuts are handled exclusively by the compositor. Because of that, applications launched by such shortcuts may not exit decently on logging out if they are running before the session ends. That might result in unsaved settings on logging out. The reason is that their processes are not controlled by LXQt Session.
+Shortcuts are handled exclusively by the compositor. Because of that, applications launched by such shortcuts might not exit decently on logging out if they are running before the session ends. That might result in unsaved settings on logging out. The reason is that their processes are not controlled by LXQt Session.
 
-As a workaround, you could use shortcuts that launch applications through pcmanfm-qt, which will make them exit gracefully when the session ends. Example for Hyprland:
+As a workaround, you can use shortcuts that launch applications through lxqt-session's *D-BUS interface* (with lxqt-session ≥ 2.2.0 or git), which makes them exit gracefully when the session ends. An example for labwc:
 
-Instead of `exec = featherpad` use `exec = pcmanfm-qt '/usr/share/applications/featherpad.desktop'`.
-The corresponding `.desktop` file has to be marked as "Trusted" in `/usr/share/applications` to avoid the dialog window popping up.
+Instead of
+
+```xml
+<action name="Execute" command="featherpad"/>
+```
+
+Use
+
+```xml
+<action name="Execute" command="qdbus6 org.lxqt.session /LXQtSession execDesktopFile featherpad.desktop"/>
+```
+
+It is longer but safer.
+
+The names of desktop files can be found in `/usr/share/applications/`. The general command is
+
+```
+qdbus6 org.lxqt.session /LXQtSession execDesktopFile DESKTOP_FILE_NAME_OR_PATH
+```
+
+Also, a desktop file can be made for any executable file, and its full path can be used in a command like above. But, for a the desktop file inside `$XDG_DATA_DIRS/applications/`, the file name is enough.
 
 #### Global Scaling
 
