@@ -62,7 +62,7 @@ The names of desktop files can be found in `/usr/share/applications/`. The gener
 qdbus6 org.lxqt.session /LXQtSession execDesktopFile DESKTOP_FILE_NAME_OR_PATH
 ```
 
-Also, a desktop file can be made for any executable file, and its full path can be used in a command like above. But, for a the desktop file inside `$XDG_DATA_DIRS/applications/`, the file name is enough.
+Also, a desktop file can be made for any executable file, and its full path can be used in a command like above. But, for a desktop file inside `$XDG_DATA_DIRS/applications/`, the file name is enough.
 
 #### Global Scaling
 
