@@ -11,7 +11,7 @@ LXQt is a free and open source lightweight [desktop environment](https://en.wiki
 * [Instructions on how to compile](https://github.com/lxqt/lxqt/wiki/Building-from-source) from the sources.   
 
 ### Configuration
-* [The concepts of the configuration](https://github.com/lxqt/lxqt/wiki/ConfigGeneral).  
+* [The concepts of the configuration](https://github.com/lxqt/lxqt/wiki/General).  
 
 ### Development
 * [Contribute code](https://github.com/lxqt/lxqt/wiki/Contributing-code).
