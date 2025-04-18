@@ -23,6 +23,6 @@ Testing on labwc, wayfire, sway, hyprland, kwin_wayland
 -----------|--------|-----------|-----------
 lxqt-panel      |  Plugins not working: desktop switch (wlroots), kbindicator (is prevented from adding),show desktop(wlroots), colorpicker,mainmenu (bottom panel)  | https://github.com/lxqt/lxqt-panel/pull/2043| Plugins working: sysstat, cpu monitor, network monitor, Notification Area, worldclock, fancy menu, quicklaunch, mount, spacer, custom command, backlight, volume. 
 lxqt-powermanagement| Button settings | - | Info is shown now
-QTerminal           | dialog  windows below dropdown window| - | Needs fix by compositors
+
 
 
