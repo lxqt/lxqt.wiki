@@ -58,6 +58,9 @@ It is possible to show country flags instead of the  ISO code  for the keyboard 
 * To  modify an existing menu entry  the application's `.desktop` file can be copied from `/usr/share/applications/` to `~/.local/share/applications/` and then edited. Changes will not be lost on updates.
 * To add a new menu entry `~/.local/share/applications/` can be opened in PcManFM-qt and by Tools → Create Launcher a new entry can be configured.
 
+### Power Profiles
+
+With LXQt ≥ 2.2, if `power-profiles-daemon` is installed, the available profiles could be changed by right clicking the battery icon.
 
 ### LibreOffice / OpenOffice vs. environment variable SAL_USE_VCLPLUGIN
 
