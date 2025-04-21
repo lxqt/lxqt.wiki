@@ -150,10 +150,11 @@ In order to meet all mutual dependencies the various components have to be compi
 * [qtxdg-tools](https://github.com/lxqt/qtxdg-tools)
 * [libfm-qt](https://github.com/lxqt/libfm-qt)
 
-#### III (3 packages)
+#### III (4 packages)
 
 * [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys)
 * [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin)
+* [lxqt-session](https://github.com/lxqt/lxqt-session)
 * [qtermwidget](https://github.com/lxqt/qtermwidget)
 
 #### IV - All remaining packages in any order
@@ -171,7 +172,7 @@ In order to meet all mutual dependencies the various components have to be compi
 * [lxqt-policykit](https://github.com/lxqt/lxqt-policykit)
 * [lxqt-sudo](https://github.com/lxqt/lxqt-sudo)
 * [lxqt-openssh-askpass](https://github.com/lxqt/lxqt-openssh-askpass)
-* [lxqt-session](https://github.com/lxqt/lxqt-session)
+* [lxqt-wayland-session](https://github.com/lxqt/lxqt-wayland-session)
 * [pavucontrol-qt](https://github.com/lxqt/pavucontrol-qt)
 * [xdg-desktop-portal-lxqt](https://github.com/lxqt/xdg-desktop-portal-lxqt)
 * [lxqt-archiver](https://github.com/lxqt/lxqt-archiver)
