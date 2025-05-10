@@ -25,11 +25,6 @@ Backup and restore different panel configurations.
 
 GUI for editing SDDM configuration.
 
-#### [lxqt-appswitcher]
-
-Alternate application (window) switcher meant to be more configurable and
-featureful than e. g. its counterpart provided by Openbox.
-
 ### Networking
 
 #### [cmst] - QT GUI for Connman
