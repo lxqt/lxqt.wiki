@@ -21,13 +21,13 @@ Nearly identical as Arch Linux.
 
 ### Debian
 
-LXQt is available in Debian's official repositories (LXQt 1.2.0 in Debian 12 "bookworm" and LXQt 0.16.x in Debian 11 "bullseye"). There are metapackages `lxqt-core` providing core features and `lxqt` providing LXQt as a whole plus some additional applications.   
+LXQt is available in Debian's official repositories (LXQt 1.2.0 in Debian 12 "bookworm" and LXQt 2.1.x in Debian 13 "Trixie"). There are metapackages `lxqt-core` providing core features and `lxqt` providing LXQt as a whole plus some additional applications. See https://github.com/lxqt/lxqt/discussions/2712 for LXQt 2.2 in Debian Trixie. 
 
 ### Ubuntu, Derivatives
 
-#### official repositories
+#### Official repositories
 
-LXQt is available in the official repositories as of Ubuntu 18.04 "Bionic Beaver" and later. Note that the current release 1.4.0 hasn't been included in Ubuntu so far and is expected to be available in 24.10 only. Newest version is 1.3.0, available in Lubuntu 24.04 Noble "Numbat"
+LXQt is available in the official repositories as of Ubuntu 18.04 "Bionic Beaver" and later.
 The metapackages are the same as in Debian.   
 
 #### PPAs
@@ -36,7 +36,7 @@ A ppa with LXQt 1.4.x packages for Ubuntu "Jammy Jellyfish" 22.04 LTS and 24.04 
 
 ## Fedora
 
-LXQt is included in the official repositories. A corresponding group "lxqt" is available as well.   
+LXQt is included in the official repositories. A corresponding group "lxqt" is available as well as a spin: https://fedoraproject.org/spins/lxqt .
 
 ## FreeBSD
 
@@ -51,14 +51,10 @@ Additionally, "live ebuilds" using git commits can be found from the Qt overlay.
 
 ## Mageia
 
-A meta-package to install LXQt on Mageia's latest release can be found [here](http://mageia.madb.org/package/show/application/0/name/task-lxqt).   
-
-ROSA Linux
-
-LXQt is available in ROSA Desktop Fresh as of R12. From a running instance LXQt can be installed by `task-lxqt`, ISO images providing LXQt are available, too. See http://wiki.rosalab.ru/en/index.php/ROSA_Release.   
+A meta-package to install LXQt on Mageia's latest release can be found [here](http://mageia.madb.org/package/show/application/0/name/task-lxqt).    
 
 ## openSUSE
 
-Stable versions are maintained in `X11:LXQt` and included in openSUSE Leap 15.3 and Tumbleweed. LXQt can be installed via the LXQt pattern: `zypper in -t pattern lxqt`, or via clicking on the pattern in YaST Sofware or by installing every component individually. More information can be found in the [openSUSE Wiki](https://en.opensuse.org/LXQT).   
+Stable versions are maintained in `X11:LXQt` and included in openSUSE Leap and Tumbleweed. LXQt can be installed via the LXQt pattern: `zypper in -t pattern lxqt`, or via clicking on the pattern in YaST Sofware or by installing every component individually. More information can be found in the [openSUSE Wiki](https://en.opensuse.org/LXQT).   
 Git snapshots are available in `X11:LXQt:git`.   
 
