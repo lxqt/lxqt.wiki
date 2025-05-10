@@ -28,7 +28,7 @@ Window manager related shortcuts (raise/lower, maximize/minimize, desktop and wi
 
 For desktop effects, shadows, transparency and else a compositor has to be enabled. Kwin and Xfwm4 provide their own compositor, for openbox or other Window Managers 'picom' (active fork of compton) can be used.
 
-A configuration tool for picom is: [https://github.com/redtide/picom-conf/](picom.conf)
+A configuration tool for picom is: [picom.conf](https://github.com/redtide/picom-conf/).
 
 
 ### Openbox
