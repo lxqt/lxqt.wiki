@@ -17,7 +17,6 @@ LXQt is a free and open source lightweight [desktop environment](https://en.wiki
 * [Contribute code](https://github.com/lxqt/lxqt/wiki/Contributing-code).
 * [Report bugs](https://github.com/lxqt/lxqt/wiki/Reporting-bugs)
 * [Contribute to translation](https://github.com/lxqt/lxqt/wiki/Translation).
-* [Some tips on performance](http://blog.lxde.org/?p=1333) by PCMan.
 
 ### How to make a new release
 * [How to make a new release](https://github.com/lxqt/lxqt/wiki/How-To-Release-A-New-Version-of-LXQt). 
