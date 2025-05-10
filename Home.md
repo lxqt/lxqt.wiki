@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/9eda4a81-d65e-4aab-92b7-1f6bd6af7f7d)
+![LXQt](https://github.com/user-attachments/assets/d91fb43d-7ddb-4314-8298-0bc24fcb8c2a)
 # Welcome to the LXQt wiki
 
 This is the wiki of [the LXQt project](https://lxqt-project.org), which is the fusion of the [LXDE-Qt](https://blog.lxde.org/2013/07/03/lxde-qt-preview/) and [Razor-qt](https://github.com/Razor-qt/razor-qt) projects, as well as the continuation of [the LXDE project](https://www.lxde.org).
