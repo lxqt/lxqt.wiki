@@ -1,6 +1,6 @@
 ## Overview
 
-As of October 2020 the LXQt Project uses again an [Weblate instance](https://translate.lxqt-project.org) for translations. We are working on a solution that include desktop files too on the same platform. Potential translators should choose Weblate as the preferred translation tool.
+The LXQt Project uses again an [Weblate instance](https://translate.lxqt-project.org) for translations,  including desktop files. Potential translators should choose Weblate as the preferred translation tool.
 
 Local translations using QtLinguist are possible downloading and uploading *.ts files using the Weblate platform. 
 
@@ -33,7 +33,7 @@ It is still possible to edit desktop entry files forking the repository, using a
 
 The names and descriptions of the panel plugins  are *.desktop.yaml files  in `/lxqt/lxqt-panel/plugin-foo/translations/`.
 
-Translations for two menu categories are *.directory.yaml files in `/lxqt-panel/menu/translations/`.
+Translations for menu categories are *.directory.yaml files in https://github.com/lxqt/lxqt-menu-data/tree/master/menu/translations, also on Weblate.
 
 ### Credits
 
