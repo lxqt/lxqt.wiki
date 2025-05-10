@@ -3,7 +3,6 @@
 [[Contact]]   
 
 # Installation
-[[Installation Introduction|Installation-Introduction]]   
 [[Binary packages|Binary-packages]]   
 [[Building from source|Building-from-source]]   
 [[Third party apps|Third-party-apps]]   
