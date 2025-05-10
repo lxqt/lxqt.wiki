@@ -22,7 +22,6 @@
 [[Reporting bugs|Reporting-bugs]]   
 [[Translation]]   
 [[Contributing code|Contributing-code]]   
-[[Admin tools|Admin-tools]]   
 [[Maintaining a good new dev experience|Maintaining-a-good-new-dev-experience]]   
 [[Tarballs]]   
 [[TODO for Wayland|TODO-for-Wayland]]   
