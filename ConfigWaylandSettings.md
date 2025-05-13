@@ -14,7 +14,7 @@ Note that also ScreenGrab does not support Wayland either.
 
 #### Compositors
 
-The compositor can be chosen in the settings. The supported stacking compositors are labwc, Wayfire and kwin_wayland, while the tiling ones are Hyprland, river and Sway. For a working taskbar the compositor should support `wlr-foreign-toplevel-management-unstable-v1` protocol; for starting an LXQt session under them, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor.
+The compositor can be chosen in the settings. The supported stacking compositors are labwc, Wayfire and kwin_wayland, while the tiling ones are Hyprland, Niri, River and Sway. For a working taskbar the compositor should support `wlr-foreign-toplevel-management-unstable-v1` protocol. For starting an LXQt session under other compositors, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor.
 
 For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and labwc, where the default configurations are used. A GUI configuration tool is available for labwc (labwc-tweaks) and Wayfire (wcm).
 
@@ -31,6 +31,19 @@ For the supported compositors, minimal default settings based on their default s
 
 
 Consider disabling the shortcut for exiting the compositor to avoid accidental killing of the session.
+
+#### LXQt Panel's Wayland Backends
+
+As of May 2025, two Wayland backends are available: kwin_wayland and one for wlroots-compatible compositors, which will be automatically detected if the session is started by a display manager or in virtual console by using the `startlxqtwayland` command.
+
+When the panel is started in other ways, the backend to load can be set for any desktop specified in `XDG_CURRENT_DESKTOP` by a comma-separated list in `~/.config/lxqt/panel.conf`:
+
+[General]
+…
+preferred_backend=labwc:wlroots, niri:wlroots, xyz:my_own_backend
+…
+
+
 
 #### Screen Lockers
 
