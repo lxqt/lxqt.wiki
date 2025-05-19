@@ -34,9 +34,9 @@ Consider disabling the shortcut for exiting the compositor to avoid accidental k
 
 #### LXQt Panel's Wayland Backends
 
-As of May 2025, two Wayland backends are available: kwin_wayland and one for wlroots-compatible compositors, which will be automatically detected if the session is started by a display manager or in virtual console by using the `startlxqtwayland` command.
+As of May 2025, two Wayland backends are available: kwin_wayland and one for wlroots-compatible compositors, which will be automatically detected for all seven supported compositors.
 
-When the panel is started in other ways, the backend to load can be set for any desktop specified in `XDG_CURRENT_DESKTOP` by a comma-separated list in `~/.config/lxqt/panel.conf`:
+For special cases the backend to load can be forced manually for any desktop specified in `XDG_CURRENT_DESKTOP` by a comma-separated list in `~/.config/lxqt/panel.conf`:
 ```
 [General]
 …
