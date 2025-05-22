@@ -17,6 +17,9 @@ in the desktop environment itself (yet).
 
 ### UI
 
+#### [Crystal Dock]
+A dock for Wayland and X11 completely integrated with LXQt
+ 
 #### [lxqt-panel-profiles]
 
 Backup and restore different panel configurations.
@@ -60,6 +63,7 @@ unlike its preexisting counterparts written in Qt.
 
 [audacious]:        https://github.com/audacious-media-player
 [cmst]:             https://github.com/andrew-bibb/cmst
+[Crystal Dock]:     https://github.com/dangvd/crystal-dock
 [FeatherPad]:       https://github.com/tsujan/FeatherPad
 [gvfs]:             https://wiki.gnome.org/Projects/gvfs
 [greetd]:           https://git.sr.ht/~kennylevinsen/greetd
