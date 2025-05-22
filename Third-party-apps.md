@@ -18,7 +18,7 @@ in the desktop environment itself (yet).
 ### UI
 
 #### [Crystal Dock]
-A dock for Wayland and X11 completely integrated with LXQt
+A dock for Wayland and X11, completely integrated with LXQt.
  
 #### [lxqt-panel-profiles]
 
