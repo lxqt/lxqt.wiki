@@ -10,7 +10,7 @@ For an overall Wayland support, LXQt 2.1.x or -git is required, while most compo
 
 Some components cannot be used under Wayland, and an information dialog will be shown if they are launched there. This includes "Keyboard and Mouse", "Shortcut Keys", power key settings in "Power Management", and "Monitor Settings" which works only under kwin_wayland. Those settings are handled directly by the compositor now and can be configured in its settings. Some panel widgets are not supported at all (Keyboard State) or not on every compositor (Desktop Switcher, Show Desktop), depending on whether there is a dedicated backend available or not. Some right click menu-items of task-bar buttons are grayed out if unavailable.
 
-Note that also ScreenGrab does not support Wayland either.
+ScreenGrab 3.0 has support for Wayland.
 
 #### Compositors
 
