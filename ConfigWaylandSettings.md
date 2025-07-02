@@ -149,9 +149,13 @@ monitorOffCommand=kscreen-doctor --dpms off
 monitorOffCommand=niri msg action power-off-monitors
 ```
 * Hyprland 
-Works fine only with one monitor
-`monitorOffCommand=hyprctl dispatch dpms off`
-#### Labwc, others
+
+Works fine only with one monitor (not all power on again)
+```
+monitorOffCommand=hyprctl dispatch dpms off
+```
+
+* Labwc, others
 
 Make sure `wlopm` is installed; works only for one monitor. Use `wlopm` to get the monitor name. Example:
 ```
