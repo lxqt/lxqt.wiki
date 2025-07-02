@@ -2,7 +2,7 @@
 
 ## General
 
-For an overall Wayland support, LXQt 2.1.x or -git is required, while most components already support Wayland in V2.0.x.
+For an overall Wayland support, LXQt 2.1.0 or later is required, while most components already support Wayland in V2.0.x.
 
 [lxqt-wayland-session](https://github.com/lxqt/lxqt-wayland-session) has to be installed for enabling "Wayland Settings" in "Session Settings". The panel can choose a specific backend for each compositor to enable workspace switcher, other workspace related menu-items, and more. At the moment the available backends are X11 (xcb), a general one for wlroots-based compositors, and another for kwin_wayland.
 
@@ -10,7 +10,7 @@ For an overall Wayland support, LXQt 2.1.x or -git is required, while most compo
 
 Some components cannot be used under Wayland, and an information dialog will be shown if they are launched there. This includes "Keyboard and Mouse", "Shortcut Keys", power key settings in "Power Management", and "Monitor Settings" which works only under kwin_wayland. Those settings are handled directly by the compositor now and can be configured in its settings. Some panel widgets are not supported at all (Keyboard State) or not on every compositor (Desktop Switcher, Show Desktop), depending on whether there is a dedicated backend available or not. Some right click menu-items of task-bar buttons are grayed out if unavailable.
 
-ScreenGrab 3.0 has support for Wayland.
+**ScreenGrab 3.0** has support for Wayland.
 
 #### Compositors
 
@@ -135,17 +135,30 @@ Read https://github.com/lxqt/pcmanfm-qt/wiki#using-desktop-under-wayland
 * Darktable:`GDK_BACKEND=wayland darktable` (can be added in the `.desktop` file)
 
 
-##### Turning off monitor when idle with KWin
+##### Turning off monitor when idle with KWin, Niri and others
 
-LXQt's power manager settings for turning off the monitor will work fine under `kwin_wayland` if you add this line to `~/.config/lxqt/power.conf`:
+LXQt's power manager settings for turning off the monitor will work fine if you add a line to `~/.config/lxqt/power.conf`:
+* kwin
 
+Make sure you have `kscreen-doctor`. It is provided by `libkscreen` in Arch.
 ```
 monitorOffCommand=kscreen-doctor --dpms off
 ```
+* Niri
+```
+monitorOffCommand=niri msg action power-off-monitors
+```
+* Hyprland 
+Works fine only with one monitor
+`monitorOffCommand=hyprctl dispatch dpms off`
+#### Labwc, others
 
-Make sure you have `kscreen-doctor`. It is provided by `libkscreen` in Arch.
+Make sure `wlopm` is installed; works only for one monitor. Use `wlopm` to get the monitor name. Example:
+```
+monitorOffCommand=wlopm eDP-1 --off
+```
 
-The other actions of the idleness watcher work in all supported compositors, but this one only works with `kwin_wayland` for now, and you can control it in the right-click menu of the battery tray icon, as in X11. Use `swayidle` with other compositors.
+The other actions of the idleness watcher work in all supported compositors, but this one only works with the above for now, and you can control it in the right-click menu of the battery tray icon, as in X11. Use `swayidle` with other compositors.
 
 
 
