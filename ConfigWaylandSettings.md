@@ -186,7 +186,7 @@ gesture: swipe right 3 wtype  -M ctrl -M alt -P left
 
 ##### Screenshot shortcuts examples with grim/slurp
 
-Save to executable files `screenshot_full` and `screenshot_area and set shortcuts like Alt+Print/Ctrl+Print.
+Save to executable files `screenshot_full` and `screenshot_area` and set shortcuts like Alt+Print/Ctrl+Print.
 ```
 grim /tmp/screen_full_$(date +'%a_%T_.png') &&
  notify-send -a grim -i screengrab -t 2000 "Full screenshot saved"
