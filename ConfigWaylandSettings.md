@@ -157,9 +157,10 @@ monitorOffCommand_wayland=hyprctl dispatch dpms off
 
 * Labwc, others
 
-Make sure `wlopm` is installed; works only for an external monitor. Use `wlopm` to get the monitor name. Example:
+Make sure `wlopm` is installed; works only for an external monitor. Use `wlopm` to get the monitor name. Examples:
 ```
-monitorOffCommand_wayland=wlopm eDP-1 --off
+monitorOffCommand_wayland=wlopm --off HDMI-A-1
+monitorOffCommand_wayland=wlopm --off "*"
 ```
 A tool which apparently works with all screens is https://github.com/lilydjwg/dpms-off, but it needs more tests by more users.
 
