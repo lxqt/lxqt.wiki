@@ -161,7 +161,7 @@ Make sure `wlopm` is installed; works only for an external monitor. Use `wlopm` 
 ```
 monitorOffCommand_wayland=wlopm eDP-1 --off
 ```
-Working for all screens is https://github.com/lilydjwg/dpms-off
+A tool which apparently works with all screens is https://github.com/lilydjwg/dpms-off, but it needs more tests by more users.
 
 The other actions of the LXQt idleness watcher work in all supported compositors, but this action only works with the above commands for now, and you can control it in the right-click menu of the battery tray icon, as in X11. Use `swayidle` or  `hypridle ` with other compositors.
 
