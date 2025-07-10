@@ -150,19 +150,20 @@ monitorOffCommand=niri msg action power-off-monitors
 ```
 * Hyprland 
 
-Works fine only with one monitor (not all power on again)
+Works fine only with only external monitor 
 ```
 monitorOffCommand=hyprctl dispatch dpms off
 ```
 
 * Labwc, others
 
-Make sure `wlopm` is installed; works only for one monitor. Use `wlopm` to get the monitor name. Example:
+Make sure `wlopm` is installed; works only for an external monitor. Use `wlopm` to get the monitor name. Example:
 ```
 monitorOffCommand=wlopm eDP-1 --off
 ```
+Working for all screens is https://github.com/lilydjwg/dpms-off
 
-The other actions of the idleness watcher work in all supported compositors, but this one only works with the above for now, and you can control it in the right-click menu of the battery tray icon, as in X11. Use `swayidle` with other compositors.
+The other actions of the LXQt idleness watcher work in all supported compositors, but this action only works with the above commands for now, and you can control it in the right-click menu of the battery tray icon, as in X11. Use `swayidle` or  `hypridle ` with other compositors.
 
 
 
