@@ -1,7 +1,7 @@
 People often confuse LXQt as a *rewrite* of [LXDE](https://www.lxde.org) in Qt. However, this is not true.
 
 ## LXDE-Qt
-[PCMan](https://github.com/PCMan), the original author of LXDE, started [experimenting with Qt](http://blog.lxde.org/?p=966) by implementing a GUI for [PCManFM](https://en.wikipedia.org/wiki/PCMan_File_Manager) in Qt. While doing so he wrote [a guide for migrating from GTK+ to Qt](http://blog.lxde.org/?p=1000), where he sums up his experiences.
+[PCMan](https://github.com/PCMan), the original author of LXDE, started [experimenting with Qt](https://web.archive.org/web/20221128180217/https://blog.lxde.org/2013/02/19/pcmanfm-file-manager-is-ported-to-qt/) by implementing a GUI for [PCManFM](https://en.wikipedia.org/wiki/PCMan_File_Manager) in Qt. While doing so he wrote [a guide for migrating from GTK+ to Qt](https://web.archive.org/web/20231113055042/https://blog.lxde.org/2013/04/25/a-guide-for-porting-gtk-applications-to-qt/), where he sums up his experiences.
 
 When he released a [preview](https://web.archive.org/web/20250316084622/https://blog.lxde.org/2013/07/03/lxde-qt-preview/), some people feared that a Qt-based desktop environment would be resource-heavy and bloated. So, he posted about [LXDE-Qt not being bloated](https://web.archive.org/web/20240929094811/https://blog.lxde.org/2013/07/05/no-lxde-qt-is-not-bloated/). LXDE was written in GTK+2, but times changed, and GTK+3 arrived. GTK+3 changed people's opinions so much so that an LXDE port to Qt was considered superior to a port to GTK+3.
 
