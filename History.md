@@ -14,6 +14,6 @@ While PCMan was experimenting with Qt, another group of people was working on a 
 ## LXQt
 [The announcement of the first alpha release of LXQt](https://web.archive.org/web/20250320123209/https://blog.lxde.org/2014/04/27/the-first-alpha-release-of-lxde-qt-or-lxqt-is-in-preparation/) used the phrase "LXDE-Qt or LXQt". Some distributions still had it categorized under the name LXDE-Qt, for historical reasons that should be clear by now. However, the debate is settled, and the official name of the project is LXQt.
 
-Initially LXQt used Qt4. In June 2014, LXQt got full Qt5 support. Since version 0.9.0, LXQt only supports Qt5, since version 2.0 only Qt6.6.
+Initially LXQt used Qt4. In June 2014, LXQt got full Qt5 support. Since version 0.9.0, LXQt only supports Qt5, since version 2.0.0 only Qt6.
 
 It had been switching from using many individually developed libraries to instead use the KFrameworks5 library. Again, some people where afraid of introducing *bloat* because they thought it would mean including all KDE libraries and dependencies, but once again this has not been the case. KFrameworks5 was actually introduced in an attempt to split the basic functionality from KDE specific libraries and thus make it usable in other projects than just KDE. Currently KF6 and Qt6 are used.
