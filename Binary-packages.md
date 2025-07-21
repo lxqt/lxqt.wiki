@@ -13,7 +13,7 @@ The stable release is available in community repo, packages' names are the same 
 
 Latest VCS code is provided in the AUR, packages' names are the same as upstream suffixed by `-git`.
 
-## Manjaro, EndeavourOs
+## Manjaro, EndeavourOs, CachyOs
 
 Nearly identical as Arch Linux.
 
