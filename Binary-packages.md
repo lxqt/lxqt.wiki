@@ -55,6 +55,6 @@ A meta-package to install LXQt on Mageia's latest release can be found [here](ht
 
 ## openSUSE
 
-Stable versions are maintained in `X11:LXQt` and included in openSUSE Leap and Tumbleweed. LXQt can be installed via the LXQt pattern: `zypper in -t pattern lxqt`, or via clicking on the pattern in YaST Sofware or by installing every component individually. More information can be found in the [openSUSE Wiki](https://en.opensuse.org/LXQT).   
+Stable versions are maintained in `X11:LXQt` and included in openSUSE Leap and Tumbleweed. LXQt can be installed via the LXQt pattern: `zypper in -t pattern lxqt`, or via clicking on the pattern in YaST Software or by installing every component individually. More information can be found in the [openSUSE Wiki](https://en.opensuse.org/LXQT).   
 Git snapshots are available in `X11:LXQt:git`.   
 
