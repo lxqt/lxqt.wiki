@@ -1,7 +1,7 @@
 ![LXQt](https://github.com/user-attachments/assets/d91fb43d-7ddb-4314-8298-0bc24fcb8c2a)
 # Welcome to the LXQt wiki
 
-This is the wiki of [the LXQt project](https://lxqt-project.org), which is the fusion of the [LXDE-Qt](https://blog.lxde.org/2013/07/03/lxde-qt-preview/) and [Razor-qt](https://github.com/Razor-qt/razor-qt) projects, as well as the continuation of [the LXDE project](https://www.lxde.org).
+This is the wiki of [the LXQt project](https://lxqt-project.org), which is the fusion of the LXDE-Qt and [Razor-qt](https://github.com/Razor-qt/razor-qt) projects.
 
 ## Introduction
 LXQt is a free and open source lightweight [desktop environment](https://en.wikipedia.org/wiki/Desktop_environment).
@@ -18,8 +18,6 @@ LXQt is a free and open source lightweight [desktop environment](https://en.wiki
 * [Report bugs](https://github.com/lxqt/lxqt/wiki/Reporting-bugs)
 * [Contribute to translation](https://github.com/lxqt/lxqt/wiki/Translation).
 
-### How to make a new release
-* [How to make a new release](https://github.com/lxqt/lxqt/wiki/How-To-Release-A-New-Version-of-LXQt). 
 
 
 <a rel="me" href="https://mastodon.social/@LXQt"/>
