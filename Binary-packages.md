@@ -11,7 +11,7 @@ If you want the latest LXQt on such a distribution you can build it using the in
 
 The stable release is available in community repo, packages' names are the same as upstream. A group `lxqt` exists and pulls all relevant ones.
 
-Latest VCS code is provided in the AUR, packages' names are the same as upstream suffixed by `-git`, meta-package `lxqt-desktop-git` pulls all of them.
+Latest VCS code is provided in the AUR, packages' names are the same as upstream suffixed by `-git`.
 
 ## Manjaro, EndeavourOs
 
