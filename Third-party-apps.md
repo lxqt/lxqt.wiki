@@ -7,7 +7,7 @@ in the wikis of Linux distributions [Arch Linux], [Manjaro] or [Gentoo].
 
 ## Display managers
 
-The display manager recommended to be used with LXQt is [SDDM] or [greetd] but any other
+The display manager recommended to be used with LXQt are [SDDM] or [greetd] but any other
 display manager like GDM or LightDM is working, too.
 
 ## Complementary tools geared towards LXQt
@@ -43,6 +43,7 @@ unlike its preexisting counterparts written in Qt.
 ### Applications
 
 * [audacious]  - Advanced audio player
+* [copyQ]      - Advanced clipboard manager
 * [FeatherPad] - Text editor with many features
 * [gvfs]       - Trash support, mounting with udisks and remote filesystems for PCManFm-Qt
 * [meteo-qt]   - Weather status information
@@ -55,12 +56,13 @@ unlike its preexisting counterparts written in Qt.
 * [QVKbd]      - virtual keyboard written in Qt.
 * [Trojita]    - IMAP e-mail client
 * [vokoscreen] - Screencast creator
+* [Wallutils]  - Wallpaper daemon
 
 
 [Arch Linux]: https://wiki.archlinux.org/index.php/List_of_applications
 [Manjaro]:    https://wiki.manjaro.org/index.php?title=List_of_Qt_Applications
 [Gentoo]:     https://wiki.gentoo.org/wiki/Qt_Desktop_applications
-
+[copyQ]:      https://hluk.github.io/CopyQ/ 
 [audacious]:        https://github.com/audacious-media-player
 [cmst]:             https://github.com/andrew-bibb/cmst
 [Crystal Dock]:     https://github.com/dangvd/crystal-dock
@@ -84,4 +86,5 @@ unlike its preexisting counterparts written in Qt.
 [sddm-conf]:        https://github.com/qtilities/sddm-conf
 [Trojita]:          http://trojita.flaska.net/
 [vokoscreen]:       https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html
+[wallutils]:        https://github.com/xyproto/wallutils 
 
