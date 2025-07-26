@@ -16,7 +16,7 @@ Some components cannot be used under Wayland, and an information dialog will be 
 
 The compositor can be chosen in the settings. The supported stacking compositors are labwc, Wayfire and kwin_wayland, while the tiling ones are Hyprland, Niri, River and Sway. For a working taskbar the compositor should support `wlr-foreign-toplevel-management-unstable-v1` protocol. For starting an LXQt session under other compositors, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor.
 
-For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and labwc, where the default configurations are used. A GUI configuration tool is available for labwc (labwc-tweaks) and Wayfire (wcm).
+For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and labwc, where the default configurations are used. GUI configuration tools are available for labwc (labwc-tweaks), Wayfire (wcm) and kwin (Plasma's `systemsettings`, menu entries customized for LXQt can be installed from [here](https://github.com/lxqt/lxqt-WM-integration-files#kwin_wayland).
 
 
 | |  Type | Gui config | Animations/Effects | Titlebar Menu | Config File|  Magnifier | Notes/Issues |
