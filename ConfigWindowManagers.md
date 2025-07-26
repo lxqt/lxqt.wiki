@@ -47,6 +47,8 @@ The KWin configuration is stored in `~/.config/kwinrc`. Note that the KDE Plasma
 
 The only GUI to configure KWin in LXQt sessions is KDE's [System Settings](https://userbase.kde.org/System_Settings). Unfortunately this represents a drawback of using KWin as part of KDE Plasma is needed to get this to work reasonably in LXQt sessions. A minimal working setup to configure KWin can be achieved by installing `systemsettings kitemmodels plasma-workspace`.
 
+An essential custom menu entry for kwin can be installed from [here](https://github.com/lxqt/lxqt-WM-integration-files#kwin_x11).
+
 #### Shortcuts
 KDE stores keyboard shortcuts in the `~/.config/kglobalshortcutsrc` configuration file. The GUI can be installed separately, but requires the complete `plasma-desktop` package.
 
@@ -88,6 +90,8 @@ Three tools are provided to configure this window manager.
  ```
  mkdir ~/.local/share/applications
  cp /usr/share/applications/xfce-w* ~/.local/share/applications
+
+Those files ready for use can be installed from [here](https://github.com/lxqt/lxqt-WM-integration-files#xfwm4).
 ```
 #### Shortcuts
 
