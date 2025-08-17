@@ -66,7 +66,7 @@ With LXQt ≥ 2.2, if `power-profiles-daemon` is installed, the available profil
 
 Both office suites do not use one of the well-known widget toolkits like GTK or Qt but stick with their custom "Visual Component*s* Library (VCL)". Integrating with the former is handled by components called `plugins`.   
 
-A choice among the available plugins is made by setting environment variable `SAL_USE_VCLPLUGIN` which is accepting values `gen` ("generic", hence no use of plugins / native VCL UI), `gtk3`, `gtk4`, `KF6` (KDE), `qt5` and `qt6`. 
+A choice among the available plugins is made by setting environment variable `SAL_USE_VCLPLUGIN` which is accepting values `gen` ("generic", hence no use of plugins / native VCL UI), `gtk3`, `gtk4`, `kf6` (KDE), `qt5` and `qt6`. 
 System defaults are set by files `/etc/profile.d/libreoffice-<flavour>.<shell>`. Alternatively in LXQt the variable can be set in the session configuration dialogue [LXQt Session Settings](https://github.com/lxqt/lxqt-session#lxqt-session-settings) under "Advanced".
 By default it is not set this way but if set it supersedes other means to tweak the variable.
 
