@@ -66,10 +66,9 @@ With LXQt ≥ 2.2, if `power-profiles-daemon` is installed, the available profil
 
 Both office suites do not use one of the well-known widget toolkits like GTK or Qt but stick with their custom "Visual Component*s* Library (VCL)". Integrating with the former is handled by components called `plugins`.   
 
-A choice among the available plugins is made by setting environment variable `SAL_USE_VCLPLUGIN` which is accepting values `gen` ("generic", hence no use of plugins / native VCL UI), `gtk` (GTK2), `gtk3` (GTK 3), kde (KDE3) and kde4 (KDE 4).   
-System defaults are set by files `/etc/profile.d/libreoffice-<flavour>.<shell>`. In LXQt two more ways to tweak the variable exist:
-* script `startlxqt`: This script which belongs to [lxqt-session](https://github.com/lxqt/lxqt-session) and initiates LXQt sessions is setting `kde4` but *only* when no other value had been assigned by the scripts in `/etc/profile.d/` before.
-* configuration dialogue [LXQt Session Settings](https://github.com/lxqt/lxqt-session#lxqt-session-settings) allows for setting arbitrary environment variables and hence `SAL_USE_VCLPLUGIN` as well. By default it is not set this way but if set it supersedes both the other means to tweak the variable.
+A choice among the available plugins is made by setting environment variable `SAL_USE_VCLPLUGIN` which is accepting values `gen` ("generic", hence no use of plugins / native VCL UI), `gtk3`, `gtk4`, `KF6` (KDE), `qt5` and `qt6`. 
+System defaults are set by files `/etc/profile.d/libreoffice-<flavour>.<shell>`. Alternatively in LXQt the variable can be set in the session configuration dialogue [LXQt Session Settings](https://github.com/lxqt/lxqt-session#lxqt-session-settings) under "Advanced".
+By default it is not set this way but if set it supersedes other means to tweak the variable.
 
 Note the support of the Qt ecosystem is rather poor. Unlike in GTK there's no interaction with the widget toolkit itself but with KDE libraries in an outdated version only. In particular it is currently not possible to use the generic Qt file chooser dialogues with LibreOffice or OpenOffice.   
 Also, enabling a certain plugin does not necessarily mean the corresponding backends are available which rather have to be installed independently.   
