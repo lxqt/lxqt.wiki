@@ -2,15 +2,16 @@
 
 ## General
 
-For an overall Wayland support, LXQt 2.1.0 or later is required, while most components already support Wayland in V2.0.x.
+For an overall Wayland support, LXQt 2.1.0 or later is required, while most components already support Wayland in V2.0.x. To start a LXQt Wayland Session select "LXQt (Wayland)" in your display manager. From tty the session can be started with `startlxqtwayland`
 
-[lxqt-wayland-session](https://github.com/lxqt/lxqt-wayland-session) has to be installed for enabling "Wayland Settings" in "Session Settings". The panel can choose a specific backend for each compositor to enable workspace switcher, other workspace related menu-items, and more. In LXQt 2.2 the available backends are X11 (xcb), a general one for wlroots-based compositors, and another for kwin_wayland.
+[lxqt-wayland-session](https://github.com/lxqt/lxqt-wayland-session) has to be installed for enabling "Wayland Settings" in "Session Settings". The panel can choose a specific backend for each compositor to enable workspace switcher, other workspace related menu-items, and more. In LXQt 2.2 the available backends are X11 (xcb), a general one for wlroots-compatible compositors, and another for kwin_wayland.
 
 #### Compositors
 
 The compositor can be chosen in "Session Settings" under "Wayland Settings". The supported stacking compositors are labwc, Wayfire and kwin_wayland, while the tiling ones are Hyprland, Niri, River and Sway. For a working taskbar the compositor should support `wlr-foreign-toplevel-management-unstable-v1` protocol. For starting an LXQt session under other compositors, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor.
 
 For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and labwc, where the default configurations are used. GUI configuration tools are available for labwc (labwc-tweaks), Wayfire (wcm) and kwin (Plasma's `systemsettings`, menu entries customized for LXQt can be installed from [here](https://github.com/lxqt/lxqt-WM-integration-files#kwin_wayland).
+
 
 
 | |  Type | Gui config | Animations/Effects | Titlebar Menu | Config File|  Magnifier | Notes/Issues |
