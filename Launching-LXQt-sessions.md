@@ -25,10 +25,11 @@ The Wayland session can be started directly invoking `startlxqtwayland`.
 
 ## Launching by display managers
 
-Display managers like [SDDM](https://github.com/sddm/sddm), the one recommended for LXQt, or LightDM are looking for available sessions in files `$XDG_DATA_DIRS/xsessions/*.desktop` where `$XDG_DATA_DIRS` is set to `/usr/share/` most of the times.   
-LXQt is providing a file `lxqt.desktop` so its session should normally be detected and made available by display managers automatically, restarting the latter may be needed upon installing LXQt.   
+Display managers like [SDDM](https://github.com/sddm/sddm), the one recommended for LXQt, or LightDM are looking for available x11 sessions in files `$XDG_DATA_DIRS/xsessions/*.desktop` where `$XDG_DATA_DIRS` is set to `/usr/share/` most of the times. While for the Wayland sessions the directory is `/usr/share/wayland-sessions/`. 
+LXQt is providing the files `lxqt.desktop` and `lxqt-wayland.desktop` (if `lxqt-wayland-session` is installed) so its sessions should normally be detected and made available by display managers automatically, restarting the latter may be needed upon installing LXQt.   
 
 Note if LXQt was installed in `/usr/local` file `lxqt.desktop` is stored in `/usr/local/share/xsessions` which is *not* considered by most display managers. So you'll either have to copy the file to `/usr/share/xsessions/` or create a symbolic link.   
+
 
 
 ### Fixing crashes for apps using dbus-daemon (common when using lxqt-config-monitor)
