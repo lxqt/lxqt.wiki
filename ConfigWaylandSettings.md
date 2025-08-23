@@ -87,7 +87,7 @@ Hyprland: `monitor=,preferred,auto,1.2`
 
 Sway: `Output eDP-1 scale 1.2`
 
-With all compositors that support `wlr-output-management protocol`, [kanshi](https://sr.ht/~emersion/kanshi/) can be configured. With kwin_wayland, KDE's `systemsettings` is the best tool.
+With all compositors that support `wlr-output-management protocol`, [kanshi](https://sr.ht/~emersion/kanshi/) or [shikane](https://github.com/hw0lff/shikane) can be configured. With kwin_wayland, KDE's `systemsettings` is the best tool.
 
 ####  Brightness, Volume, Multimedia Keys (XF86-*)
 
