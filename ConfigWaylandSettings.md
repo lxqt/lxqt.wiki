@@ -29,7 +29,7 @@ Consider disabling the shortcut for exiting the compositor to avoid accidental k
 
 #### Disabled Components
 
-Some components cannot be used under Wayland, and an information dialog will be shown if they are launched there. This includes "Keyboard and Mouse", "Shortcut Keys", power key settings in "Power Management", and "Monitor Settings" which works only under kwin_wayland. Those settings are handled directly by the compositor now and can be configured in its settings. Some panel widgets are not supported at all (Keyboard State) or not on every compositor (Desktop Switcher, Show Desktop), depending on whether there is a dedicated backend available or not. Some right click menu-items of task-bar buttons are grayed out if unavailable.
+Some components cannot be used under Wayland, and an information dialog will be shown if they are launched there. This includes "Shortcut Keys", power key settings in "Power Management", and "Monitor Settings" which works only under kwin_wayland. Instead in "Keyboard and Mouse" some settings are not present -all those settings are handled directly by the compositor now and can be configured in its settings. Some panel widgets are not supported at all (Keyboard State) or not on every compositor (Desktop Switcher, Show Desktop), depending on whether there is a dedicated backend available or not. Some right click menu-items of task-bar buttons are grayed out if unavailable.
 
 **ScreenGrab 3.0** has support for Wayland.
 
