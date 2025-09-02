@@ -49,11 +49,14 @@ unlike its preexisting counterparts written in Qt.
 * [meteo-qt]   - Weather status information
 * [nomacs]     - Image viewer
 * [Qarma]      - Qt utility for displaying dialog boxes from shell scripts or command line.
+* [Qbittorrent] - Torrent client
 * [QDirStat]   - Qt-based directory statistics. KDirStat without any KDE.
 * [Qtilities]  - Qt Utilities collection
 * [Qlipper]    - Clipboard management. 
+* [Qpdfview]     - Pfd and document viewer
 * [Quassel]    - Distributed IRC client
 * [QVKbd]      - virtual keyboard written in Qt.
+* [Strawberry] - Music Player
 * [Trojita]    - IMAP e-mail client
 * [vokoscreen] - Screencast creator
 * [Wallutils]  - Wallpaper daemon
@@ -77,13 +80,16 @@ unlike its preexisting counterparts written in Qt.
 [nm-tray]:          https://github.com/palinek/nm-tray
 [nomacs]:           https://nomacs.org/
 [Qarma]:            https://github.com/luebking/qarma
+[Qbittorrent]:      https://www.qbittorrent.org/
 [QDirStat]:         https://github.com/shundhammer/qdirstat
 [Qlipper]:          https://github.com/pvanek/qlipper
+[Qpdfview]:         https://launchpad.net/qpdfview?via=example
 [Qtilities]:        https://github.com/qtilities/
 [Quassel]:          https://github.com/quassel/quassel
 [QVKbd]:            https://github.com/KivApple/qvkbd
 [SDDM]:             https://github.com/sddm/sddm
 [sddm-conf]:        https://github.com/qtilities/sddm-conf
+[strawberry]:       https://www.strawberrymusicplayer.org/
 [Trojita]:          http://trojita.flaska.net/
 [vokoscreen]:       https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html
 [wallutils]:        https://github.com/xyproto/wallutils 
