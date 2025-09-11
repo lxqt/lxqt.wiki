@@ -151,11 +151,18 @@ monitorOffCommand_wayland=niri msg action power-off-monitors
 ```
 * Hyprland 
 
-Works fine only with only external monitor 
+
 ```
 monitorOffCommand_wayland=hyprctl dispatch dpms off
 ```
-
+To wake up all monitors it needs in `lxqt-hyprland.conf` under "misc":
+```
+misc {
+    ...
+    mouse_move_enables_dpms=true
+    key_press_enables_dpms=true
+}
+```
 * Labwc, others
 
 Make sure `wlopm` is installed; works only for an external monitor. Use `wlopm` to get the monitor name. Examples:
