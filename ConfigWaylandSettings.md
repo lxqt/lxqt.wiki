@@ -178,7 +178,7 @@ The other actions of the LXQt idleness watcher work in all supported compositors
 
 ##### 3-finger-swipe to switch workspace also in other compositors as kwin and Hyprland.
 
-`~/.config/libinput-gestures.conf :
+`~/.config/libinput-gestures.conf` :
 
 ```
 # Add this to auto-start in compositor: libinput-gestures-setup start
