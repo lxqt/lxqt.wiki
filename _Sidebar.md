@@ -10,7 +10,7 @@
 # Configuration
 [[General|General]]   
 [[Launching LXQt sessions|Launching-LXQt-sessions]]   
-[[Window Managers (x11)|ConfigWindowManagers]]   
+[[Window Managers (X11)|ConfigWindowManagers]]   
 [[Wayland Session|ConfigWaylandSettings]]  
 [[Screensavers/Lockers|ConfigScreensavers]]  
 [[Setting Locale|SettingLocale]]   
