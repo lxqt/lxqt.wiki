@@ -6,7 +6,7 @@ For an overall Wayland support, LXQt 2.1.0 or later is required, while most comp
 
 [lxqt-wayland-session](https://github.com/lxqt/lxqt-wayland-session) has to be installed for enabling "Wayland Settings" in "Session Settings". The panel can choose a specific backend for each compositor to enable workspace switcher, other workspace related menu-items, and more. In LXQt 2.2 the available backends are X11 (xcb), a general one for wlroots-compatible compositors, and another for kwin_wayland.
 
-### Compositors
+## Compositors
 
 The compositor can be chosen in "Session Settings" under "Wayland Settings". The supported stacking compositors are labwc, Wayfire and kwin_wayland, while the tiling ones are Hyprland, Niri, River and Sway. For a working taskbar the compositor should support `wlr-foreign-toplevel-management-unstable-v1` protocol. For starting an LXQt session under other compositors, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor.
 
@@ -27,13 +27,13 @@ For the supported compositors, minimal default settings based on their default s
 
 Consider disabling the shortcut for exiting the compositor to avoid accidental killing of the session.
 
-### Disabled Components
+## Disabled Components
 
 Some components cannot be used under Wayland, and an information dialog will be shown if they are launched there. This includes "Shortcut Keys", power key settings in "Power Management", and "Monitor Settings" which works only under kwin_wayland. Instead in "Keyboard and Mouse" some settings are not present -all those settings are handled directly by the compositor now and can be configured in its settings. Some panel widgets are not supported at all (Keyboard State) or not on every compositor (Desktop Switcher, Show Desktop), depending on whether there is a dedicated backend available or not. Some right click menu-items of task-bar buttons are grayed out if unavailable.
 
 **ScreenGrab 3.0** has support for Wayland.
 
-### LXQt Panel's Wayland Backends
+## LXQt Panel's Wayland Backends
 
 As of May 2025, two Wayland backends are available: kwin_wayland and one for wlroots-compatible compositors, which will be automatically detected for all seven supported compositors.
 
@@ -46,11 +46,11 @@ preferred_backend=labwc:wlroots, niri:wlroots, xyz:my_own_backend
 ```
 
 
-### Screen Lockers
+## Screen Lockers
 
 Supported/tested screenlockers are `swaylock`, `waylock` and `hyprlock`. On kwin_wayland `loginctl lock-session` has to be set in the mask. Other Wayland screenlockers may work as well.
 
-### Global Shortcuts
+## Global Shortcuts
 
 Shortcuts are handled exclusively by the compositor. Because of that, applications launched by such shortcuts might not exit decently on logging out if they are running before the session ends. That might result in unsaved settings on logging out. The reason is that their processes are not controlled by LXQt Session.
 
@@ -93,7 +93,7 @@ With all compositors that support `wlr-output-management protocol`, [kanshi](htt
 
 Please check your compositor configuration if some of them aren't working. Sway, for example, uses `pactl` (part of libpulse) for volume, while labwc and Wayfire use `pamixer` by default, which may not be present in your installation.
 
-### Third party tools (mostly for wlroots, not kwin_wayland)
+## Third party tools (mostly for wlroots, not kwin_wayland)
 
 * `swayidle` Screen blanking/monitor off in combination with `wlopm`
 * `swaybg` Background below desktop (splash)
@@ -110,7 +110,7 @@ Please check your compositor configuration if some of them aren't working. Sway,
 * `wf-recorder ` Screencast
 * `wshot` GUI for screenshots
 
-### Issues, Tips and Tricks
+## Issues, Tips and Tricks
 
 #### Tooltips and popups (Qt bugs)
 
@@ -217,7 +217,7 @@ Add to XKB_DEFAULT_OPTIONS: `grp_led:scroll`, example labwc:
 
 Add `if [ "$(cat /sys/class/leds/input3\:\:scrolllock/brightness)" == "1" ]; then echo "US";else echo "DE"; fi` as command. Repeat every second. `/sys/class/leds/input3` can be different on different OS.
 
-### Running SDDM under Wayland
+## Running SDDM under Wayland
 
 `/etc/sddm.conf`
 ```
