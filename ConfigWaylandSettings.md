@@ -6,7 +6,7 @@ For an overall Wayland support, LXQt 2.1.0 or later is required, while most comp
 
 [lxqt-wayland-session](https://github.com/lxqt/lxqt-wayland-session) has to be installed for enabling "Wayland Settings" in "Session Settings". The panel can choose a specific backend for each compositor to enable workspace switcher, other workspace related menu-items, and more. In LXQt 2.2 the available backends are X11 (xcb), a general one for wlroots-compatible compositors, and another for kwin_wayland.
 
-#### Compositors
+### Compositors
 
 The compositor can be chosen in "Session Settings" under "Wayland Settings". The supported stacking compositors are labwc, Wayfire and kwin_wayland, while the tiling ones are Hyprland, Niri, River and Sway. For a working taskbar the compositor should support `wlr-foreign-toplevel-management-unstable-v1` protocol. For starting an LXQt session under other compositors, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor.
 
@@ -27,13 +27,13 @@ For the supported compositors, minimal default settings based on their default s
 
 Consider disabling the shortcut for exiting the compositor to avoid accidental killing of the session.
 
-#### Disabled Components
+### Disabled Components
 
 Some components cannot be used under Wayland, and an information dialog will be shown if they are launched there. This includes "Shortcut Keys", power key settings in "Power Management", and "Monitor Settings" which works only under kwin_wayland. Instead in "Keyboard and Mouse" some settings are not present -all those settings are handled directly by the compositor now and can be configured in its settings. Some panel widgets are not supported at all (Keyboard State) or not on every compositor (Desktop Switcher, Show Desktop), depending on whether there is a dedicated backend available or not. Some right click menu-items of task-bar buttons are grayed out if unavailable.
 
 **ScreenGrab 3.0** has support for Wayland.
 
-#### LXQt Panel's Wayland Backends
+### LXQt Panel's Wayland Backends
 
 As of May 2025, two Wayland backends are available: kwin_wayland and one for wlroots-compatible compositors, which will be automatically detected for all seven supported compositors.
 
@@ -46,11 +46,11 @@ preferred_backend=labwc:wlroots, niri:wlroots, xyz:my_own_backend
 ```
 
 
-#### Screen Lockers
+### Screen Lockers
 
 Supported/tested screenlockers are `swaylock`, `waylock` and `hyprlock`. On kwin_wayland `loginctl lock-session` has to be set in the mask. Other Wayland screenlockers may work as well.
 
-#### Global Shortcuts
+### Global Shortcuts
 
 Shortcuts are handled exclusively by the compositor. Because of that, applications launched by such shortcuts might not exit decently on logging out if they are running before the session ends. That might result in unsaved settings on logging out. The reason is that their processes are not controlled by LXQt Session.
 
@@ -78,7 +78,7 @@ qdbus6 org.lxqt.session /LXQtSession execDesktopFile DESKTOP_FILE_NAME_OR_PATH
 
 Also, a desktop file can be made for any executable file, and its full path can be used in a command like above. But, for a desktop file inside `$XDG_DATA_DIRS/applications/`, the file name is enough.
 
-#### Global Scaling
+### Global Scaling
 
 *The global screen scaling of "LXQt Session Settings" is only for X11 and should not be used on Wayland.* Wayland supports per-monitor scaling, and best results can be achieved in the settings of the compositor, if existing. 
 Examples:
@@ -89,11 +89,11 @@ Sway: `Output eDP-1 scale 1.2`
 
 With all compositors that support `wlr-output-management protocol`, [kanshi](https://sr.ht/~emersion/kanshi/) or [shikane](https://github.com/hw0lff/shikane) can be configured. With kwin_wayland, KDE's `systemsettings` is the best tool.
 
-####  Brightness, Volume, Multimedia Keys (XF86-*)
+###  Brightness, Volume, Multimedia Keys (XF86-*)
 
 Please check your compositor configuration if some of them aren't working. Sway, for example, uses `pactl` (part of libpulse) for volume, while labwc and Wayfire use `pamixer` by default, which may not be present in your installation.
 
-#### Third party tools (mostly for wlroots, not kwin_wayland)
+### Third party tools (mostly for wlroots, not kwin_wayland)
 
 * `swayidle` Screen blanking/monitor off in combination with `wlopm`
 * `swaybg` Background below desktop (splash)
@@ -110,23 +110,23 @@ Please check your compositor configuration if some of them aren't working. Sway,
 * `wf-recorder ` Screencast
 * `wshot` GUI for screenshots
 
-#### Issues, Tips and Tricks
+### Issues, Tips and Tricks
 
-##### Tooltips and popups (Qt bugs)
+#### Tooltips and popups (Qt bugs)
 
 * On bottom and right panels some tooltips and some popups align to screen border.
 
 See https://github.com/lxqt/lxqt-panel/issues/2092 for status.
 
-##### Generic Icons in Taskbar
+#### Generic Icons in Taskbar
 
 Check "Use icons by window class" in taskbar settings.
 
-##### Desktop icons under the panel
+#### Desktop icons under the panel
 
 Read https://github.com/lxqt/pcmanfm-qt/wiki#using-desktop-under-wayland
 
-##### Forcing use of Wayland
+#### Forcing use of Wayland
 * Element (electron):
 `.config/electron-flags.conf`:
 ```
@@ -136,7 +136,7 @@ Read https://github.com/lxqt/pcmanfm-qt/wiki#using-desktop-under-wayland
 * Darktable:`GDK_BACKEND=wayland darktable` (can be added in the `.desktop` file)
 
 
-##### Turning off monitor when idle with KWin, Niri and others
+#### Turning off monitor when idle with KWin, Niri and others
 
 LXQt's power manager settings for turning off the monitor will work fine if you use the config dialog of its latest version or manually add a line to `~/.config/lxqt/power.conf`:
 * kwin
@@ -176,7 +176,7 @@ The other actions of the LXQt idleness watcher work in all supported compositors
 
 
 
-##### 3-finger-swipe to switch workspace also in other compositors as kwin and Hyprland.
+#### 3-finger-swipe to switch workspace also in other compositors as kwin and Hyprland.
 
 `~/.config/libinput-gestures.conf` :
 
@@ -206,7 +206,7 @@ lximage-qt /tmp/screen_full_$(date +'%a_%T_.png')
 grim -g "$(slurp -d)" - | wl-copy -t image/png && notify-send -a grim -i screengrab -t 2000 "Screenshot saved to clipboard"
 ```
 
-##### Action icons in the panel
+#### Action icons in the panel
 
 Custom command plugin can trigger actions for which shortcuts are configured, using `wtype`. Example: Go to workspace right|left.
 
@@ -217,7 +217,7 @@ Add to XKB_DEFAULT_OPTIONS: `grp_led:scroll`, example labwc:
 
 Add `if [ "$(cat /sys/class/leds/input3\:\:scrolllock/brightness)" == "1" ]; then echo "US";else echo "DE"; fi` as command. Repeat every second. `/sys/class/leds/input3` can be different on different OS.
 
-#### Running SDDM under Wayland
+### Running SDDM under Wayland
 
 `/etc/sddm.conf`
 ```
