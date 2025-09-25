@@ -6,10 +6,10 @@ All general LXQt bug reports should be filed on the [general LXQt bug tracker](h
 
 All components and applications have their **own** issue tracker on GitHub, for example:
 
-## Components: 
+## Components 
 * [libqtxdg](https://github.com/lxqt/libqtxdg/issues)
 * [libsysstat](https://github.com/lxqt/libsysstat/issues)
-## Applications:
+## Applications
 * [PCManFM-Qt](https://github.com/lxqt/pcmanfm-qt/issues)
 * [LXImage-Qt](https://github.com/lxqt/lximage-qt/issues)
 * [QTerminal](https://github.com/lxqt/qterminal/issues)
