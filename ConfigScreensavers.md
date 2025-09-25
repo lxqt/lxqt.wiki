@@ -1,5 +1,9 @@
 ## Screensaver and Screen-locker
 
+> [!NOTE]  
+> This page is deprecated and may be outdated, please consult the [actual page](https://github.com/lxqt/lxqt/wiki/Screensaver-and-Screen-Locker).
+
+
 ### General
 
 LXQt does not provide its own screensaver or screenlocker but any arbitrary screensaver/locker can be used.
