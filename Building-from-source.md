@@ -192,7 +192,7 @@ At least on some operating systems like Arch Linux and Debian LXQt doesn't seem 
 
 The repositories of all components maintained by the LXQt project as well as nearly all others stated above come with a file `README.md` providing information how to install the respective component.   
 This information applies to compiling the archive files of regular releases as well.   
-The names of all components in the synopsis [above](Building-from-source#compiling) are links to those repositories you may just follow.   
+The names of all components in the synopsis [above](#compiling) are links to those repositories you may just follow.   
 
 The general approach is something like
 ```
@@ -202,7 +202,7 @@ cmake <path to sources> -DCMAKE_INSTALL_PREFIX=/usr
 make
 make install
 ```
-Directory `build` should be outside the directory of the sources. `cmake` and `make` can and should be run by regular users, `make install` requires root privileges in order to write to the FHS. These can be acquired by `sudo`. This is depicted in section [Scripts to build in one step](Building-from-source#scripts-to-build-in-one-step) and mandates an invocation `sudo make install`. But when all components are compiled on their own its probably more convenient to open an additional root session and invoke `make install` there.   
+Directory `build` should be outside the directory of the sources. `cmake` and `make` can and should be run by regular users, `make install` requires root privileges in order to write to the FHS. These can be acquired by `sudo`. This is depicted in section [Scripts to build in one step](#scripts-to-build-in-one-step) and mandates an invocation `sudo make install`. But when all components are compiled on their own its probably more convenient to open an additional root session and invoke `make install` there.   
 
 ### Scripts to build in one step
 
@@ -212,7 +212,7 @@ By default this repository does not contain any source code. Rather, source code
 Script `build_all_autotools_projects.sh` is covering all components where code is configured by the autotools, `build_all_cmake_projects.sh` those where it is configured by CMake, `build_all.sh` is just sourcing the other two.   
 The only components relying on autotools are libfm and libfm-extra of LXDE which are needed by LXQt, too. But by now its' safe to use the precompiled packages providing theses libraries. This was reflected by stating them as [prerequisite](#miscellaneous) and means we'll only have to run `build_all_cmake_projects.sh`. If you do want to compile libfm and libfm-extra from the sources as well you have to uninstall the binary packages providing them as file conflicts will result otherwise.   
 
-To install the software after building the scripts will acquire root permissions via `sudo`. It belongs to the [Prerequisites](Building-from-source#miscellaneous) anyway but may need some configuration depending on the defaults of the various systems.
+To install the software after building the scripts will acquire root permissions via `sudo`. It belongs to the [Prerequisites](#miscellaneous) anyway but may need some configuration depending on the defaults of the various systems.
     
 First we have to prepare a local checkout of repository and source code by running `git` on the command line.   
 We'll start by cloning
