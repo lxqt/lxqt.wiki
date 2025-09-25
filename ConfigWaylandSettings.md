@@ -1,5 +1,8 @@
 ## LXQt Wayland Session
 
+> [!NOTE]  
+> This page is deprecated and may be outdated, please consult the [actual page](https://github.com/lxqt/lxqt/wiki/Wayland-Session).
+
 ## General
 
 For an overall Wayland support, LXQt 2.1.0 or later is required, while most components already support Wayland in V2.0.x. To start a LXQt Wayland Session select "LXQt (Wayland)" in your display manager. From tty the session can be started with `startlxqtwayland`.
