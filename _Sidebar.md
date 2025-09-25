@@ -14,7 +14,7 @@
 [[Wayland Session|Wayland-Session]]  
 [[Screensavers/Lockers|Screensaver-and-Screen-Locker]]  
 [[Setting Locale|SettingLocale]]   
-[[Miscellaneous|ConfigMiscellaneous]]   
+[[Miscellaneous|Miscellaneous]]   
 [[Theming|Theming]]   
 [PCManFm-Qt](https://github.com/lxqt/pcmanfm-qt/wiki)
 
