@@ -22,8 +22,7 @@
 [[Reporting bugs|Reporting-bugs]]   
 [[Translation]]   
 [[Contributing code|Contributing-code]]   
-[[Maintaining a good new dev experience|Maintaining-a-good-new-dev-experience]]   
-[[Tarballs]]   
+[[Maintaining a good new dev experience|Maintaining-a-good-new-dev-experience]]      
 [[TODO for Wayland|TODO-for-Wayland]]   
 [[Infrastructure Fellows|Infrastructure-Fellows]]   
 
