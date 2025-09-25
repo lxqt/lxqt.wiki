@@ -25,7 +25,7 @@ A CMake version ≥ 3.1.8 is required, see documentation of your distribution.
 pacman --needed -S base-devel cmake git pkgconf
 ```
 
-#### Debian, Derivates
+#### Debian, Derivatives
 
 ```
 apt install build-essential cmake git
@@ -56,7 +56,7 @@ So if you need to compile Qt you may want to look into the various sources addre
 pacman --needed -S qt6-base qt6-svg qt6-tools 
 ```
 
-#### Debian, Derivates
+#### Debian, Derivatives
 
 ```
 apt install qt6-base-private-dev libqt6svg6-dev qt6-tools-dev qt6-tools-dev-tools libpolkit-qt6-1-dev qt6-wayland-private-dev
@@ -82,7 +82,7 @@ zypper install libqt6-qtbase-private-headers-devel libqt6-qtsvg-devel libqt6-qtt
 pacman --needed -S kguiaddons libkscreen kidletime kwindowsystem solid layer-shell-qt
 ```
 
-#### Debian, Derivates
+#### Debian, Derivatives
 
 ```
 apt-get install libkf6guiaddons-dev libkf6idletime-dev libkf6screen-dev libkf6windowsystem-dev libkf6solid-dev liblayershellqtinterface-dev
@@ -108,7 +108,7 @@ zypper install kguiaddons-devel libkscreen2-devel kidletime-devel kwindowsystem-
 pacman --needed -S bash libstatgrab alsa-lib libpulse lm_sensors libconfig muparser upower polkit-qt6 sudo xorg-xmessage libxss libxcursor libxcomposite libxcb libxkbcommon-x11  libfm menu-cache gtk-update-icon-cache hicolor-icon-theme xdg-utils xdg-user-dirs oxygen-icons openbox libxslt
 ```
 
-#### Debian, Derivates (Ubuntu see below)
+#### Debian, Derivatives (Ubuntu see below)
 
 ```
 apt install bash gtk-update-icon-cache hicolor-icon-theme libasound2-dev libconfig-dev libdbusmenu-qt5-dev libexif-dev libfm-dev libjson-glib-dev libmenu-cache-dev libmuparser-dev libpolkit-agent-1-dev  libpulse-dev libsensors-dev libstatgrab-dev libudev-dev libupower-glib-dev libx11-xcb-dev libxcb-composite0-dev libxcb-damage0-dev libxcb-dpms0-dev libxcb-image0-dev libxcb-randr0-dev libxcb-screensaver0-dev libxcb-util0-dev libxcomposite-dev libxcursor-dev libxdamage-dev libxi-dev libxkbcommon-x11-dev libxss-dev libxtst-dev openbox-dev oxygen-icon-theme sudo x11-utils xdg-user-dirs xdg-utils xserver-xorg-input-libinput-dev libproc2-dev
