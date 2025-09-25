@@ -1,5 +1,9 @@
 ## Miscellaneous
 
+> [!NOTE]  
+> This page is deprecated and may be outdated, please consult the [actual page](https://github.com/lxqt/lxqt/wiki/Miscellaneous).
+
+
 #### Autostart Applications on Login
 
 Launching applications at the beginning of LXQt sessions is implemented according to the to the XDG [Autostart Specification](https://www.freedesktop.org/wiki/Specifications/autostart-spec/).   
