@@ -8,7 +8,7 @@ window_manager=xfwm4
 [...]
 ```
 
-It can be chosen in configuration dialogue [LXQt Session Settings](https://github.com/lxde/lxqt-session#lxqt-session-settings) of [lxqt-session](https://github.com/lxqt/lxqt-session).
+It can be chosen in configuration dialogue [LXQt Session Settings](https://github.com/lxqt/lxqt-session#lxqt-session-settings) of [lxqt-session](https://github.com/lxqt/lxqt-session).
 
 #### Known Window Managers
 
