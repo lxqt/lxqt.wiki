@@ -11,7 +11,7 @@
 [[General|General]]   
 [[Launching LXQt sessions|Launching-LXQt-sessions]]   
 [[Window Managers (X11)|ConfigWindowManagers]]   
-[[Wayland Session|ConfigWaylandSettings]]  
+[[Wayland Session|Wayland-Session]]  
 [[Screensavers/Lockers|ConfigScreensavers]]  
 [[Setting Locale|SettingLocale]]   
 [[Miscellaneous|ConfigMiscellaneous]]   
