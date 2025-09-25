@@ -192,7 +192,7 @@ At least on some operating systems like Arch Linux and Debian LXQt doesn't seem 
 
 The repositories of all components maintained by the LXQt project as well as nearly all others stated above come with a file `README.md` providing information how to install the respective component.   
 This information applies to compiling the archive files of regular releases as well.   
-The names of all components in the synopsis [above](Building-from-source#general) are links to those repositories you may just follow.   
+The names of all components in the synopsis [above](Building-from-source#compiling) are links to those repositories you may just follow.   
 
 The general approach is something like
 ```
