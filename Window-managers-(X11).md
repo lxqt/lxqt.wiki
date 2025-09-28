@@ -18,8 +18,8 @@ Listed in `/usr/share/lxqt/windowmanagers.conf` shipped by [LXQt Session](https:
 
 Window manager related shortcuts (raise/lower, maximize/minimize, desktop and window switching and else) are handled by their configuration and not by [lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys). Therefore conflicts are possible, some of them will be notified at session startup. Avoiding identical shortcuts is recommended.
 
->[!NOTE]
->Assigning Super_L ("Windows" or "Meta" key) for opening the main menu in the panel or switching keyboard layout may conflict eventually with the use of this key as a modifier, disabling eventually some of the default keybindings in the window manager in use.
+> [!NOTE]
+> Assigning Super_L ("Windows" or "Meta" key) for opening the main menu in the panel or switching keyboard layout may conflict eventually with the use of this key as a modifier, disabling eventually some of the default keybindings in the window manager in use.
 
 #### Compositor
 
@@ -31,9 +31,6 @@ A configuration tool for picom is: [picom.conf](https://github.com/redtide/picom
 ### Openbox
 
 Configuration is handled by a configuration file [rc.xml](http://openbox.org/wiki/Help:Configuration), the user specific copy of which is normally found in `~/.config/openbox/`.   
-
->[!NOTE] 
-> Prior to version 0.17 LXQt was using a specific copy of this file` ~/.config/openbox/lxqt-rc.xml` and the project is maintaining a GUI [ObConf-Qt](https://github.com/lxqt/obconf-qt) to edit this file. Users using openbox and upgrading to version 0.17 can copy the deprecated file to `~/.config/openbox/rc.xml` in order to preserve their customization. 
 
 #### Shortcuts
 
@@ -50,7 +47,7 @@ An essential custom menu entry for kwin can be installed from [here](https://git
 #### Shortcuts
 KDE stores keyboard shortcuts in the `~/.config/kglobalshortcutsrc` configuration file. The GUI can be installed separately, but requires the complete `plasma-desktop` package.
 
->[!NOTE]
+> [!NOTE]
 > Kwin version 6.*  does not start `kglobalacceld` automatically anymore, adding  `/usr/lib/kglobalacceld` in LXQt `Session Settings > Autostart` is needed.
 
 #### Issues
@@ -85,7 +82,7 @@ Three tools are provided to configure this window manager.
 * Window Manager Tweaks: Additional / advanced settings. Binary `xfwm4-tweaks-settings`, desktop entry file `xfce-wmtweaks-settings.desktop`.
 * Workspaces: Configures the virtual desktops. Binary `xfwm4-workspace-settings`, desktop entry file `xfce-workspaces-settings.desktop`.
 
->[!NOTE]
+> [!NOTE]
 > All desktop entry files mentioned above have by default key `OnlyShowIn=XFCE;` and will thus not be visible in LXQt sessions including the panel's main menu. In order to use these desktop entry files in LXQt sessions remove this line either in the system copy of the files, normally in `/usr/share/applications/`, or in a user specific copy which has to be placed in `~/.local/share/applications/` most of the time. The latter is the preferred solution as it won't be overwritten by updates:
  ```
  mkdir ~/.local/share/applications
