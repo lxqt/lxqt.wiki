@@ -4,28 +4,21 @@ For an overall Wayland support, LXQt 2.1.0 or later is required, while most comp
 
 ## Compositors
 
-The compositor can be chosen in "Session Settings" under "Wayland Settings". The supported stacking compositors are labwc, Wayfire and kwin_wayland, while the tiling ones are Hyprland, Niri, River and Sway. For a working taskbar the compositor should support `wlr-foreign-toplevel-management-unstable-v1` protocol. For starting an LXQt session under other compositors, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor.
+The compositor can be chosen in "Session Settings" under "Wayland Settings". The supported stacking compositors are labwc, Wayfire and kwin_wayland, while the tiling ones are Hyprland, Niri, River and Sway. For a working taskbar the compositor should support `wlr-foreign-toplevel-management-unstable-v1` protocol. For starting an LXQt session under other compositors, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor. Forks of the aforementioned compositors should work fine all.
 
-For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and labwc, where the default configurations are used. GUI configuration tools are available for labwc (labwc-tweaks), Wayfire (wcm) and kwin (Plasma's `systemsettings`, menu entries customized for LXQt can be installed from [here](https://github.com/lxqt/lxqt-WM-integration-files#kwin_wayland).
+For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and labwc, where the default configurations are used. 
 
+> [!NOTE]
+> Some distributions, notably OpenSuse, may use also different location for labwc config.
 
+GUI configuration tools are available for labwc (labwc-tweaks), Wayfire (wcm) and kwin (Plasma's `systemsettings`, menu entries customized for LXQt can be installed from [here](https://github.com/lxqt/lxqt-WM-integration-files#kwin_wayland).
 
-| |  Type | Gui config | Animations/Effects | Titlebar Menu | Config File|  Magnifier | Notes/Issues |
-|---|---|----|---|---|---|---|---|
-| Hyprland  | Tile   | - | yes            | -          | custom       | yes      | ---   |
-| labwc     | Stack | partial | Shadows only| Custom  | xml          | yes      |       |
-| Kwin      | Stack | yes  | yes  | Default       | ini          | yes      | Kwin has its own lock settings, consider disabling it.|
-| Niri       | Tile    | -  | yes         | -          | kdl          | -        |---  |
-| River      | Tile  | -    | -           | -          | script       | -        | Taskbar cannot activate windows on other tags|
-| Sway       | Tile   | -                | -  | -     | custom/sh    | -        |[runner broken](https://github.com/swaywm/sway/issues/8100) |
-| Wayfire    | Stack  | yes | yes        | -          |  ini         | yes      |       |                                                     
-
-
-Consider disabling the shortcut for exiting the compositor to avoid accidental killing of the session.
+> [!NOTE] 
+> Consider disabling the shortcut for exiting directly the compositor to avoid accidental killing of the session.
 
 ## Disabled Components
 
-Some components cannot be used under Wayland, and an information dialog will be shown if they are launched there. This includes "Shortcut Keys", power key settings in "Power Management", and "Monitor Settings" which works only under kwin_wayland. Instead in "Keyboard and Mouse" some settings are not present -all those settings are handled directly by the compositor now and can be configured in its settings. Some panel widgets are not supported at all (Keyboard State) or not on every compositor (Desktop Switcher, Show Desktop), depending on whether there is a dedicated backend available or not. Some right click menu-items of task-bar buttons are grayed out if unavailable.
+Some components cannot be used under Wayland, and an information dialog will be shown if they are launched there. This includes "Shortcut Keys", power key settings in "Power Management", and "Monitor Settings" which works only under kwin_wayland. Instead in "Keyboard and Mouse" some settings are not present - all those settings are handled directly by the compositor now and can be configured in its settings. Some panel widgets are not supported at all (Keyboard State) or not on every compositor (Desktop Switcher, Show Desktop), depending on whether there is a dedicated backend available or not. Some right click menu-items of task-bar buttons are grayed out if unavailable.
 
 **ScreenGrab 3.0** has support for Wayland.
 
@@ -34,13 +27,12 @@ Some components cannot be used under Wayland, and an information dialog will be 
 As of May 2025, two Wayland backends are available: kwin_wayland and one for wlroots-compatible compositors, which will be automatically detected for all seven supported compositors.
 
 For special cases the backend to load can be forced manually for any desktop specified in `XDG_CURRENT_DESKTOP` by a comma-separated list in `~/.config/lxqt/panel.conf`:
-```
+```ini
 [General]
 …
 preferred_backend=labwc:wlroots, niri:wlroots, xyz:my_own_backend
 …
 ```
-
 
 ## Screen Lockers
 
@@ -57,18 +49,16 @@ Instead of
 ```xml
 <action name="Execute" command="featherpad"/>
 ```
-
 Use
 
 ```xml
 <action name="Execute" command="qdbus6 org.lxqt.session /LXQtSession execDesktopFile featherpad.desktop"/>
 ```
-
 It is longer but safer.
 
 The names of desktop files can be found in `/usr/share/applications/`. The general command is
 
-```
+```bash
 qdbus6 org.lxqt.session /LXQtSession execDesktopFile DESKTOP_FILE_NAME_OR_PATH
 ```
 
@@ -138,21 +128,20 @@ LXQt's power manager settings for turning off the monitor will work fine if you 
 * kwin
 
 Make sure you have `kscreen-doctor`. It is provided by `libkscreen` in Arch.
-```
+```bash
 monitorOffCommand_wayland=kscreen-doctor --dpms off
 ```
 * Niri
-```
+```bash
 monitorOffCommand_wayland=niri msg action power-off-monitors
 ```
 * Hyprland 
 
-
-```
+```bash
 monitorOffCommand_wayland=hyprctl dispatch dpms off
 ```
 To wake up all monitors it needs in `lxqt-hyprland.conf` under "misc":
-```
+```css
 misc {
     ...
     mouse_move_enables_dpms=true
@@ -162,14 +151,13 @@ misc {
 * Labwc, others
 
 Make sure `wlopm` is installed; works only for an external monitor. Use `wlopm` to get the monitor name. Examples:
-```
+```bash
 monitorOffCommand_wayland=wlopm --off HDMI-A-1
 monitorOffCommand_wayland=wlopm --off "*"
 ```
 A tool which apparently works with all screens is https://github.com/lilydjwg/dpms-off, but it needs more tests by more users.
 
 The other actions of the LXQt idleness watcher work in all supported compositors, but this action only works with the above commands for now, and you can control it in the right-click menu of the battery tray icon, as in X11. Use `swayidle` or  `hypridle ` with other compositors.
-
 
 
 #### 3-finger-swipe to switch workspace also in other compositors as kwin and Hyprland.
@@ -193,12 +181,12 @@ gesture: swipe right 3 wtype  -M ctrl -M alt -P left
 ##### Screenshot shortcuts examples with grim/slurp
 
 Save to executable files `screenshot_full` and `screenshot_area` and set shortcuts like Alt+Print/Ctrl+Print.
-```
+```bash
 grim /tmp/screen_full_$(date +'%a_%T_.png') &&
  notify-send -a grim -i screengrab -t 2000 "Full screenshot saved"
 lximage-qt /tmp/screen_full_$(date +'%a_%T_.png')
 ```
-```
+```bash
 grim -g "$(slurp -d)" - | wl-copy -t image/png && notify-send -a grim -i screengrab -t 2000 "Screenshot saved to clipboard"
 ```
 
@@ -211,12 +199,18 @@ Custom command plugin can trigger actions for which shortcuts are configured, us
 Add to XKB_DEFAULT_OPTIONS: `grp_led:scroll`, example labwc:
 `XKB_DEFAULT_OPTIONS=grp:caps_toggle,grp_led:scroll`
 
-Add `if [ "$(cat /sys/class/leds/input3\:\:scrolllock/brightness)" == "1" ]; then echo "US";else echo "DE"; fi` as command. Repeat every second. `/sys/class/leds/input3` can be different on different OS.
+Add 
+```bash
+if [ "$(cat /sys/class/leds/input3\:\:scrolllock/brightness)" == "1" ]; then echo "US";else echo "DE"; fi
+``` 
+
+as command. Repeat every second. `/sys/class/leds/input3` can be different on different OS.
 
 ## Running SDDM under Wayland
 
-`/etc/sddm.conf`
-```
+`/etc/sddm.conf`:
+
+```ini
 [General]
 ...
 DisplayServer=wayland
@@ -226,12 +220,12 @@ DisplayServer=wayland
 ...
 SessionLogFile=/tmp/wayland-session.log
 CompositorCommand=labwc
-```
 
+```
 SDDM uses `/var/lib/sddm/` as home directory where the compositor should be configured, otherwise default settings will be applied:
 
-`/var/lib/sddm/.config/labwc/rc.xml`
-```
+`/var/lib/sddm/.config/labwc/rc.xml`:
+```xml
 <?xml version="1.0"?>
 <labwc_config>
 
@@ -259,6 +253,7 @@ SDDM uses `/var/lib/sddm/` as home directory where the compositor should be conf
     </device>
   </libinput>
 </labwc_config>
+```
 
 
 
