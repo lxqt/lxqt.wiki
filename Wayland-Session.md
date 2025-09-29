@@ -124,17 +124,18 @@ Read https://github.com/lxqt/pcmanfm-qt/wiki#using-desktop-under-wayland
 
 ### Turn off monitor when idle
 
-LXQt's power manager settings for turning off the monitor will work fine if you use the config dialog of its latest version or manually add a line to `~/.config/lxqt/power.conf`:
-* kwin_wayland: Make sure you have `kscreen-doctor`. It is provided by `libkscreen` in Arch.
+LXQt's power manager settings for turning off the monitor will work fine if you use the configuration dialog of version 2.2.2 or later or manually add a line to `~/.config/lxqt/power.conf` for previous versions:
+
+#### kwin_wayland: Make sure you have `kscreen-doctor`. It is provided by `libkscreen` in Arch.
 
 ```bash
 monitorOffCommand_wayland=kscreen-doctor --dpms off
 ```
-* Niri
+#### Niri
 ```bash
 monitorOffCommand_wayland=niri msg action power-off-monitors
 ```
-* Hyprland 
+#### Hyprland 
 ```bash
 monitorOffCommand_wayland=hyprctl dispatch dpms off
 ```
@@ -146,7 +147,7 @@ misc {
     key_press_enables_dpms=true
 }
 ```
-* Labwc, others
+#### Labwc, others
 
 Make sure `wlopm` is installed; works only for an external monitor. Use `wlopm` to get the monitor name. Examples:
 ```bash
