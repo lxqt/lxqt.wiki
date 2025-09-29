@@ -44,7 +44,7 @@ Plugins can be configured either by right click or by Panel Settings → Plugin 
 
 It is possible to show country flags instead of the  ISO code  for the keyboard layout installing `iso-flags-svg` or `iso-flags-png` if provided by the distribution in use. An independent set can be found [here](https://github.com/hampusborgos/country-flags). The path to the folder containing the flags has to be configured manually, example `/usr/share/iso-flags-svg/country-4x3/%1.svg`. 
 
-### Add, modify or hide Main Menu Entries
+### Add, modify or hide Menu Entries
 
 * To add a new menu entry the directory `~/.local/share/applications/` can be opened in PcManFM-qt and by Tools → Create Launcher a new entry can be created.
 * To  modify an existing menu entry the application's `.desktop` file can be copied from `/usr/share/applications/` to `~/.local/share/applications/` and then edited. Changes will not be lost on updates.
