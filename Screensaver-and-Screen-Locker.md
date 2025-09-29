@@ -1,3 +1,5 @@
+## General
+
 LXQt does not provide its own screensaver or screen locker but any arbitrary screensaver/locker can be used.
 
 In LXQt in order to use the checkbox in [LXQt Session Settings](https://github.com/lxqt/lxqt-session#lxqt-session-settings), lock actions from the leave-menu, panel's application menus or lxqt-runner and also lock actions configured in [lxqt-config-powermanagement](https://github.com/lxqt/lxqt-powermanagement#translations) a screensaver/locker has to be installed.
