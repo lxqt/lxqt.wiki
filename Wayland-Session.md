@@ -126,7 +126,7 @@ Read https://github.com/lxqt/pcmanfm-qt/wiki#using-desktop-under-wayland
 
 LXQt's power manager settings for turning off the monitor will work fine if you use the configuration dialog of version 2.2.2 or later or manually add a line to `~/.config/lxqt/power.conf` for previous versions:
 
-#### kwin_wayland: 
+#### kwin_wayland
 
 Make sure you have `kscreen-doctor`. It is provided by `libkscreen` in Arch.
 
@@ -134,6 +134,7 @@ Make sure you have `kscreen-doctor`. It is provided by `libkscreen` in Arch.
 monitorOffCommand_wayland=kscreen-doctor --dpms off
 ```
 #### Niri
+
 ```bash
 monitorOffCommand_wayland=niri msg action power-off-monitors
 ```
@@ -161,7 +162,9 @@ A tool which apparently works with all screens is https://github.com/lilydjwg/dp
 The other actions of the LXQt idleness watcher work in all supported compositors, but this action only works with the above commands for now, and you can control it in the right-click menu of the battery tray icon, as in X11. Use `swayidle` or  `hypridle ` with other compositors.
 
 
-### 3-finger-swipe to switch workspace also in other compositors as kwin and Hyprland.
+### 3-finger-swipe to switch workspace
+
+Default in niri, can be enabled in Hyprland and Wayfire. For other compositors as kwin and Hyprland a workaround can be used.
 
 `~/.config/libinput-gestures.conf` :
 
