@@ -25,22 +25,13 @@ The main configuration files are
 
 PCManFM-Qt is documented in detail at the [PCManFM-Qt Wiki](https://github.com/lxqt/pcmanfm-qt/wiki). 
 
-## Pavucontrol-Qt
+## Other Applications
 
-User settings are stored in `~/.config/pavucontrol-qt/`
-
-## LXImage-Qt
-
-User settings are stored in `~/.config/lximage-qt/`
-
-## QTerminal 
-
-User settings are stored in `~/.config/qterminal.org/`
-
-## LXQt-Archiver
-
-User settings are stored in `~/.config/lxqt/archiver.conf 
-`
-## ScreenGrab
-
-User settings are stored in `~/.config/screengrab/`
+| LXQt Component | Configuration File |
+|----------------|--------------------|
+| Pavucontrol-Qt  |`~/.config/pavucontrol-qt/`|
+| LXImage-Qt      |`~/.config/lximage-qt/`    |
+| QTerminal      | `~/.config/qterminal.org/`|
+| LXQt-Archiver  | `~/.config/lxqt/archiver.conf`|
+| ScreenGrab     | `~/.config/screengrab/` |
+| Qps            |`~/.config/qps/` |
