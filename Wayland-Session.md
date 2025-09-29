@@ -126,7 +126,9 @@ Read https://github.com/lxqt/pcmanfm-qt/wiki#using-desktop-under-wayland
 
 LXQt's power manager settings for turning off the monitor will work fine if you use the configuration dialog of version 2.2.2 or later or manually add a line to `~/.config/lxqt/power.conf` for previous versions:
 
-#### kwin_wayland: Make sure you have `kscreen-doctor`. It is provided by `libkscreen` in Arch.
+#### kwin_wayland: 
+
+Make sure you have `kscreen-doctor`. It is provided by `libkscreen` in Arch.
 
 ```bash
 monitorOffCommand_wayland=kscreen-doctor --dpms off
