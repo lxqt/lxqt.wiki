@@ -1,4 +1,4 @@
-Global configuration files are `/etc/xdg/lxqt-qtxdg.conf/` and files in `/usr/share/lxqt/` whereas user-specific configuration files are stored in `~/.config/lxqt/`, the [INI](https://en.wikipedia.org/wiki/INI_file) format is used.   
+Global configuration files are `/etc/xdg/lxqt-qtxdg.conf/`, `/etc/xdg/lxqt/panel.conf` and files in `/usr/share/lxqt/` whereas user-specific configuration files are stored in `~/.config/lxqt/`, the [INI](https://en.wikipedia.org/wiki/INI_file) format is used. Direct editing should be avoided while running a LXQt session.
 
 The main configuration files are
 
