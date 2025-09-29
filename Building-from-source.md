@@ -195,7 +195,7 @@ This information applies to compiling the archive files of regular releases as w
 The names of all components in the synopsis [above](#compiling) are links to those repositories you may just follow.   
 
 The general approach is something like
-```
+```bash
 mkdir build
 cd build
 cmake <path to sources> -DCMAKE_INSTALL_PREFIX=/usr
@@ -216,11 +216,11 @@ To install the software after building the scripts will acquire root permissions
     
 First we have to prepare a local checkout of repository and source code by running `git` on the command line.   
 We'll start by cloning
-```
+```bash
 git clone https://github.com/lxqt/lxqt.git
 ```
 The repository is using Git submodules to include the actual source code. So next we acquire the sources by running   
-```
+```bash
 cd lxqt
 git submodule init
 git submodule update --remote --rebase
@@ -233,7 +233,7 @@ The scripts support several environment variables, see explanation in the script
 Should only be set when the auto-detected default doesn't work as expected.
 
 So finally we can launch by running
-```
+```bash
 LXQT_PREFIX=/usr ./build_all_cmake_projects.sh
 ```
 
