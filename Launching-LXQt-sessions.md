@@ -34,6 +34,8 @@ LXQt is providing the files `lxqt.desktop` and `lxqt-wayland.desktop` (if `lxqt-
 
 Note if LXQt was installed in `/usr/local` file `lxqt.desktop` is stored in `/usr/local/share/xsessions` which is *not* considered by most display managers. So you'll either have to copy the file to `/usr/share/xsessions/` or create a symbolic link.   
 
+## Known Issues
+
 ### Fixing crashes for apps using dbus-daemon (common when using lxqt-config-monitor)
 
 Important: This applies only to systems running systemd which have this problem.
