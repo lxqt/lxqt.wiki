@@ -1,3 +1,5 @@
+## LXQt Files
+
 Global configuration files are `/etc/xdg/lxqt-qtxdg.conf/`, `/etc/xdg/lxqt/panel.conf` and files in `/usr/share/lxqt/` whereas user-specific configuration files are stored in `~/.config/lxqt/`, the [INI](https://en.wikipedia.org/wiki/INI_file) format is used. Direct editing should be avoided while running a LXQt session.
 
 The main configuration files are
@@ -26,7 +28,7 @@ The main configuration files are
 
 PCManFM-Qt is documented in detail at the [PCManFM-Qt Wiki](https://github.com/lxqt/pcmanfm-qt/wiki). 
 
-## Other Applications
+## Other LXQt Applications
 
 | LXQt Component | Configuration File |
 |----------------|--------------------|
