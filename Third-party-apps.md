@@ -52,7 +52,6 @@ including a tray icon.
 * [Trojita]    - IMAP e-mail client
 * [vokoscreen] - Screencast creator
 * [Wallutils]  - Wallpaper daemon
-* [Zathura]    - Minimalistic document viewer
 
 
 [Arch Linux]: https://wiki.archlinux.org/index.php/List_of_applications
@@ -91,5 +90,4 @@ including a tray icon.
 [Trojita]:          http://trojita.flaska.net/
 [vokoscreen]:       https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html
 [wallutils]:        https://github.com/xyproto/wallutils 
-[Zathura]:          https://pwmt.org/projects/zathura/
 
