@@ -45,13 +45,17 @@ unlike its preexisting counterparts written in Qt.
 * [audacious]  - Advanced audio player
 * [copyQ]      - Advanced clipboard manager
 * [FeatherPad] - Text editor with many features
+* [fooyin]     - A customisable music player
 * [gvfs]       - Trash support, mounting with udisks and remote filesystems for PCManFm-Qt
 * [meteo-qt]   - Weather status information
+* [mpc-qt]     - A clone of Media Player Classic reimplemented in Qt
 * [nomacs]     - Image viewer
+* [Qalculate]  - The ultimate desktop calculator
 * [Qarma]      - Qt utility for displaying dialog boxes from shell scripts or command line.
 * [Qbittorrent] - Torrent client
 * [QDirStat]   - Qt-based directory statistics. KDirStat without any KDE.
 * [Qtilities]  - Qt Utilities collection
+* [Qmmp]       - Qt based audio-player
 * [Qlipper]    - Clipboard management. 
 * [Qpdfview]     - Pfd and document viewer
 * [Quassel]    - Distributed IRC client
@@ -60,6 +64,7 @@ unlike its preexisting counterparts written in Qt.
 * [Trojita]    - IMAP e-mail client
 * [vokoscreen] - Screencast creator
 * [Wallutils]  - Wallpaper daemon
+* [Zathura]    - Minimalistic document viewer
 
 
 [Arch Linux]: https://wiki.archlinux.org/index.php/List_of_applications
@@ -70,6 +75,7 @@ unlike its preexisting counterparts written in Qt.
 [cmst]:             https://github.com/andrew-bibb/cmst
 [Crystal Dock]:     https://github.com/dangvd/crystal-dock
 [FeatherPad]:       https://github.com/tsujan/FeatherPad
+[fooyin]:           https://www.fooyin.org/
 [gvfs]:             https://wiki.gnome.org/Projects/gvfs
 [greetd]:           https://git.sr.ht/~kennylevinsen/greetd
 [lxqt-appswitcher]: https://github.com/zjes/lxqt-appswitcher
@@ -79,10 +85,13 @@ unlike its preexisting counterparts written in Qt.
 [NetworkManager]:   https://wiki.gnome.org/Projects/NetworkManager
 [nm-tray]:          https://github.com/palinek/nm-tray
 [nomacs]:           https://nomacs.org/
+[mpc-qt]:           https://github.com/mpc-qt/mpc-qt
+[Qalculate]:        https://qalculate.github.io/
 [Qarma]:            https://github.com/luebking/qarma
 [Qbittorrent]:      https://www.qbittorrent.org/
 [QDirStat]:         https://github.com/shundhammer/qdirstat
 [Qlipper]:          https://github.com/pvanek/qlipper
+[Qmmp]:             https://qmmp.ylsoftware.com/
 [Qpdfview]:         https://launchpad.net/qpdfview?via=example
 [Qtilities]:        https://github.com/qtilities/
 [Quassel]:          https://github.com/quassel/quassel
@@ -93,4 +102,5 @@ unlike its preexisting counterparts written in Qt.
 [Trojita]:          http://trojita.flaska.net/
 [vokoscreen]:       https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html
 [wallutils]:        https://github.com/xyproto/wallutils 
+[Zathura]:          https://pwmt.org/projects/zathura/
 
