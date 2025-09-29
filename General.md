@@ -26,7 +26,7 @@ The main configuration files are
 * User settings are stored in `~/.config/pcmanfm-qt/lxqt/`
 * Custom actions can be created in `~/.local/share/file-manager/actions/`
 
-PCManFM-Qt is documented in detail at the [PCManFM-Qt Wiki](https://github.com/lxqt/pcmanfm-qt/wiki). 
+PCManFM-Qt is documented in detail at the [PCManFM-Qt Wiki](https://github.com/lxqt/pcmanfm-qt/wiki) and mirrored to [lxqt-project.org/wiki/Pcmanfm-qt](https://lxqt-project.org/wiki/Pcmanfm-qt). 
 
 ## Other LXQt Applications
 
