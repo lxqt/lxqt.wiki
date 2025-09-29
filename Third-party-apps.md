@@ -17,28 +17,16 @@ in the desktop environment itself (yet).
 
 ### UI
 
-#### [Crystal Dock]
-A dock for Wayland and X11, completely integrated with LXQt.
- 
-#### [lxqt-panel-profiles]
-
-Backup and restore different panel configurations.
-
-#### [sddm-conf]
-
-GUI for editing SDDM configuration.
+* [Crystal Dock]         - A dock for Wayland and X11, completely integrated with LXQt.
+* [lxqt-panel-profiles]  - Backup and restore different panel configurations.
+* [sddm-conf]            - GUI for editing SDDM configuration.
+* [picom-conf]           - GUI configuration tool for Picom X composite manager
 
 ### Networking
 
-#### [cmst] - QT GUI for Connman
-
-Cmst provides a graphical user interface to control the connman daemon,
+* [cmst] - QT GUI for Connman, Cmst provides a graphical user interface to control the connman daemon,
 including a tray icon.
-
-#### [nm-tray]
-
-Panel plugin (widget) to control [NetworkManager],
-unlike its preexisting counterparts written in Qt.
+* [nm-tray] - Panel plugin (widget) to control [NetworkManager], unlike its preexisting counterparts written in Qt.
 
 ### Applications
 
@@ -59,7 +47,7 @@ unlike its preexisting counterparts written in Qt.
 * [Qlipper]    - Clipboard management. 
 * [Qpdfview]     - Pfd and document viewer
 * [Quassel]    - Distributed IRC client
-* [QVKbd]      - virtual keyboard written in Qt.
+* [QVKbd]      - virtual keyboard written in Qt
 * [Strawberry] - Music Player
 * [Trojita]    - IMAP e-mail client
 * [vokoscreen] - Screencast creator
@@ -96,6 +84,7 @@ unlike its preexisting counterparts written in Qt.
 [Qtilities]:        https://github.com/qtilities/
 [Quassel]:          https://github.com/quassel/quassel
 [QVKbd]:            https://github.com/KivApple/qvkbd
+[picom-conf]:       https://github.com/qtilities/picom-conf
 [SDDM]:             https://github.com/sddm/sddm
 [sddm-conf]:        https://github.com/qtilities/sddm-conf
 [strawberry]:       https://www.strawberrymusicplayer.org/
