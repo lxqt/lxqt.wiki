@@ -98,21 +98,21 @@ Please check your compositor configuration if some of them aren't working. Sway,
 
 ## Issues, Tips and Tricks
 
-#### Tooltips and popups (Qt bugs)
+### Tooltips and popups (Qt bugs)
 
 * On bottom and right panels some tooltips and some popups align to screen border.
 
 See https://github.com/lxqt/lxqt-panel/issues/2092 for status.
 
-#### Generic Icons in Taskbar
+### Generic Icons in Taskbar
 
 Check "Use icons by window class" in taskbar settings.
 
-#### Desktop icons under the panel
+### Desktop icons under the panel
 
 Read https://github.com/lxqt/pcmanfm-qt/wiki#using-desktop-under-wayland
 
-#### Forcing use of Wayland
+### Forcing use of Wayland
 * Element (electron):
 `.config/electron-flags.conf`:
 ```
@@ -122,12 +122,11 @@ Read https://github.com/lxqt/pcmanfm-qt/wiki#using-desktop-under-wayland
 * Darktable:`GDK_BACKEND=wayland darktable` (can be added in the `.desktop` file)
 
 
-#### Turning off monitor when idle with KWin, Niri and others
+### Turn off monitor when idle
 
 LXQt's power manager settings for turning off the monitor will work fine if you use the config dialog of its latest version or manually add a line to `~/.config/lxqt/power.conf`:
-* kwin
+* kwin_wayland: Make sure you have `kscreen-doctor`. It is provided by `libkscreen` in Arch.
 
-Make sure you have `kscreen-doctor`. It is provided by `libkscreen` in Arch.
 ```bash
 monitorOffCommand_wayland=kscreen-doctor --dpms off
 ```
@@ -136,7 +135,6 @@ monitorOffCommand_wayland=kscreen-doctor --dpms off
 monitorOffCommand_wayland=niri msg action power-off-monitors
 ```
 * Hyprland 
-
 ```bash
 monitorOffCommand_wayland=hyprctl dispatch dpms off
 ```
@@ -160,7 +158,7 @@ A tool which apparently works with all screens is https://github.com/lilydjwg/dp
 The other actions of the LXQt idleness watcher work in all supported compositors, but this action only works with the above commands for now, and you can control it in the right-click menu of the battery tray icon, as in X11. Use `swayidle` or  `hypridle ` with other compositors.
 
 
-#### 3-finger-swipe to switch workspace also in other compositors as kwin and Hyprland.
+### 3-finger-swipe to switch workspace also in other compositors as kwin and Hyprland.
 
 `~/.config/libinput-gestures.conf` :
 
@@ -178,7 +176,9 @@ gesture: swipe right 3 wtype  -M ctrl -M alt -P left
 
 ```
 
-##### Screenshot shortcuts examples with grim/slurp
+### Screenshots with grim/slurp
+
+Although `ScreenGrab` is working (check out its command line options!) you may find useful using them.
 
 Save to executable files `screenshot_full` and `screenshot_area` and set shortcuts like Alt+Print/Ctrl+Print.
 ```bash
@@ -190,11 +190,11 @@ lximage-qt /tmp/screen_full_$(date +'%a_%T_.png')
 grim -g "$(slurp -d)" - | wl-copy -t image/png && notify-send -a grim -i screengrab -t 2000 "Screenshot saved to clipboard"
 ```
 
-#### Action icons in the panel
+### Action icons in the panel
 
 Custom command plugin can trigger actions for which shortcuts are configured, using `wtype`. Example: Go to workspace right|left.
 
-##### Display keyboard layout in panel (2 layouts only)
+### Display keyboard layout in panel (2 layouts only)
 
 Add to XKB_DEFAULT_OPTIONS: `grp_led:scroll`, example labwc:
 `XKB_DEFAULT_OPTIONS=grp:caps_toggle,grp_led:scroll`
