@@ -19,6 +19,9 @@ The main configuration files are
 | notifications | `notifications.conf` |
 | archiver | `archiver.conf` |
 | Wayland Compositors | `/wayland/lxqt-*`|
+| Custom Palette |`~/.local/share/lxqt/palettes`|
+| Custom Theme |`~/.local/share/lxqt/themes`|
+| Custom Translations |`~/.local/share/lxqt/translations`|
 
  
 ## PCManFM-Qt 
