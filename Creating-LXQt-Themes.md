@@ -164,7 +164,7 @@ Clicking this closes the LXQt runner. Theme with `qproperty-icon: url(path/to/im
 `#QMenu`
  This is the logout/shutdown menu displayed when the user clicks the #actionButton widget.
  
-## The LXQt Notification Daemon (`$PATH/lxqt-notificationd`)
+## The LXQt Notification Daemon
 Listens for standard FreeDesktop.org notification events and displays transient popups when these occur.
 
 ### List of widgets themeable in `lxqt-notificationd.qss`
