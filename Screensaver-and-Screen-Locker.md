@@ -47,7 +47,7 @@ lock_command=xsecurelock
 ```
 ## Wayland
 
-Available screenlockers are swaylock, hyprlock and waylock, not all compositors support all of them.
+Working screenlockers are `swaylock`, `hyprlock` and `waylock`, not all compositors support all of them.
 
 > [!NOTE]
 > Under kwin_wayland `loginctl lock-session` has to be used in "Session Settings" to trigger its built-in screensaver. Disabling the screensaver in KDE's `systemsettings` is recommended as both settings will trigger it.
