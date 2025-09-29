@@ -4,24 +4,25 @@ The main configuration files are
 
 | LXQt Component | Configuration File |
 |----------------|--------------------|
-| lxqt | lxqt.conf |
-| panel | panel.conf|
-| session | session.conf|
-| runner | lxqt-runner.conf |
-| globalkeys | globalkeyshortcuts.conf |
-| powermanagement | lxqt-powermanagement.conf |
-| appearance | lxqt-config-appearance.conf |
-| monitor | lxqt-config-monitor.conf |
-| locale | lxqt-config-locale.conf |
-| filedialog | filedialog.conf |
-| notifications | notifications.conf |
-| archiver | archiver.conf |
+| lxqt | `lxqt.conf`|
+| panel | `panel.conf`|
+| session | `session.conf`|
+| runner | `lxqt-runner.conf` |
+| globalkeys | `globalkeyshortcuts.conf` |
+| powermanagement | `lxqt-powermanagement.conf` |
+| appearance | `lxqt-config-appearance.conf` |
+| monitor | `lxqt-config-monitor.conf` |
+| locale | `lxqt-config-locale.conf`|
+| filedialog | `filedialog.conf` |
+| notifications | `notifications.conf` |
+| archiver | `archiver.conf` |
+| Wayland Compositors | `/wayland/lxqt-*`|
 
  
 ## PCManFM-Qt 
 
-* User settings are stored in ` ~/.config/pcmanfm-qt/lxqt/`
-* Custom actions can be created in` ~/.local/share/file-manager/actions/`
+* User settings are stored in `~/.config/pcmanfm-qt/lxqt/`
+* Custom actions can be created in `~/.local/share/file-manager/actions/`
 
 PCManFM-Qt is documented in detail at the [PCManFM-Qt Wiki](https://github.com/lxqt/pcmanfm-qt/wiki). 
 
