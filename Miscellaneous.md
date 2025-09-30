@@ -48,14 +48,14 @@ It is possible to show country flags instead of the  ISO code  for the keyboard 
 
 ### Menu Files
 
-Right click on the panel  "Mainmenu" or "Fancymenu" → Configure → Menu File"  those files belong to LXQt:
-* `lxqt-applications-fm.menu`: Used by PCManFM-Qt in `menu://Applications`.
-* `lxqt-config.menu` : used by "Configuration Center".
+Right click the panel's "Main Menu" or "Fancy Menu" widget and choose Configure → Menu File. The following files belong to LXQt:
+* `lxqt-applications-fm.menu`: Used by PCManFM-Qt in `menu://Applications`; not quite relevant to lxqt-panel.
+* `lxqt-config.menu`: used by "Configuration Center"; not relevant to lxqt-panel.
 * `lxqt-applications.menu`: The default menu.
 * `lxqt-applications-compact.menu` Can be used in both Mainmenu and Fancymenu, in Mainmenu it will generate a two-level layout.
 
 > [!Note]
-> `lxqt-applications-compact.menu` will not display an eventual "Wine" category because `~/.config/menus/applications-merged` doesn't match "compact". Renaming it to "compact-merged" will fix that.
+> `lxqt-applications-compact.menu` does not display a probable "Wine" category because `~/.config/menus/applications-merged` does not match "compact". Renaming it to "compact-merged" will fix that.
 
 LXQt 2.3 and later:
 * `lxqt-panel-applications.menu` Default menu for Fancymenu.
@@ -64,9 +64,9 @@ LXQt 2.3 and later:
 
 ### Add, modify or hide Menu Entries
 
-* To add a new menu entry the directory `~/.local/share/applications/` can be opened in PcManFM-qt and by Tools → Create Launcher a new entry can be created.
-* To  modify an existing menu entry the application's `.desktop` file can be copied from `/usr/share/applications/` to `~/.local/share/applications/` and then edited. Changes will not be lost on updates.
-* To  hide an existing menu entry the application's `.desktop` file can be copied from `/usr/share/applications/` to `~/.local/share/applications/` and then edited adding a line `NoDisplay=true`. Changes will not be lost on updates.
+* For adding a new menu entry, the directory `~/.local/share/applications/` can be opened in PCManFM-Qt and a new desktop entry can be created in it by using Tools → Create Launcher.
+* For modifying an existing menu entry, the application's `.desktop` file can be copied from `/usr/share/applications/` to `~/.local/share/applications/` and then edited. Changes will not be lost with updates.
+* For hiding an existing menu entry, the application's `.desktop` file can be copied from `/usr/share/applications/` to `~/.local/share/applications/` and then edited by adding the line `NoDisplay=true`. Changes will not be lost with updates.
 
 See also [lxqt-project.org/blog/2022/06/18/menu-editing-in-lxqt/](https://lxqt-project.org/blog/2022/06/18/menu-editing-in-lxqt/).
 
@@ -76,11 +76,9 @@ With LXQt ≥ 2.2, if `power-profiles-daemon` is installed, the available profil
 
 ## LibreOffice / OpenOffice vs. environment variable SAL_USE_VCLPLUGIN
 
-Both office suites do not use one of the well-known widget toolkits like GTK or Qt but stick with their custom "Visual Component*s* Library (VCL)". Integrating with the former is handled by components called `plugins`.   
+Neither of these office suites uses one of the well-known widget toolkits like GTK or Qt by default but sticks with its custom "Visual Components Library (VCL)". Integrating with the former is handled by components called plugins.   
 
-A choice among the available plugins is made by setting environment variable `SAL_USE_VCLPLUGIN` which is accepting values `gen` ("generic", hence no use of plugins / native VCL UI), `gtk3`, `gtk4`, `kf6` (KDE), `qt5` and `qt6`. 
-System defaults are set by files `/etc/profile.d/libreoffice-<flavour>.<shell>`. Alternatively in LXQt the variable can be set in the session configuration dialogue [LXQt Session Settings](https://github.com/lxqt/lxqt-session#lxqt-session-settings) under "Advanced".
-By default it is not set this way but if set it supersedes other means to tweak the variable.
+A choice among the available plugins is made by setting the environment variable `SAL_USE_VCLPLUGIN`, which accepts the values `gen` ("generic", hence no use of plugins / native VCL UI), `gtk3`, `gtk4`, `kf6` (KDE), `qt5` and `qt6`. System defaults are set by files `/etc/profile.d/libreoffice-<flavour>.<shell>`. Alternatively, in LXQt, the variable can be set in LXQt Session Settings under "Advanced". By default it is not set this way, but if set, it supersedes other means to tweak the variable.
 
 Note the support of the Qt ecosystem is rather poor. Unlike in GTK there's no interaction with the widget toolkit itself but with KDE libraries in an outdated version only. In particular it is currently not possible to use the generic Qt file chooser dialogues with LibreOffice or OpenOffice.   
-Also, enabling a certain plugin does not necessarily mean the corresponding backends are available which rather have to be installed independently.   
+Also, enabling a certain plugin does not guarantee that its corresponding backend will be activated, because that backend should first be installed independently.   
