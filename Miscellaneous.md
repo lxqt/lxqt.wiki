@@ -12,6 +12,8 @@ Note this distinction is currently suffering from a problem addressed in issue [
 
 Under "Session settings" it is possible to start/stop and enable/disable single modules. Any application which contains `X-LXQt-Module=true` in its `.desktop` file in `/usr/share/applications` or `~/.local/share/applications` will be handled as a module. This can be useful for applications like compositors (compton or picom) and similar.
 
+See also [lxqt-project.org/blog/2022/09/20/about-modules-in-lxqt/](https://lxqt-project.org/blog/2022/09/20/about-modules-in-lxqt/).
+
 ## Default Applications
 
 The default browser, email client and file manager can be set by using File Associations dialog (`lxqt-config-file-associations`) → Default Applications.
@@ -44,11 +46,29 @@ Plugins can be configured either by right click or by Panel Settings → Plugin 
 
 It is possible to show country flags instead of the  ISO code  for the keyboard layout installing `iso-flags-svg` or `iso-flags-png` if provided by the distribution in use. An independent set can be found [here](https://github.com/hampusborgos/country-flags). The path to the folder containing the flags has to be configured manually, example `/usr/share/iso-flags-svg/country-4x3/%1.svg`. 
 
+### Menu Files
+
+Right click on the panel  "Mainmenu" or "Fancymenu" → Configure → Menu File"  those files belong to LXQt:
+* `lxqt-applications-fm.menu`: Used by PCManFM-Qt in `menu://Applications`.
+* `lxqt-config.menu` : used by "Configuration Center".
+* `lxqt-applications.menu`: The default menu.
+* `lxqt-applications-compact.menu` Can be used in both Mainmenu and Fancymenu, in Mainmenu it will generate a two-level layout.
+
+> [!Note]
+> `lxqt-applications-compact.menu` will not display an eventual "Wine" category because `~/.config/menus/applications-merged` doesn't match "compact". Renaming it to "compact-merged" will fix that.
+
+LXQt 2.3 and later:
+* `lxqt-panel-applications.menu` Default menu for Fancymenu.
+
+
+
 ### Add, modify or hide Menu Entries
 
 * To add a new menu entry the directory `~/.local/share/applications/` can be opened in PcManFM-qt and by Tools → Create Launcher a new entry can be created.
 * To  modify an existing menu entry the application's `.desktop` file can be copied from `/usr/share/applications/` to `~/.local/share/applications/` and then edited. Changes will not be lost on updates.
 * To  hide an existing menu entry the application's `.desktop` file can be copied from `/usr/share/applications/` to `~/.local/share/applications/` and then edited adding a line `NoDisplay=true`. Changes will not be lost on updates.
+
+See also [lxqt-project.org/blog/2022/06/18/menu-editing-in-lxqt/](https://lxqt-project.org/blog/2022/06/18/menu-editing-in-lxqt/).
 
 ## Power Profiles
 
