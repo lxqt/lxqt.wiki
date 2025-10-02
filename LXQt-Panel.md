@@ -1,10 +1,10 @@
-## LXQt Panel
+# LXQt Panel
 
 Settings are accessible by right click on free space on the panel or its  plugins (except window buttons in task manager) and can be blocked completely checking the last item to prevent accidental changes or removals of plugins.
 
 Plugins can be configured either by right click or by Panel Settings → Plugin → icon "..."
 
-### Menu Files
+## Menu Files
 
 Right click the panel's "Main Menu" or "Fancy Menu" widget and choose Configure → Menu File. The following files belong to LXQt:
 * `lxqt-applications-fm.menu`: Used by PCManFM-Qt in `menu://Applications`; not quite relevant to lxqt-panel.
@@ -18,7 +18,7 @@ Right click the panel's "Main Menu" or "Fancy Menu" widget and choose Configure 
 LXQt 2.3 and later:
 * `lxqt-panel-applications.menu` Default menu for Fancymenu.
 
-### Add, modify or hide Menu Entries
+## Add, modify or hide Menu Entries
 
 * For adding a new menu entry, the directory `~/.local/share/applications/` can be opened in PCManFM-Qt and a new desktop entry can be created in it by using Tools → Create Launcher.
 * For modifying an existing menu entry, the application's `.desktop` file can be copied from `/usr/share/applications/` to `~/.local/share/applications/` and then edited. Changes will not be lost with updates.
@@ -26,11 +26,16 @@ LXQt 2.3 and later:
 
 See also [lxqt-project.org/blog/2022/06/18/menu-editing-in-lxqt/](https://lxqt-project.org/blog/2022/06/18/menu-editing-in-lxqt/).
 
-### Panel Profiles
+## Panel Profiles
 
 By installing [lxqt-panel-profiles](https://codeberg.org/MrReplikant/lxqt-panel-profiles/)  different panel configurations can be backuped and restored. 
 
 A collection of commands and scripts which can be used in the custom command widget of `lxqt-panel`.
+## Custom Command Widget
+
+A powerful and versatile plugin which can show outputs from commands as text or images and launch applications. 
+
+Some examples:
 
 ### Used partition space in /dev/sda1
 ```bash
@@ -38,19 +43,23 @@ df -h|grep sda1|awk {'print $5'}
 ```
 On left click: "filelight" or similar tools
 
-### Temperature
+### Temperature of devices
+<img width="136" height="44" alt="41 °C" src="https://github.com/user-attachments/assets/fd413e8f-4109-4281-86f5-99ea75839c77" />
+
 ```bash
 acpi -t |awk {'print $4'}|sed 's/.0$//' 
 ```
 ```bash
 cat /sys/class/thermal/thermal_zone0/temp |cut -c1,2
 ```
+Text: `%1°C`
+Icon: "temperature-normal"
 On left click: "Qps"
 
 ### Battery percentage:
 ![schermata-01-13-11-11](https://user-images.githubusercontent.com/10681413/149312160-f3b25901-ed42-4d79-8836-a021e6e48f78.png) 
 ```bash
-upower -i /org/freedesktop/UPower/devices/battery_BAT0|grep percent|awk {'print $2'}
+ upower -b |grep percentage|awk {'print $2'}
 ```
 ### Battery remaining time:
 ```bash
