@@ -57,17 +57,25 @@ Icon: "temperature-normal"
 On left click: "Qps"
 
 ### Battery percentage:
-![schermata-01-13-11-11](https://user-images.githubusercontent.com/10681413/149312160-f3b25901-ed42-4d79-8836-a021e6e48f78.png) 
+
 ```bash
  upower -b |grep percentage|awk {'print $2'}
 ```
 ### Battery remaining time:
+<img width="139" height="45" alt="battery: time left" src="https://github.com/user-attachments/assets/1f538120-1efd-4c93-b9e3-eec817dc3b7a" />
+
 ```bash
 upower -i /org/freedesktop/UPower/devices/battery_BAT0|grep time|awk {'print $4,$5'}
+
+Icon: "battery"
+<img width="94" height="45" alt="battery: percentage" src="https://github.com/user-attachments/assets/c6b76c62-7eea-4ac9-a1d4-ecc3e1811b17" />
+
 ```
 ### Free memory percentage:
+<img width="96" height="40" alt="memory-free" src="https://github.com/user-attachments/assets/3f957249-258f-4126-971c-e6dba4f72402" />
+
 ```bash
-free | grep Mem | awk '{print $7/$2 * 100.0}'|cut -d '.' -f 1
+ free -mh | grep Mem | awk '{print $4}'
 ```
 
 ### Network speed:
