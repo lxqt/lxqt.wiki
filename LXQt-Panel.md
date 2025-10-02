@@ -38,6 +38,8 @@ A powerful and versatile plugin which can show outputs from commands as text or 
 Some examples:
 
 ### Used partition space in /dev/sda1
+<img width="102" height="43" alt="harddisk: percentage-free" src="https://github.com/user-attachments/assets/65fbd94b-107f-43f7-bb80-90e26f62aea0" />
+
 ```bash
 df -h|grep sda1|awk {'print $5'}
 ```
@@ -57,6 +59,7 @@ Icon: "temperature-normal"
 On left click: "Qps"
 
 ### Battery percentage:
+<img width="94" height="45" alt="battery: percentage" src="https://github.com/user-attachments/assets/8002beab-eafd-49eb-83b1-937e2c4be131" />
 
 ```bash
  upower -b |grep percentage|awk {'print $2'}
