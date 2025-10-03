@@ -1,8 +1,8 @@
 # LXQt Panel
 
-Settings are accessible by right click on free space on the panel or its  plugins (except window buttons in task manager) and can be blocked completely checking the last item to prevent accidental changes or removals of plugins.
+Settings are accessible by right clicking on free space on the panel or its  plugins (except window buttons in task manager) and can be blocked completely checking the last item to prevent accidental changes or removals of plugins.
 
-Plugins can be configured either by right click or by Panel Settings → Plugin → icon "..."
+Plugins can be configured either by right clicking or by Panel Settings → Plugin → icon "..."
 
 ## Menu Files
 
