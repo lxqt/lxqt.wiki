@@ -87,7 +87,8 @@ Icon: "battery"
 ifstat | grep enp2s0f3u2u4 | awk '{print "⬇ "$2" KB/s ⬆ "$3" KB/s"}'
 ```
 (see https://github.com/lxqt/lxqt/discussions/2600)
-Bandwidth/month:
+
+### Bandwidth/month:
 
 ![immagine](https://github.com/user-attachments/assets/6f2302da-6a36-4258-85fa-8fede61096b0)
 ```bash
