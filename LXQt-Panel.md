@@ -30,10 +30,9 @@ See also [lxqt-project.org/blog/2022/06/18/menu-editing-in-lxqt/](https://lxqt-p
 
 By installing [lxqt-panel-profiles](https://codeberg.org/MrReplikant/lxqt-panel-profiles/)  different panel configurations can be backuped and restored. 
 
-A collection of commands and scripts which can be used in the custom command widget of `lxqt-panel`.
 ## Custom Command Widget
 
-A powerful and versatile plugin which can show outputs from commands as text or images and launch applications. 
+A powerful and versatile plugin which can show outputs from commands as text or image and launch applications.
 
 Some examples:
 
