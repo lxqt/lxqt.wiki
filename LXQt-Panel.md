@@ -95,6 +95,6 @@ ifstat | grep enp2s0f3u2u4 | awk '{print "⬇ "$2" KB/s ⬆ "$3" KB/s"}'
 vnstat -m|grep estim|awk '{print $8 $9}
 ```
 
-### Plugin Keyboard-Indicator
+## Plugin Keyboard-Indicator
 
 It is possible to show country flags instead of the  ISO code  for the keyboard layout installing `iso-flags-svg` or `iso-flags-png` if provided by the distribution in use. An independent set can be found [here](https://github.com/hampusborgos/country-flags). The path to the folder containing the flags has to be configured manually, example `/usr/share/iso-flags-svg/country-4x3/%1.svg`. 
