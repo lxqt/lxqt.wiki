@@ -58,13 +58,13 @@ Text: `%1°C`
 Icon: "temperature-normal"
 On left click: "Qps"
 
-### Battery percentage:
+### Battery percentage
 <img width="94" height="45" alt="battery: percentage" src="https://github.com/user-attachments/assets/8002beab-eafd-49eb-83b1-937e2c4be131" />
 
 ```bash
  upower -b |grep percentage|awk {'print $2'}
 ```
-### Battery remaining time:
+### Battery remaining time
 <img width="139" height="45" alt="battery: time left" src="https://github.com/user-attachments/assets/1f538120-1efd-4c93-b9e3-eec817dc3b7a" />
 
 ```bash
@@ -74,21 +74,21 @@ Icon: "battery"
 <img width="94" height="45" alt="battery: percentage" src="https://github.com/user-attachments/assets/c6b76c62-7eea-4ac9-a1d4-ecc3e1811b17" />
 
 ```
-### Free memory percentage:
+### Free memory percentage
 <img width="96" height="40" alt="memory-free" src="https://github.com/user-attachments/assets/3f957249-258f-4126-971c-e6dba4f72402" />
 
 ```bash
  free -mh | grep Mem | awk '{print $4}'
 ```
 
-### Network speed:
+### Network speed
 ![immagine](https://github.com/user-attachments/assets/0c97c1ca-734f-464e-ad37-dd78625dade3)
 ```bash
 ifstat | grep enp2s0f3u2u4 | awk '{print "⬇ "$2" KB/s ⬆ "$3" KB/s"}'
 ```
 (see https://github.com/lxqt/lxqt/discussions/2600)
 
-### Bandwidth/month:
+### Bandwidth/month
 
 ![immagine](https://github.com/user-attachments/assets/6f2302da-6a36-4258-85fa-8fede61096b0)
 ```bash
