@@ -64,7 +64,11 @@ qdbus6 org.lxqt.session /LXQtSession execDesktopFile DESKTOP_FILE_NAME_OR_PATH
 
 Also, a desktop file can be made for any executable file, and its full path can be used in a command like above. But, for a desktop file inside `$XDG_DATA_DIRS/applications/`, the file name is enough.
 
-### Global Scaling
+###  Brightness, Volume, Multimedia Keys (XF86-*)
+
+Please check your compositor configuration if some of them aren't working. Sway, for example, uses `pactl` (part of libpulse) for volume, while labwc and Wayfire use `pamixer` by default, which may not be present in your installation.
+
+## Global Scaling
 
 *The global screen scaling of "LXQt Session Settings" is only for X11 and should not be used on Wayland.* Wayland supports per-monitor scaling, and best results can be achieved in the settings of the compositor, if existing. 
 Examples:
@@ -74,10 +78,6 @@ Hyprland: `monitor=,preferred,auto,1.2`
 Sway: `Output eDP-1 scale 1.2`
 
 With all compositors that support `wlr-output-management protocol`, [kanshi](https://sr.ht/~emersion/kanshi/) or [shikane](https://github.com/hw0lff/shikane) can be configured. With kwin_wayland, KDE's `systemsettings` is the best tool.
-
-###  Brightness, Volume, Multimedia Keys (XF86-*)
-
-Please check your compositor configuration if some of them aren't working. Sway, for example, uses `pactl` (part of libpulse) for volume, while labwc and Wayfire use `pamixer` by default, which may not be present in your installation.
 
 ## Third party tools (mostly for wlroots, not kwin_wayland)
 
