@@ -113,7 +113,9 @@ Check "Use icons by window class" in taskbar settings.
 Read https://github.com/lxqt/pcmanfm-qt/wiki#using-desktop-under-wayland
 
 ### Forcing use of Wayland
-* Element (electron):
+
+Applies to electron-based apps like VS Code, Slack, Discord, Spotify, Obsidian, Element (Matrix client) and also to Chrome/Chromium based browsers:
+
 `.config/electron-flags.conf`:
 ```
 --enable-features=UseOzonePlatform
