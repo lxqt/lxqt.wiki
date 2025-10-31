@@ -1,7 +1,6 @@
 For an overall Wayland support, LXQt 2.1.0 or later is required, while most components already support Wayland in V2.0.x. To start a LXQt Wayland Session select "LXQt (Wayland)" in your display manager. From tty the session can be started with `startlxqtwayland`.
 
-[lxqt-wayland-session](https://github.com/lxqt/lxqt-wayland-session) has to be installed for enabling "Wayland Settings" in "Session Settings". The panel can choose a specific backend for each compositor to enable workspace switcher, other workspace related menu-items, and more. In LXQt 2.2 the available backends are X11 (xcb), a general one for wlroots-compatible compositors, and another for kwin_wayland.
-
+[lxqt-wayland-session](https://github.com/lxqt/lxqt-wayland-session) has to be installed for enabling "Wayland Settings" in "Session Settings". The panel can choose a specific backend for each compositor to enable workspace switcher, other workspace related menu-items, and more. In LXQt 2.3 the available backends are X11 (xcb), one for kwin_wayland, one for Wayfire and general one for wlroots-compatible compositors.
 ## Compositors
 
 The compositor can be chosen in "Session Settings" under "Wayland Settings". The supported stacking compositors are labwc, Wayfire and kwin_wayland, while the tiling ones are Hyprland, Niri, River and Sway. For a working taskbar the compositor should support `wlr-foreign-toplevel-management-unstable-v1` protocol. For starting an LXQt session under other compositors, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor. Forks of the aforementioned compositors should work fine all.
@@ -18,9 +17,15 @@ GUI configuration tools are available for labwc (labwc-tweaks), Wayfire (wcm) an
 
 ## Disabled Components
 
-Some components cannot be used under Wayland, and an information dialog will be shown if they are launched there. This includes "Shortcut Keys", power key settings in "Power Management", and "Monitor Settings" which works only under kwin_wayland. Instead in "Keyboard and Mouse" some settings are not present - all those settings are handled directly by the compositor now and can be configured in its settings. Some panel widgets are not supported at all (Keyboard State) or not on every compositor (Desktop Switcher, Show Desktop), depending on whether there is a dedicated backend available or not. Some right click menu-items of task-bar buttons are grayed out if unavailable.
+Some components cannot be used under Wayland, and an information dialog will be shown if they are launched there. This includes "Shortcut Keys", power key settings in "Power Management", and "Monitor Settings" which works only under kwin_wayland. Instead in "Keyboard and Mouse" some settings are not present - all those settings are handled directly by the compositor now and can be configured in its settings. Some panel widgets are not supported at all (Keyboard State) or not on every compositor (Desktop Switcher, Show Desktop), depending on whether there is a dedicated backend available or not. Some right click menu-items of task-bar buttons are grayed out if unavailable. See the table for an overview (LXQt ≥ 2.3):
 
-**ScreenGrab 3.0** has support for Wayland.
+<img width="1125" height="819" alt="table-wiki" src="https://github.com/user-attachments/assets/471221f2-7683-48ef-8efd-c33aa1bf9711" />
+
+*) On tiling compositors the desktop is shown on empty workspaces.
+
+
+
+ScreenGrab ≥ 3.0 has support for Wayland.
 
 ## LXQt Panel's Wayland Backends
 
