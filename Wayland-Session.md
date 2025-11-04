@@ -47,7 +47,7 @@ Supported/tested screenlockers are `swaylock`, `waylock` and `hyprlock`. On kwin
 
 Shortcuts are handled exclusively by the compositor. Because of that, applications launched by such shortcuts might not exit decently on logging out if they are running before the session ends. That might result in unsaved settings on logging out. The reason is that their processes are not controlled by LXQt Session.
 
-As a workaround, you can use shortcuts that launch applications through lxqt-session's *D-BUS interface* (with lxqt-session ≥ 2.2.0 or git), which makes them exit gracefully when the session ends. An example for labwc:
+As a workaround, you can use shortcuts that launch applications through lxqt-session's *D-BUS interface* (with lxqt-session ≥ 2.2.0 or git), which makes them exit gracefully when the session ends. In LXQt ≥ 2.3 a wrapper script `lxqt-qdbus` is available which simplifies the command syntax. An example for labwc:
 
 Instead of
 
@@ -59,19 +59,30 @@ Use
 ```xml
 <action name="Execute" command="qdbus6 org.lxqt.session /LXQtSession execDesktopFile featherpad.desktop"/>
 ```
-It is longer but safer.
+Using the wrapper script the application name has to be used:
 
-The names of desktop files can be found in `/usr/share/applications/`. The general command is
+```xml
+<action name="Execute" command="lxqt-qdbus run featherpad"/>
+```
+
+The names of desktop files can be found in `/usr/share/applications/`. The full command is:
 
 ```bash
 qdbus6 org.lxqt.session /LXQtSession execDesktopFile DESKTOP_FILE_NAME_OR_PATH
+```
+except on Suse/Fedora:
+```bash
+qdbus-qt6 org.lxqt.session /LXQtSession execDesktopFile DESKTOP_FILE_NAME_OR_PATH
 ```
 
 Also, a desktop file can be made for any executable file, and its full path can be used in a command like above. But, for a desktop file inside `$XDG_DATA_DIRS/applications/`, the file name is enough.
 
 ###  Brightness, Volume, Multimedia Keys (XF86-*)
 
-Please check your compositor configuration if some of them aren't working. Sway, for example, uses `pactl` (part of libpulse) for volume, while labwc and Wayfire use `pamixer` by default, which may not be present in your installation.
+Please check your compositor configuration if some of them aren't working. Sway, for example, uses `pactl` (part of libpulse) for volume, while labwc and Wayfire use `pamixer` by default, which may not be present in your installation. The already mentioned wrapper script will act directly on the volume plugin on the panel:
+```sh
+lxqt-qdbus volume up|down|mute
+```
 
 ## Global Scaling
 
