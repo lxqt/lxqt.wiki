@@ -41,7 +41,7 @@ preferred_backend=labwc:wlroots, niri:wlroots, xyz:my_own_backend
 
 ## Screen Lockers
 
-Supported/tested screenlockers are `swaylock`, `waylock` and `hyprlock`. On kwin_wayland `loginctl lock-session` has to be set in the mask. Other Wayland screenlockers may work as well.
+Supported/tested screenlockers are `swaylock`, `waylock` and `hyprlock`. On kwin_wayland `loginctl lock-session` has to be set in the input field. Other Wayland screenlockers may work as well.
 
 ## Global Shortcuts
 
