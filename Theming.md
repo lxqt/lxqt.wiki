@@ -1,5 +1,6 @@
 ## LXQt themes
 LXQt themes are [qss stylesheets](http://doc.qt.io/qt-4.8/stylesheet.html). They are either located in `/usr/share/lxqt/themes/` or `~/.local/share/lxqt/themes`. So far the following themes are available:
+
 * Ambiance
 * Arch Colors
 * Clearlooks
@@ -31,6 +32,7 @@ Then choose the Notheme in `lxqt-config-appearance`.
 
 ## Qt 
 Theming Qt is achieved by Qt widget themes. So far the following are available:
+
 * Breeze
 * Oxygen
 * QtCurve
