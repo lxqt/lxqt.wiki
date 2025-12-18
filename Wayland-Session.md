@@ -10,7 +10,7 @@ For the supported compositors, minimal default settings based on their default s
 > [!NOTE]
 > Some distributions, notably OpenSuse, may use also different location for labwc config.
 
-GUI configuration tools are available for labwc (labwc-tweaks), Wayfire (wcm) and kwin (Plasma's `systemsettings`, menu entries customized for LXQt can be installed from [here](https://github.com/lxqt/lxqt-WM-integration-files#kwin_wayland).
+GUI configuration tools are available for labwc ([labwc-tweaks](https://github.com/labwc/labwc-tweaks)), niri ([niri-settings](https://github.com/stefonarch/niri-settings)), Wayfire ([wcm](https://github.com/WayfireWM/wcm)) and kwin (Plasma's `systemsettings`. Customized menu entries for LXQt can be installed from [here](https://github.com/lxqt/lxqt-WM-integration-files#kwin_wayland).
 
 > [!NOTE] 
 > Consider disabling the shortcut for exiting directly the compositor to avoid accidental killing of the session.
