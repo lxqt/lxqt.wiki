@@ -102,6 +102,7 @@ With all compositors that support `wlr-output-management protocol`, [kanshi](htt
 * `lswt` list Wayland toplevels (windows), useful for window rules
 * `wlrctl` Command line utility for miscellaneous wlroots extensions
 * `wlopm` Turn off monitor(s)
+* `wlsunset`,`gammastep`,`hypersunset` Night light (blue light filter)
 * `wtype` Sending keystrokes (p.e. in custom command plugin or shortcuts)
 * `kanshi` Monitor settings
 * `wdisplay` Monitor settings on the fly
