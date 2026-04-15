@@ -95,6 +95,42 @@ Sway: `Output eDP-1 scale 1.2`
 
 With all compositors that support `wlr-output-management protocol`, [kanshi](https://sr.ht/~emersion/kanshi/) or [shikane](https://github.com/hw0lff/shikane) can be configured. With kwin_wayland, KDE's `systemsettings` is the best tool.
 
+## Screensharing
+
+On all compositors except kwin_wayland `xdg-desktop-portal-wlr` will work, make sure `slurp` is installed too.
+
+### kwin_wayland
+
+Three files are needed in order to use the advanced KDE Plasma portal which allows sharing windows, screens and more:
+
+`~/.config/xdg-desktop-portal/portals.conf`:
+
+```ini
+ [preferred]
+ default=kde
+ org.freedesktop.impl.portal.FileChooser=lxqt
+```
+`~/.local/bin/lxqt-kde-portal_wrapper.sh`
+
+```bash
+#!/bin/sh
+export XDG_CURRENT_DESKTOP=KDE
+
+# Execute the KDE desktop portal
+[ -x /usr/libexec/xdg-desktop-portal-kde ] && exec /usr/libexec/xdg-desktop-portal-kde
+exec /usr/lib/xdg-desktop-portal-kde
+```
+The above file has to be executable:
+`chmod +x ~/.local/bin/lxqt-kde-portal_wrapper.sh`
+
+`~/.local/share/dbus-1/services/org.freedesktop.impl.portal.desktop.kde.service`:
+```bash
+[D-BUS Service]
+Name=org.freedesktop.impl.portal.desktop.kde
+Exec=/bin/sh -c 'exec ${HOME}/.local/bin/lxqt-kde-portal_wrapper.sh'
+```
+Reboot is needed usually to make it work. Please note that you need to change or remove `portals.conf` to make screensharing work on other compositors.
+
 ## Third party tools (mostly for wlroots, not kwin_wayland)
 
 * `swayidle` Screen blanking/monitor off in combination with `wlopm`
