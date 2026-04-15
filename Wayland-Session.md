@@ -110,7 +110,7 @@ Three files are needed in order to use the advanced KDE Plasma portal which allo
  default=kde
  org.freedesktop.impl.portal.FileChooser=lxqt
 ```
-`~/.local/bin/lxqt-kde-portal_wrapper.sh`
+`~/.local/bin/lxqt-kde-portal_wrapper.sh`:
 
 ```bash
 #!/bin/sh
