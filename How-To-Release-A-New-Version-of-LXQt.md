@@ -49,6 +49,7 @@ You should have installed the latest git versions of all LXQt components and be 
 Release the components in the above-mentioned order. To do so, for each component:
   1. Make a signed tag (the version), verify it and push it.
   2. Create `PACKAGE-TAG.tar.xz` from the latest git source and also `PACKAGE-TAG.tar.xz.asc` by using `gpg`.
+Make sure to exclude `.git` folder.
   3. Go to GitHub release page, edit the latest release (which has already been created because of 2), add its release note (which you've already made) and upload `PACKAGE-TAG.tar.xz` and `PACKAGE-TAG.tar.xz.asc`.
   4. Release it!
 
