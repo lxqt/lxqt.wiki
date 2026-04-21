@@ -57,6 +57,8 @@ git tag -s 2.X.0 -m "Release 2.X.0"
 git tag -v 2.X.0
 git push origin 2.X.0
 ```
+**Note**: never use the web interface to create a tag.
+
 3. Create `PACKAGE-TAG.tar.xz` from the latest git source and also `PACKAGE-TAG.tar.xz.asc` by using `gpg`.
 Make sure to exclude th `.git` folder. An example script `sign-release`:
 ```bash
