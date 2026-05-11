@@ -5,7 +5,7 @@ For an overall Wayland support, LXQt 2.1.0 or later is required, while most comp
 
 The compositor can be chosen in "Session Settings" under "Wayland Settings". The supported stacking compositors are labwc, Wayfire and kwin_wayland, while the tiling ones are Hyprland, Niri, River and Sway. For a working taskbar the compositor should support `wlr-foreign-toplevel-management-unstable-v1` protocol. For starting an LXQt session under other compositors, the command `lxqt-session && <logout_command>` has to be added in the autostart setting of the compositor. Forks of the aforementioned compositors should work fine all.
 
-For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and labwc, where the default configurations are used. 
+For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and `labwc`, where the default configurations are used in `~/.config/`.
 
 > [!NOTE]
 > Some distributions, notably OpenSuse, may use also different location for labwc config.
@@ -23,13 +23,11 @@ Some components cannot be used under Wayland, and an information dialog will be 
 
 *) On tiling compositors the desktop is shown on empty workspaces.
 
-
-
 ScreenGrab ≥ 3.0 has support for Wayland.
 
 ## LXQt Panel's Wayland Backends
 
-As of May 2025, two Wayland backends are available: kwin_wayland and one for wlroots-compatible compositors, which will be automatically detected for all seven supported compositors.
+In LXQt ≥ 2.3 three Wayland backends are available: kwin_wayland, wayfire and a generic one for wlroots-compatible compositors. The correct backend will be automatically detected for all seven supported compositors.
 
 For special cases the backend to load can be forced manually for any desktop specified in `XDG_CURRENT_DESKTOP` by a comma-separated list in `~/.config/lxqt/panel.conf`:
 ```ini
