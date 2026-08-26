@@ -7,7 +7,7 @@ Let's get you started.
 Due to its modular approach, you do not have to have every bit of LXQt compiled and installed by hand in order to work on it. As long as you have up-to-date git-version of [lxqt-build-tools](https://github.com/lxqt/lxqt-build-tools), [libqtxdg](https://github.com/lxqt/libqtxdg), [liblxqt](https://github.com/lxqt/liblxqt) and [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin) you can likely use a prepackaged version of LXQt as your day-to-day Desktop Environment. The [Arch Linux AUR](https://aur.archlinux.org/packages/lxqt-desktop-git/) makes this very easy and is the preferred way for LXQt developers.
 
 [KDevelop](https://www.kdevelop.org/) is an excellent Qt-based IDE for C++ and due to it being a KDE project, integrates really well with Qt projects.
-However, you will find that you do not necessarily need a full-blown IDE to contribute. Several developers work on LXQt off their favourite text editor - FeatherPad, JuffEd, Kate, or even Vim.
+However, you will find that you do not necessarily need a full-blown IDE to contribute. Several developers work on LXQt off their favourite text editor - FeatherPad, Kate, or even Vim.
 
 Say for example you want to contribute to [lxqt-runner](https://github.com/lxqt/lxqt-runner). It is as simple as cloning the repository, then running:
 
@@ -16,6 +16,15 @@ Say for example you want to contribute to [lxqt-runner](https://github.com/lxqt/
 * `make`
 
 You can then run your self-compiled runner with `./lxqt-runner`. No installation necessary.
+
+### Usage of LLMs
+
+When making a PR by using AI, you should
+
+ * Tell _explicitly_ where and how you've used AI. Particularly, if codes are taken from other programs, the sources should be mentioned.
+ * Fully understand every line of the PR's code.
+ * Prove that you see relations. Is the PR compatible with other parts of the program? With the whole code structure? With LXQt's philosophy? … Saying that it works is far from enough.
+ * Give a way of reproducing the issue if a PR is supposed to fix it. Preferably, open an issue before making any PR.
 
 ## Getting your changes merged
 
@@ -31,6 +40,7 @@ There, your changes will be reviewed by a developer and you may be asked to chan
 Eventually, the developer will recognize your PR as "Good To Merge" ("GTM"). Depending on the size of the changes, it will then be merged straight away or it will require the input of more developers.
 
 If you regularly contribute good code and are interested in joining the developer team, you will eventually get commit access. Keep at it!
+
 
 ### New committer
 Once you got commit access don't run loose.
