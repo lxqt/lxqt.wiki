@@ -19,12 +19,19 @@ You can then run your self-compiled runner with `./lxqt-runner`. No installation
 
 ### Usage of LLMs
 
+First of all, LXQt is made and developed by human beings and has a general spirit or philosophy which can be understood by human beings.
+
+LXQt does not ban AI but limits its usage. The following guideline has gray areas, which means that it is made by and for human beings.
+
+Issue reports and feature requests should *not* be made by AI.
+
 When making a PR by using AI, you should
 
- * Tell _explicitly_ where and how you've used AI. Particularly, if codes are taken from other programs, the sources should be mentioned.
+ * Tell explicitly where and how you have used AI. Particularly, if codes are taken from other programs, the sources should be mentioned.
  * Fully understand every line of the PR's code.
  * Prove that you see relations. Is the PR compatible with other parts of the program? With the whole code structure? With LXQt's philosophy? … Saying that it works is far from enough.
- * Give a way of reproducing the issue if a PR is supposed to fix it. Preferably, open an issue before making any PR.
+
+In the end, only LXQt developers or contributors review PRs. Rejecting or merging is decided and done by LXQt developers.
 
 ## Getting your changes merged
 
