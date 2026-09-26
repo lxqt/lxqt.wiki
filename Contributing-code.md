@@ -27,6 +27,7 @@ Issue reports and feature requests should *not* be made by AI.
 
 When making a PR by using AI, you should
 
+ * Write the PR comment yourself. Do not copy-paste what LLM gives you. LLM-written texts are usually long-winded and waste the reviewer's time.
  * Tell explicitly where and how you have used AI. Particularly, if codes are taken from other programs, the sources should be mentioned.
  * Fully understand every line of the PR's code.
  * Prove that you see relations. Is the PR compatible with other parts of the program? With the whole code structure? With LXQt's philosophy? … Saying that it works is far from enough.
