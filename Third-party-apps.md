@@ -51,7 +51,8 @@ including a tray icon.
 * [Qlipper]    - Clipboard management. 
 * [Qpdfview]     - Pfd and document viewer
 * [Quassel]    - Distributed IRC client
-* [QVKbd]      - virtual keyboard written in Qt
+* [QVKbd]      - Virtual keyboard written in Qt
+* [Phototonic] - Image viewer and organizer
 * [Strawberry] - Music Player
 * [Trojita]    - IMAP e-mail client
 * [vokoscreen] - Screencast creator
@@ -92,6 +93,7 @@ including a tray icon.
 [Quassel]:          https://github.com/quassel/quassel
 [QVKbd]:            https://github.com/KivApple/qvkbd
 [picom-conf]:       https://github.com/qtilities/picom-conf
+[phototonic]:       https://github.com/luebking/phototonic
 [SDDM]:             https://github.com/sddm/sddm
 [sddm-conf]:        https://github.com/qtilities/sddm-conf
 [strawberry]:       https://www.strawberrymusicplayer.org/
