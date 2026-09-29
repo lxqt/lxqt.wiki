@@ -95,7 +95,6 @@ including a tray icon.
 [SDDM]:             https://github.com/sddm/sddm
 [sddm-conf]:        https://github.com/qtilities/sddm-conf
 [strawberry]:       https://www.strawberrymusicplayer.org/
-[Trojita]:          http://trojita.flaska.net/
 [vokoscreen]:       https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html
 [wallutils]:        https://github.com/xyproto/wallutils 
 
