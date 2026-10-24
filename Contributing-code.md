@@ -38,9 +38,10 @@ In the end, only LXQt developers or contributors review PRs. Rejecting or mergin
 
 We use [git](http://git-scm.com/). Our repositories are on [GitHub](https://github.com/lxqt). A basic understanding of git is required in order to contribute - there's plenty of tutorials on the web, look around!
 
-Still with our earlier lxqt-runner example, let's say you want to implement a new feature.
+Still with our earlier lxqt-runner example, let's say you want to fix an issue or implement a new feature.
 
-Your first step should be to see if there is an [existing issue](https://github.com/lxqt/lxqt/issues) for it. If there is, make sure to leave a note that you want to work on it.
+Your first step should be to see if there is an existing issue or feature request for it at https://github.com/lxqt/lxqt/issues or at the repository of the program. If there is an open issue, make sure to leave a note that you want to work on it. If there is a feature request that is not decided yet, participate in the discussion. Finally, if there is no report, open one to start discussing it: Is the issue reproducible? Is the feature needed? And so on. 
+
 Once you have written the code for it, you will have to [fork the repository](https://help.github.com/articles/fork-a-repo/), commit your changes and push them to your fork.
 Your next step will then be to [file a pull request](https://help.github.com/articles/using-pull-requests/) ("PR") with the LXQt repository ("upstream").
 There, your changes will be reviewed by a developer and you may be asked to change or fix a few things. You do so by continuing to commit (or modifying existing commits) on your fork, and then running `git push` as you normally would - the pull request will be automatically updated. (Note that if you modified existing commits in your PR, you will have to run `git push --force`.)
