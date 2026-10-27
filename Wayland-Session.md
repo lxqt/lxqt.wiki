@@ -115,7 +115,8 @@ Three files are needed in order to use the advanced KDE Plasma portal which allo
 export XDG_CURRENT_DESKTOP=KDE
 
 # Execute the KDE desktop portal
-[ -x /usr/libexec/xdg-desktop-portal-kde ] && exec /usr/libexec/xdg-desktop-portal-kde
+[ -x /usr/libexec/xdg-desktop-portal-kde ] && exec /usr/libexec/xdg-desktop-portal-kde 
+[ -x /usr/lib/x86_64-linux-gnu/libexec/xdg-desktop-portal-kde ] && exec /usr/lib/x86_64-linux-gnu/libexec/xdg-desktop-portal-kde
 exec /usr/lib/xdg-desktop-portal-kde
 ```
 The above file has to be executable:
