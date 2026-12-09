@@ -4,7 +4,7 @@ Let's get you started.
 
 ## Development environment
 
-Due to its modular approach, you do not have to have every bit of LXQt compiled and installed by hand in order to work on it. As long as you have up-to-date git-version of [lxqt-build-tools](https://github.com/lxqt/lxqt-build-tools), [libqtxdg](https://github.com/lxqt/libqtxdg), [liblxqt](https://github.com/lxqt/liblxqt) and [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin) you can likely use a prepackaged version of LXQt as your day-to-day Desktop Environment. The [Arch Linux AUR](https://aur.archlinux.org/packages/lxqt-desktop-git/) makes this very easy and is the preferred way for LXQt developers.
+Due to its modular approach, you do not have to have every bit of LXQt compiled and installed by hand in order to work on it. As long as you have up-to-date git-version of [lxqt-build-tools](https://github.com/lxqt/lxqt-build-tools), [libqtxdg](https://github.com/lxqt/libqtxdg), [liblxqt](https://github.com/lxqt/liblxqt) and [lxqt-qtplugin](https://github.com/lxqt/lxqt-qtplugin) you can likely use a prepackaged version of LXQt as your day-to-day Desktop Environment. The [Arch Linux AUR](https://aur.archlinux.org/packages?O=0&SeB=b&K=lxqt&outdated=&SB=n&SO=a&PP=50&submit=Go) makes this very easy and is the preferred way for LXQt developers.
 
 [KDevelop](https://www.kdevelop.org/) is an excellent Qt-based IDE for C++ and due to it being a KDE project, integrates really well with Qt projects.
 However, you will find that you do not necessarily need a full-blown IDE to contribute. Several developers work on LXQt off their favourite text editor - FeatherPad, Kate, or even Vim.
