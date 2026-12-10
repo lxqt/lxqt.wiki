@@ -9,7 +9,7 @@ Please use the [improved Wiki](https://lxqt-project.org/wiki/) as of Dezember 20
 
 ### Development
 * [Contribute code](https://lxqt-project.org/wiki/Contributing-code.html).
-* [Report bugs](https://lxqt-project.org/wiki/Reporting-bugs.html)
+* [Report bugs](https://lxqt-project.org/wiki/Reporting-bugs.html).
 * [Contribute to translation](https://lxqt-project.org/wiki/Translation.html).
 
 <a rel="me" href="https://mastodon.social/@LXQt"/>
